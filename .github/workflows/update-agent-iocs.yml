@@ -1,0 +1,85 @@
+name: Update Agent IOCs
+
+on:
+  workflow_dispatch:
+    inputs:
+      allow_large_domain_removal:
+        description: Accept a reviewed large drop in the primary domain feed
+        type: boolean
+        default: false
+  schedule:
+    - cron: '37 */6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-suricata-user-agents
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Install parser and Suricata
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends python3-bs4 suricata
+      - name: Refresh and validate the User-Agent signature
+        id: user_agents
+        continue-on-error: true
+        run: |
+          timeout 12m /usr/bin/python3 -B scripts/update-user-agents.py
+          rule=rules/suricata/agentic-ioc-user-agent.rules
+          logs="$(mktemp -d)"
+          trap 'rm -rf -- "$logs"' EXIT
+          sudo suricata -T -c /etc/suricata/suricata.yaml -S "$PWD/$rule" -l "$logs"
+          git diff --check -- "$rule" feed/user-agents.txt
+      - name: Refresh and validate DNS outputs
+        id: domains
+        continue-on-error: true
+        env:
+          ALLOW_LARGE_REMOVAL: ${{ inputs.allow_large_domain_removal }}
+        run: |
+          args=()
+          if [[ "$ALLOW_LARGE_REMOVAL" == true ]]; then
+            args+=(--allow-large-removal)
+          fi
+          timeout 6m /usr/bin/python3 -B scripts/update-domains.py "${args[@]}"
+          /usr/bin/python3 -B scripts/generate-adguard.py
+          /usr/bin/python3 -B scripts/generate-pihole.py
+          /usr/bin/python3 -B scripts/generate-suricata-dns.py
+          dns=rules/suricata/agentic-ioc-dns.rules
+          logs="$(mktemp -d)"
+          trap 'rm -rf -- "$logs"' EXIT
+          sudo suricata -T -c /etc/suricata/suricata.yaml -S "$PWD/$dns" -l "$logs"
+          git diff --check -- "$dns" feed/domains.txt feed/.domain-sources.json rules/adguard rules/pihole
+      - name: Commit and push validated updates
+        if: steps.user_agents.outcome == 'success' || steps.domains.outcome == 'success'
+        env:
+          GIT_AUTHOR_NAME: DXC-0
+          GIT_AUTHOR_EMAIL: 62696671+DXC-0@users.noreply.github.com
+          UA_STATUS: ${{ steps.user_agents.outcome }}
+          DNS_STATUS: ${{ steps.domains.outcome }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          previous="$(git rev-parse HEAD)"
+          args=()
+          if [[ "$UA_STATUS" == success ]]; then args+=(--user-agents); fi
+          if [[ "$DNS_STATUS" == success ]]; then args+=(--domains); fi
+          /usr/bin/python3 -B scripts/commit-indicators.py "${args[@]}"
+          if [[ "$(git rev-parse HEAD)" != "$previous" ]]; then
+            git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
+          fi
+      - name: Report failed refreshes
+        if: ${{ !cancelled() && (steps.user_agents.outcome == 'failure' || steps.domains.outcome == 'failure') }}
+        run: |
+          echo "::error::At least one refresh failed. Only validated outputs were eligible for publication."
+          exit 1
