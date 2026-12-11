@@ -414,7 +414,6 @@ artex.164-92-126-56.sslip.io
 artex.172-239-96-65.sslip.io
 artex.1yidc.com
 artex.206.245.153.143.nip.io
-artex.209422.xyz
 artex.23.165.200.221.sslip.io
 artex.2617newmanst.com
 artex.297408.xyz
