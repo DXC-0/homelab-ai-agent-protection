@@ -472,6 +472,7 @@ artex.darklens.report
 artex.daydream.click
 artex.demo.lamisecportal.co.kr
 artex.derebass.ru
+artex.dev.scinops.ae
 artex.devilishservices.com
 artex.dewiner.ir
 artex.dickapi.cc
