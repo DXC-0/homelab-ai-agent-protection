@@ -409,7 +409,6 @@ artex-audit.com
 artex-cn.zhangxuemin.work
 artex-global.audit.evmlib.com
 artex-lab.itsmillan.com
-artex.103-197-26-53.sslip.io
 artex.113-20-0-137.sslip.io
 artex.164-92-126-56.sslip.io
 artex.172-239-96-65.sslip.io
