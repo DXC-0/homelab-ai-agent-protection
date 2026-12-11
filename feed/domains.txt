@@ -452,7 +452,6 @@ artex.daelene.top
 artex.daqg.top
 artex.darklens.report
 artex.demo.lamisecportal.co.kr
-artex.derebass.ru
 artex.dev.scinops.ae
 artex.devilishservices.com
 artex.dewiner.ir
