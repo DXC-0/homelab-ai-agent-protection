@@ -511,6 +511,7 @@ artex.securi.web.id
 artex.shenlin.black
 artex.shentcs.xyz
 artex.sigraman.com
+artex.softskills.ci
 artex.st2l.tech
 artex.talkuza.pro
 artex.tk2s.org
