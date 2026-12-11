@@ -422,7 +422,6 @@ artex.3ig.space
 artex.45.9.17.42.sslip.io
 artex.47-254-26-145.sslip.io
 artex.68.183.117.152.sslip.io
-artex.68.64.179.48.nip.io
 artex.82-25-63-92.sslip.io
 artex.92.118.56.194.nip.io
 artex.95-111-247-22.sslip.io
