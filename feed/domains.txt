@@ -884,7 +884,6 @@ v2202612477554576327.hotsrv.de
 veyrix-ai.com
 viperbot.deadcowlab.tech
 vmi3738642.contaboserver.net
-vpnai.io
 vps-8b177eed.vps.ovh.ca
 vps-ece7a950.vps.rcld.dev
 vps-fed88b8d.vps.ovh.ca
