@@ -836,7 +836,6 @@ sec.ik6.org
 secure.mysalahmat.store
 secure.taslbom.com
 security-ai.minoanson.xyz
-security.kevin314.top
 security.primefoundry.com.br
 shgd.org.cn
 si-telegram.com.cn
