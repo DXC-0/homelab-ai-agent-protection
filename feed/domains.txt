@@ -499,6 +499,7 @@ artex.noraneko.cc
 artex.noteduco342.ir
 artex.oa1.trudax.tech
 artex.oracle-arm.ballenkk.com
+artex.otagate.io
 artex.pcycoz.com
 artex.pdnx.fr
 artex.playxstream.web.id
