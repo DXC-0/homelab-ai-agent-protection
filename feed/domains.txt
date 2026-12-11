@@ -449,6 +449,7 @@ artex.aiyacaps.dev
 artex.ami.exchange
 artex.astraheberg.fr
 artex.audit.evmlib.com
+artex.belajarlinux.id
 artex.bkmg.com
 artex.bol-online.com
 artex.btorn.com
