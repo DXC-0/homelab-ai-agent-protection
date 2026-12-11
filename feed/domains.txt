@@ -489,6 +489,7 @@ artex.mahdi.im
 artex.makcnmobdev.com
 artex.matadepera.eu
 artex.midastg.net
+artex.modole.date
 artex.myddls.com
 artex.nerdino.ir
 artex.nocode-automatisation.com
