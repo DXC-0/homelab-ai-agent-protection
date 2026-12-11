@@ -451,7 +451,6 @@ artex.cwbackoffice.xyz
 artex.daelene.top
 artex.daqg.top
 artex.darklens.report
-artex.daydream.click
 artex.demo.lamisecportal.co.kr
 artex.derebass.ru
 artex.dev.scinops.ae
