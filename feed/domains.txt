@@ -548,6 +548,7 @@ artex.xunyou.tg
 artex.xyt.lol
 artex.ydbfla.my
 artex.zgsec.com.cn
+artex2.tokukago.jp
 artexai.supernovalabs.cloud
 artexcore1.com
 artexdev.apps.cyberhunter.fr
