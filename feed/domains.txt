@@ -710,7 +710,6 @@ hermes.apps.ymen.site
 hermes.bawol13.cloud
 hermes.byaway.cc.cd
 hermes.crm-ia.org
-hermes.gerenchao.xin
 hermes.go-perintis.online
 hermes.holomoc.com
 hermes.igorjiu.kozow.com
