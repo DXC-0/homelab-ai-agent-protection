@@ -443,6 +443,7 @@
 ||artex.clim-servicehub.site^
 ||artex.clipfloww.com^
 ||artex.cn.com^
+||artex.consdns.com^
 ||artex.conves.io^
 ||artex.coreshift.dev^
 ||artex.crl.to^
@@ -461,6 +462,7 @@
 ||artex.eaya.top^
 ||artex.egwsolucoes.com.br^
 ||artex.einverne.info^
+||artex.flippi.co^
 ||artex.fukoai.xyz^
 ||artex.fuxinggz.xyz^
 ||artex.gdocea.xyz^
@@ -486,6 +488,7 @@
 ||artex.nocode-automatisation.com^
 ||artex.noraneko.cc^
 ||artex.noteduco342.ir^
+||artex.nu11.me^
 ||artex.oa1.trudax.tech^
 ||artex.oracle-arm.ballenkk.com^
 ||artex.otagate.io^
@@ -520,6 +523,7 @@
 ||artex.xunyou.tg^
 ||artex.xyt.lol^
 ||artex.ydbfla.my^
+||artex.yrlk.io^
 ||artex.zgsec.com.cn^
 ||artex2.tokukago.jp^
 ||artexai.supernovalabs.cloud^
@@ -752,6 +756,7 @@
 ||kyubisec.com^
 ||kz99-sdtcasino.fun^
 ||laineverstop.com^
+||lcfff.com^
 ||leaobet-bitcoincasinowebsite.icu^
 ||leee.xin^
 ||leonbet-bitcoincasinowithdrawal.mobi^
@@ -824,6 +829,7 @@
 ||referati.ai^
 ||remote.ymzcc.com^
 ||rina66.icu^
+||riverhobbit.com^
 ||riverrunvalyria.online^
 ||ronproxy.online^
 ||roobetcryptocasinolist.info^
@@ -942,6 +948,7 @@
 ||www.hamburger22.top^
 ||www.laineverstop.com^
 ||www.laoxudeyuancheng.vip^
+||www.lcfff.com^
 ||www.liangliang.org.cn^
 ||www.mindpattern.ai^
 ||www.night.beer^
