@@ -822,6 +822,7 @@ pentagi.migophotos.com
 pentagi.myhosted.site
 pentagi.ovncr.vn
 pentagi.pntst.com
+pentest.er4pwn.com
 pentest.firestok.com.br
 pentest.keyrastore.my
 pentest.sxi.com.br
