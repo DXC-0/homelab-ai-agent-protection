@@ -779,7 +779,6 @@ pentagi.ovncr.vn
 pentagi.played.ir
 pentest.er4pwn.com
 pentest.keyrastore.my
-pentest.sxi.com.br
 pentest.thepain.dev
 pentex.stupids.me
 pierluigicosco.duckdns.org
