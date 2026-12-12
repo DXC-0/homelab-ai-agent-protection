@@ -839,6 +839,7 @@ pentest.er4pwn.com
 pentest.firestok.com.br
 pentest.keyrastore.my
 pentest.sxi.com.br
+pentest.thepain.dev
 pentex.stupids.me
 pierluigicosco.duckdns.org
 pixbetapp-usdtcasinos.win
