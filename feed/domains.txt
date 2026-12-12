@@ -382,7 +382,6 @@ apex-artex.ws
 app.exploitfinder.com
 app.horda.si
 app.pwnbeast.com
-app.tigerstrike.io
 app2.niramar.com.au
 appbetano-cryptocasinonokyc.club
 aq-fi.com
