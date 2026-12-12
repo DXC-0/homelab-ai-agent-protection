@@ -428,6 +428,7 @@ artex.47-254-26-145.sslip.io
 artex.68.183.117.152.sslip.io
 artex.82-25-63-92.sslip.io
 artex.92.118.56.194.nip.io
+artex.94-198-190-22.sslip.io
 artex.95-111-247-22.sslip.io
 artex.ai369.tech
 artex.airora.cz
