@@ -404,7 +404,6 @@ artex.172-239-96-65.sslip.io
 artex.23.165.200.221.sslip.io
 artex.2617newmanst.com
 artex.297408.xyz
-artex.308011.xyz
 artex.3ig.space
 artex.45.9.17.42.sslip.io
 artex.47-254-26-145.sslip.io
