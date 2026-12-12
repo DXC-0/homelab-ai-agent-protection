@@ -476,7 +476,6 @@ artex.nu11.me
 artex.oa1.trudax.tech
 artex.oracle-arm.ballenkk.com
 artex.otagate.io
-artex.playxstream.web.id
 artex.plentyy.top
 artex.proadvert.store
 artex.pzcmtech.com
