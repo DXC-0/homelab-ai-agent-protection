@@ -630,7 +630,6 @@ cs.38.76.215.195.sslip.io
 cs.4o3.fun
 cs.ats808.top
 cyber-rootca001.as4837.cc
-cyber-wholeus.as4837.cc
 cyber.fak.rest
 cyber.sa.568131.xyz
 cyberale.si
