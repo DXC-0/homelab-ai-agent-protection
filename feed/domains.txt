@@ -868,7 +868,6 @@ vps-fed88b8d.vps.ovh.ca
 vps4-test.allanuxweb.com
 vs1.tech
 vsem.network
-vul.globalrouter.shop
 wa.qpl.cc.cd
 waf.301.it.com
 wangfengai.xyz
