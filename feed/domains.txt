@@ -511,7 +511,6 @@ artexdev.apps.cyberhunter.fr
 artexjp.766544.xyz
 artx.noct.my.id
 artx.noteduco342.ir
-artx.veli.ai
 arx.feiyangapi.com
 asymmetricwarfare.cargo.site
 at.hongcherry.top
