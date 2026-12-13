@@ -565,7 +565,6 @@ chun-telegram.com.cn
 cloud.3-26-177-226.sslip.io
 cmq9c9x9-alina.agents.aliabi.ai
 cockatricepinnacle.com
-colapi.xyz
 console.internaldirective.org
 console.pwnbeast.com
 coralsunspire.com
