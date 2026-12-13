@@ -869,6 +869,7 @@ secure.mysalahmat.store
 secure.taslbom.com
 security.primefoundry.com.br
 sentinel.uwxnaeh.kdns.fr
+sharpsobek.click
 shgd.org.cn
 si-telegram.com.cn
 sinasalimipourssp.fun
