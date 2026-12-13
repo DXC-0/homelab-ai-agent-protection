@@ -425,6 +425,7 @@ artex.dev.scinops.ae
 artex.dewiner.ir
 artex.dickapi.cc
 artex.djkang.dev
+artex.dku.digital
 artex.eaya.top
 artex.egwsolucoes.com.br
 artex.einverne.info
