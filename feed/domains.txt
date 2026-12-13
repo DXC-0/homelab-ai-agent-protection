@@ -808,6 +808,7 @@ pentagi-pentest.additiv.dev
 pentagi.devops.acasia.com
 pentagi.feip.dev
 pentagi.koloa.top
+pentagi.krino.uk
 pentagi.migophotos.com
 pentagi.myhosted.site
 pentagi.ovncr.vn
