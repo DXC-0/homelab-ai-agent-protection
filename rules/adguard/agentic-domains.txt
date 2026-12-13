@@ -388,6 +388,7 @@
 ||app.pwnbeast.com^
 ||app2.niramar.com.au^
 ||appbetano-cryptocasinonokyc.club^
+||appollon.nadan.io^
 ||aq-fi.com^
 ||ar.mohackz.cloud^
 ||ar.qo8.cn^
@@ -464,6 +465,7 @@
 ||artex.kaikaixinxinhahaha.xyz^
 ||artex.korporaalmedia.nl^
 ||artex.kuningmeng.xyz^
+||artex.labs.ts.ai.shipgl.in^
 ||artex.ledge.best^
 ||artex.leonc.asia^
 ||artex.lm3114.com^
@@ -479,6 +481,7 @@
 ||artex.mylinuxbsd.com^
 ||artex.nocode-automatisation.com^
 ||artex.noraneko.cc^
+||artex.nossobonde.com.br^
 ||artex.noteduco342.ir^
 ||artex.nu11.me^
 ||artex.oa1.trudax.tech^
@@ -489,6 +492,7 @@
 ||artex.pzcmtech.com^
 ||artex.razure.ink^
 ||artex.redeem-ai.com^
+||artex.sbs.me.uk^
 ||artex.shenlin.black^
 ||artex.shentcs.xyz^
 ||artex.softskills.ci^
@@ -501,11 +505,13 @@
 ||artex.truel1.com^
 ||artex.tutua16888.uk^
 ||artex.tutugame.asia^
+||artex.viently.co.uk^
 ||artex.vsem.work^
 ||artex.webshell.top^
 ||artex.wpshop.top^
 ||artex.wwwmint.com^
 ||artex.xazz.top^
+||artex.xlith.net^
 ||artex.xstyle-2lan.xyz^
 ||artex.xstyle-2world.online^
 ||artex.xulai88.top^
@@ -525,6 +531,7 @@
 ||artx.noteduco342.ir^
 ||arx.feiyangapi.com^
 ||at.hongcherry.top^
+||atrex.xbxb.eu^
 ||atx.cpost-ko.com^
 ||audit.evmlib.com^
 ||aws.astrounder.com^
@@ -585,6 +592,7 @@
 ||cang-telegram.com.cn^
 ||chalita-loves-english.kozow.com^
 ||chao-telegram.com.cn^
+||chaojigongju.viacapital.app^
 ||chfin.icu^
 ||chun-telegram.com.cn^
 ||clawosai.com^
@@ -662,6 +670,7 @@
 ||elitehotelpass.com^
 ||els.cam^
 ||esportesdasorte-bestbitcoincasino.fun^
+||fangxiangsec.com^
 ||feng-telegram.com.cn^
 ||fisheye-webdesign.co.uk^
 ||fku.newsnow.cfd^
@@ -711,6 +720,7 @@
 ||hermes.kalptree.xyz^
 ||hermes.keye.lol^
 ||hermes.longbeauty.cn^
+||hermes.lumidyn.com^
 ||hermes.melihkarasu.com^
 ||hermes.memly.site^
 ||hermes.seujeitoizzy.com.br^
@@ -733,6 +743,7 @@
 ||itqpxykl.f9golabkaugb3u7x.icu^
 ||jackbetbitcoincasinos.mobi^
 ||jarvis.collegeconnect4u.in^
+||jd.xinge168.net^
 ||jonazkaban.site^
 ||jpentest.biz.id^
 ||jpentest.cv^
@@ -746,6 +757,7 @@
 ||kuningmeng.xyz^
 ||kz99-sdtcasino.fun^
 ||laineverstop.com^
+||laowang.help^
 ||lcfff.com^
 ||leaobet-bitcoincasinowebsite.icu^
 ||leonbet-bitcoincasinowithdrawal.mobi^
@@ -793,10 +805,13 @@
 ||pagbet-tethercasino.icu^
 ||pen.qqer.me^
 ||pentagi-pentest.additiv.dev^
+||pentagi.devops.acasia.com^
 ||pentagi.feip.dev^
 ||pentagi.koloa.top^
+||pentagi.krino.uk^
 ||pentagi.migophotos.com^
 ||pentagi.myhosted.site^
+||pentagi.oaiopen.cn^
 ||pentagi.ovncr.vn^
 ||pentagi.played.ir^
 ||pentest.er4pwn.com^
@@ -819,6 +834,7 @@
 ||rina66.icu^
 ||riverhobbit.com^
 ||riverrunvalyria.online^
+||rohanridge.online^
 ||ronproxy.online^
 ||roobetcryptocasinolist.info^
 ||rotagov.com.br^
@@ -845,6 +861,7 @@
 ||sinasalimipourssp.fun^
 ||skinjins.chickenkiller.com^
 ||slotrb.cfd^
+||sm.b0000.mx^
 ||speederdumbledore.site^
 ||sportbet-bitcoincasinocashout.info^
 ||sportingbet-btccasinos.pro^
@@ -866,11 +883,13 @@
 ||sw77cryptocasinogames.online^
 ||termus.xyz^
 ||test.longbeauty.cn^
+||test.tigerpark.top^
 ||tethercasinoappsportingbet.mobi^
 ||thronedothraki.online^
 ||top88-btccasinos.lat^
 ||townhouseagent.org^
 ||tttppp.xyz^
+||tunnhsskd.site^
 ||tvbetbtccasino.fun^
 ||two.kcxmc00.com^
 ||uhhncsb63r-correo.cfd^
@@ -930,6 +949,7 @@
 ||www.hamburger22.top^
 ||www.juezhou.cc^
 ||www.laineverstop.com^
+||www.laowang.help^
 ||www.laoxudeyuancheng.vip^
 ||www.lcfff.com^
 ||www.liangliang.org.cn^
@@ -952,6 +972,7 @@
 ||x.rataria.cc^
 ||x8k2q9v.pedrich.pro^
 ||xalgorix-pentest.additiv.dev^
+||xalgorix.gdelgado.freemyip.com^
 ||xashop.xyz^
 ||xauditor.tower369.com^
 ||xbetbestcryptocasino.online^
