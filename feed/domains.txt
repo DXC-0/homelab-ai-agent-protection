@@ -428,6 +428,7 @@ artex.astraheberg.fr
 artex.audit.evmlib.com
 artex.belajarlinux.id
 artex.bkmg.com
+artex.bojemoi.me
 artex.bol-online.com
 artex.btorn.com
 artex.byllbyll.com
