@@ -20,6 +20,7 @@
 ||129-226-128-73.sslip.io^
 ||129-226-142-4.sslip.io^
 ||129-226-181-178.sslip.io^
+||13-140-39-150.sslip.io^
 ||142-86-108-119.sslip.io^
 ||142-86-118-10.sslip.io^
 ||142-86-120-118.sslip.io^
@@ -375,6 +376,7 @@
 ||appollon.nadan.io^
 ||aq-fi.com^
 ||ar.56845856.xyz^
+||ar.huoiaia.com^
 ||ar.mohackz.cloud^
 ||ar.qo8.cn^
 ||argus.vexxx.org^
@@ -406,6 +408,7 @@
 ||artex.bkmg.com^
 ||artex.bojemoi.me^
 ||artex.bol-online.com^
+||artex.bolaxax.cloud^
 ||artex.btorn.com^
 ||artex.byllbyll.com^
 ||artex.bymn.cn^
@@ -449,11 +452,13 @@
 ||artex.maared-eg.com^
 ||artex.mahdi.im^
 ||artex.matadepera.eu^
+||artex.maycon.cloud^
 ||artex.midastg.net^
 ||artex.modole.date^
 ||artex.myddls.com^
 ||artex.mylinuxbsd.com^
 ||artex.naryalabs.tech^
+||artex.navexor.top^
 ||artex.nocode-automatisation.com^
 ||artex.noraneko.cc^
 ||artex.nossobonde.com.br^
@@ -703,6 +708,7 @@
 ||jackbetbitcoincasinos.mobi^
 ||jarvis.collegeconnect4u.in^
 ||jd.xinge168.net^
+||jedidiagon.online^
 ||jonazkaban.site^
 ||jpentest.biz.id^
 ||jpentest.cv^
@@ -770,6 +776,7 @@
 ||pentest.keyrastore.my^
 ||pentest.thepain.dev^
 ||pentex.stupids.me^
+||pg1111.u1s1.uk^
 ||pierluigicosco.duckdns.org^
 ||pixbetapp-usdtcasinos.win^
 ||pj.dpmz.top^
