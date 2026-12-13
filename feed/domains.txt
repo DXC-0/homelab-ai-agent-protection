@@ -387,7 +387,6 @@ artex-global.audit.evmlib.com
 artex-lab.itsmillan.com
 artex.113-20-0-137.sslip.io
 artex.20191031.xyz
-artex.23.165.200.221.sslip.io
 artex.2617newmanst.com
 artex.297408.xyz
 artex.3ig.space
