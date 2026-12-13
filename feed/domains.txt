@@ -481,6 +481,7 @@ artex.myddls.com
 artex.mylinuxbsd.com
 artex.nocode-automatisation.com
 artex.noraneko.cc
+artex.nossobonde.com.br
 artex.noteduco342.ir
 artex.nu11.me
 artex.oa1.trudax.tech
