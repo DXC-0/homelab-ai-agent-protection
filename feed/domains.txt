@@ -676,7 +676,6 @@ hermes.lumidyn.com
 hermes.melihkarasu.com
 hermes.memly.site
 hermes.seujeitoizzy.com.br
-hermes.sfmuazam.duckdns.org
 hermes.v-decent.org
 hexstrike.outtatime.dev
 hh9088.com
