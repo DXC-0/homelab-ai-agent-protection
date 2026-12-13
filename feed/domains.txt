@@ -501,6 +501,7 @@ artex.sbs.me.uk
 artex.securi.web.id
 artex.shenlin.black
 artex.shentcs.xyz
+artex.softlabs-dev.cloud
 artex.softskills.ci
 artex.st2l.tech
 artex.tcgpackers.com
