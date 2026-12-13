@@ -453,6 +453,7 @@ artex.midastg.net
 artex.modole.date
 artex.myddls.com
 artex.mylinuxbsd.com
+artex.naryalabs.tech
 artex.nocode-automatisation.com
 artex.noraneko.cc
 artex.nossobonde.com.br
