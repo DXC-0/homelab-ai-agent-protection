@@ -499,6 +499,7 @@ artex.tk2s.org
 artex.todaytell.com
 artex.truel1.com
 artex.tutugame.asia
+artex.veedoo.dev
 artex.velkaro.app.br
 artex.viently.co.uk
 artex.vsem.work
