@@ -416,7 +416,6 @@ artex.ciellolabs.com
 artex.clim-servicehub.site
 artex.consdns.com
 artex.conves.io
-artex.coreshift.dev
 artex.crl.to
 artex.cronusagent.biz.id
 artex.cwbackoffice.xyz
