@@ -493,6 +493,7 @@ artex.shentcs.xyz
 artex.softlabs-dev.cloud
 artex.softskills.ci
 artex.st2l.tech
+artex.talkuza.pro
 artex.tcgpackers.com
 artex.tk2s.org
 artex.todaytell.com
