@@ -427,6 +427,7 @@ artex.demo.lamisecportal.co.kr
 artex.dev.scinops.ae
 artex.dewiner.ir
 artex.dickapi.cc
+artex.dideban.click
 artex.djkang.dev
 artex.dku.digital
 artex.donc.top
