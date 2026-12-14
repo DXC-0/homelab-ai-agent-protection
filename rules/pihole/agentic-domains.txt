@@ -404,6 +404,7 @@ artex.aiyacaps.dev
 artex.ami.exchange
 artex.astraheberg.fr
 artex.audit.evmlib.com
+artex.baiyuanyun.cn
 artex.belajarlinux.id
 artex.bkmg.com
 artex.bojemoi.me
@@ -429,6 +430,7 @@ artex.dewiner.ir
 artex.dickapi.cc
 artex.djkang.dev
 artex.dku.digital
+artex.donc.top
 artex.eaya.top
 artex.egwsolucoes.com.br
 artex.einverne.info
@@ -439,6 +441,7 @@ artex.fuxinggz.xyz
 artex.gdocea.xyz
 artex.gossamergrae.shop
 artex.gunzi.me
+artex.hash-agent.cn
 artex.heikeji.me
 artex.hongpengai.cloud
 artex.kaikaixinxinhahaha.xyz
@@ -485,6 +488,7 @@ artex.tk2s.org
 artex.todaytell.com
 artex.truel1.com
 artex.tutugame.asia
+artex.velkaro.app.br
 artex.viently.co.uk
 artex.vsem.work
 artex.webshell.top
@@ -559,6 +563,7 @@ black.venlacy.com
 blastercomet.online
 blazeaposta-btccasinos.site
 blockwoiks.com
+bot.afun.edu.bi
 br4betcryptocasinonokyc.mobi
 brjogos-sdtcasino.info
 brt365cryptocasinobonus.me
@@ -634,11 +639,13 @@ dash.chzai.top
 deciber.servehttp.com
 dian-telegram.com.cn
 dnsiege.fun
+doable.cn
 docs.webdecoy.com
 dong-telegram.com.cn
 duan-telegram.com.cn
 elitehotelpass.com
 els.cam
+engen.qpon
 esportesdasorte-bestbitcoincasino.fun
 fangxiangsec.com
 feng-telegram.com.cn
@@ -648,6 +655,7 @@ frostpeakselkie.click
 fs-ba-agent-kanban.foundersynergy.network
 fubet-bitcoincasinopayout.cc
 fun88-trangchu.com
+furyhex.com
 fyartex.c2.pw
 fydy.baota.pw
 galerabetcryptocasinolist.vip
@@ -657,6 +665,7 @@ gdss.org.cn
 geng-telegram.com.cn
 ggbbbestcryptocasino.online
 ggbet-bitcoincasinopayout.site
+gimlicedar.site
 girtasf.top
 golbet-bitcoincasinobonus.live
 golbets77cryptocasinopaymentmethods.live
@@ -667,6 +676,7 @@ gw.homesweetlab.com.br
 h.hbc.cc.cd
 h2btcryptogamblingsites.win
 h5.aq-fi.com
+hack.open-traffic.com
 hack2.open-traffic.com
 hacker.dtsfo.com
 hallowluke.com
@@ -726,9 +736,12 @@ lcfff.com
 leaobet-bitcoincasinowebsite.icu
 leonbet-bitcoincasinowithdrawal.mobi
 linesecurity.io
+livetvip.com
 liwufurniture.com
 lobo888-bitcoincasino.mobi
 lobo888-bitcoinwithdrawal.fun
+log.xmxcode.com
+lsocatorxprougo.com
 luck.dpmz.top
 lunabet-cryptocasinobonuses.pro
 lvbet-bitcoingambling.lat
@@ -843,9 +856,11 @@ strix.hwofficial.com
 strixpanel.eosafe.com
 strxi.restoreverification.com
 sul2an.tech
+summercoco.com
 support.fisheye-webdesign.co.uk
 sw77cryptocasinogames.online
 test.fbaudet.fr
+test.linyu1995.cn
 test.longbeauty.cn
 test.tigerpark.top
 tethercasinoappsportingbet.mobi
@@ -879,6 +894,7 @@ wangfengai.xyz
 winmionlinecryptocasino.pro
 woshiwudidaheike.cc
 wppostai.com
+wrenolymp.site
 wudileichi.elitehotelpass.com
 wupos-servizi.com
 wupos-servizi.online
@@ -904,6 +920,7 @@ www.laowang.help
 www.laoxudeyuancheng.vip
 www.lcfff.com
 www.liangliang.org.cn
+www.livetvip.com
 www.ncbz.cn
 www.oudnetwork.cloud
 www.redamon.org
