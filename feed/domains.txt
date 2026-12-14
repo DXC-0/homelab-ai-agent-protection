@@ -469,7 +469,6 @@ artex.oracle-arm.ballenkk.com
 artex.otagate.io
 artex.plentyy.top
 artex.proadvert.store
-artex.pzcmtech.com
 artex.razure.ink
 artex.redeem-ai.com
 artex.sbs.me.uk
