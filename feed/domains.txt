@@ -707,6 +707,7 @@ hermes-api.crm-ia.org
 hermes.alkhwarizmi.pro
 hermes.apps.ymen.site
 hermes.bawol13.cloud
+hermes.botmind.tech
 hermes.byaway.cc.cd
 hermes.crm-ia.org
 hermes.go-perintis.online
