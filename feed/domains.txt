@@ -404,6 +404,7 @@ artex.aiyacaps.dev
 artex.ami.exchange
 artex.astraheberg.fr
 artex.audit.evmlib.com
+artex.baiyuanyun.cn
 artex.belajarlinux.id
 artex.bkmg.com
 artex.bojemoi.me
