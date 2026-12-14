@@ -393,6 +393,7 @@ art.apps.salestechsupport.cloudferro.com
 art.clarity-fms.click
 art.ibicyber.au
 art.wzyyc.com
+arte.ridey.cc
 artex-cn.zhangxuemin.work
 artex-global.audit.evmlib.com
 artex-lab.itsmillan.com
