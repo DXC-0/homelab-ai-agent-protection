@@ -457,6 +457,7 @@ artex.matadepera.eu
 artex.maycon.cloud
 artex.midastg.net
 artex.modole.date
+artex.murtazau.xyz
 artex.myddls.com
 artex.mylinuxbsd.com
 artex.naryalabs.tech
