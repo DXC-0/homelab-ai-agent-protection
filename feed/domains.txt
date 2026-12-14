@@ -393,7 +393,6 @@ artex.113-20-0-137.sslip.io
 artex.20191031.xyz
 artex.297408.xyz
 artex.39.107.71.238.sslip.io
-artex.3ig.space
 artex.45.9.17.42.sslip.io
 artex.47-254-26-145.sslip.io
 artex.82-25-63-92.sslip.io
