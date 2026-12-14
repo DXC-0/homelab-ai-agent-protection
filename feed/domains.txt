@@ -870,7 +870,6 @@ vps-8b177eed.vps.ovh.ca
 vps-ece7a950.vps.rcld.dev
 vps-fed88b8d.vps.ovh.ca
 vps4-test.allanuxweb.com
-vs1.tech
 vsem.network
 wa.qpl.cc.cd
 waf.301.it.com
