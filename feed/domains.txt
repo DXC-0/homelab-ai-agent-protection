@@ -413,7 +413,6 @@ artex.luminousthicket.com
 artex.maared-eg.com
 artex.matadepera.eu
 artex.maycon.cloud
-artex.midastg.net
 artex.modole.date
 artex.murtazau.xyz
 artex.myddls.com
