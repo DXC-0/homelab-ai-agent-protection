@@ -375,6 +375,7 @@ artex.belajarlinux.id
 artex.bojemoi.me
 artex.bol-online.com
 artex.bolaxax.cloud
+artex.budgetpick.online
 artex.byllbyll.com
 artex.bymn.cn
 artex.ciellolabs.com
