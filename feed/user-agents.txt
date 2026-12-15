@@ -8,6 +8,7 @@ artex-enrich
 artex-sni-scan
 bifrostbaseline
 blitzstrike
+bugbountyplatform
 bugtraceai
 bugtraceai-api
 bugtraceai-authprobe
