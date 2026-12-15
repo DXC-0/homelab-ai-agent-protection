@@ -376,7 +376,6 @@ artex.bol-online.com
 artex.bolaxax.cloud
 artex.byllbyll.com
 artex.bymn.cn
-artex.changqiqi.online
 artex.ciellolabs.com
 artex.clim-servicehub.site
 artex.consdns.com
