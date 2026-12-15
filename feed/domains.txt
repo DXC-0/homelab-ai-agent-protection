@@ -435,7 +435,6 @@ artex.sbs
 artex.sbs.me.uk
 artex.securi.web.id
 artex.shenlin.black
-artex.shentcs.xyz
 artex.sitefox.eu.org
 artex.softlabs-dev.cloud
 artex.softskills.ci
