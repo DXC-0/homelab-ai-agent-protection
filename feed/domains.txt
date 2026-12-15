@@ -364,7 +364,6 @@ artex.297408.xyz
 artex.39.107.71.238.sslip.io
 artex.45.9.17.42.sslip.io
 artex.94-198-190-22.sslip.io
-artex.95-111-247-22.sslip.io
 artex.ai369.tech
 artex.airora.cz
 artex.ami.exchange
