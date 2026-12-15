@@ -451,6 +451,7 @@
 ||artex.leonc.asia^
 ||artex.lm3114.com^
 ||artex.lol^
+||artex.longcuto.com^
 ||artex.luminousthicket.com^
 ||artex.maared-eg.com^
 ||artex.mahdi.im^
@@ -475,6 +476,8 @@
 ||artex.plentyy.top^
 ||artex.proadvert.store^
 ||artex.razure.ink^
+||artex.redshield24.com^
+||artex.sbs^
 ||artex.sbs.me.uk^
 ||artex.securi.web.id^
 ||artex.shenlin.black^
@@ -511,6 +514,7 @@
 ||artexai.supernovalabs.cloud^
 ||artexcloud.cc^
 ||artexjp.766544.xyz^
+||artexsec.it^
 ||artx.noteduco342.ir^
 ||artx.veli.ai^
 ||arx.feiyangapi.com^
@@ -572,6 +576,7 @@
 ||btccasino-vaidebet.win^
 ||bugtraceai.zero-x.cloud^
 ||bus.veyrix-ai.com^
+||cancanstzhuanjia.ydbfla.my^
 ||cang-telegram.com.cn^
 ||cc.hackrss.net^
 ||chao-telegram.com.cn^
@@ -728,6 +733,7 @@
 ||kanban.fmercadovela.tech^
 ||kkopqqqqc.top^
 ||kosrtb.shop^
+||kris.baby^
 ||kz99-sdtcasino.fun^
 ||laineverstop.com^
 ||laowang.help^
@@ -883,6 +889,7 @@
 ||va.amir.cam^
 ||veyrix-ai.com^
 ||viperbot.deadcowlab.tech^
+||vps-7ee57543.vps.ovh.ca^
 ||vps-8b177eed.vps.ovh.ca^
 ||vps-ece7a950.vps.rcld.dev^
 ||vps-fed88b8d.vps.ovh.ca^
