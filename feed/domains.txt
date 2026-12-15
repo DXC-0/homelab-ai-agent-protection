@@ -462,7 +462,6 @@ artex.yeojs.dev
 artex.yrlk.io
 artex.zhuzihan.com
 artex2.tokukago.jp
-artexai.supernovalabs.cloud
 artexcloud.cc
 artexjp.766544.xyz
 artexsec.it
