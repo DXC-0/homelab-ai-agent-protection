@@ -389,6 +389,7 @@ art.clarity-fms.click
 art.ibicyber.au
 art.wzyyc.com
 arte.ridey.cc
+artex-147-90-205-185.sslip.io
 artex-cn.zhangxuemin.work
 artex-global.audit.evmlib.com
 artex-lab.itsmillan.com
