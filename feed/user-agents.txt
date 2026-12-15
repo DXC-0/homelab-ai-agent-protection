@@ -21,6 +21,7 @@ clearwing
 clearwing-asm
 cybermes
 cyberstrike
+cyberstrikeai
 cyberstrikeai-webshell
 decepticon
 decepticon-http-sandbox
