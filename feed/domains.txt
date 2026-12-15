@@ -429,7 +429,6 @@ artex.oinkie.top
 artex.oracle-arm.ballenkk.com
 artex.otagate.io
 artex.plentyy.top
-artex.proadvert.store
 artex.razure.ink
 artex.redshield24.com
 artex.sbs
