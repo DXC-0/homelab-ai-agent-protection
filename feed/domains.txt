@@ -396,6 +396,7 @@ artex.dideban.click
 artex.djkang.dev
 artex.dku.digital
 artex.donc.top
+artex.dpdns.org
 artex.eaya.top
 artex.exora-group.com
 artex.flippi.co
