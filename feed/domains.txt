@@ -397,6 +397,7 @@ artex.darklens.report
 artex.demo.lamisecportal.co.kr
 artex.dev-one.live
 artex.dev.scinops.ae
+artex.devopsec.online
 artex.dideban.click
 artex.djkang.dev
 artex.dku.digital
