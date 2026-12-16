@@ -395,6 +395,7 @@ artex.cwbackoffice.xyz
 artex.daqg.top
 artex.darklens.report
 artex.demo.lamisecportal.co.kr
+artex.dev-one.live
 artex.dev.scinops.ae
 artex.dideban.click
 artex.djkang.dev
