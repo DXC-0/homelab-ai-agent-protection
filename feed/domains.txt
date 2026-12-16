@@ -646,6 +646,7 @@ p5.m0d9.me
 pent.pdgit.fr
 pentagi-pentest.additiv.dev
 pentagi.apps.cyberhunter.fr
+pentagi.binary3.eu
 pentagi.devops.acasia.com
 pentagi.krino.uk
 pentagi.migophotos.com
