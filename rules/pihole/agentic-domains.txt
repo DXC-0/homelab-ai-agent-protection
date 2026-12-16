@@ -320,6 +320,7 @@
 49-51-251-174.sslip.io
 51.38.223.57.nip.io
 551kefu1.com
+62-83-105-173.nip.io
 64-235-39-32.sslip.io
 64-81-113-87.sslip.io
 6vir.lol
@@ -395,6 +396,7 @@ artex.dideban.click
 artex.djkang.dev
 artex.dku.digital
 artex.donc.top
+artex.dpdns.org
 artex.eaya.top
 artex.exora-group.com
 artex.flippi.co
@@ -494,6 +496,7 @@ blastercomet.online
 bot.afun.edu.bi
 bugtraceai.zero-x.cloud
 bus.veyrix-ai.com
+byoicm.localtest7.yeastardigital.com
 cancanstzhuanjia.ydbfla.my
 cang-telegram.com.cn
 cc.hackrss.net
@@ -518,6 +521,7 @@ cyber-rootca001.as4837.cc
 cyber.fak.rest
 cyber1.f.artlive.space
 cyberale.si
+cyberstrike.yucc.xyz
 dachui.info
 dash.chzai.top
 dashwebsecur.my.id
@@ -527,6 +531,7 @@ dian-telegram.com.cn
 dnsiege.fun
 doable.cn
 dong-telegram.com.cn
+dsh.xueshufeng.top
 dsvxczesf.eu.cc
 duan-telegram.com.cn
 els.cam
@@ -537,6 +542,7 @@ feng-telegram.com.cn
 findrisk.wpmta.com
 fisheye-webdesign.co.uk
 fku.newsnow.cfd
+fku.rts1fbk2exj22ej.icu
 frostpeakselkie.click
 fun88-trangchu.com
 furyhex.com
@@ -565,6 +571,7 @@ hermes.botmind.tech
 hermes.byaway.cc.cd
 hermes.crm-ia.org
 hermes.holomoc.com
+hermes.hongshengwanju.cn
 hermes.longbeauty.cn
 hermes.lumidyn.com
 hermes.melihkarasu.com
@@ -592,6 +599,7 @@ jpentest.cv
 juggedbyching.xyz
 k00ppc.com
 kanban.fmercadovela.tech
+kezi.global-tix.co
 kkopqqqqc.top
 kosrtb.shop
 kris.baby
@@ -637,9 +645,17 @@ pentagi.taylanekin.com.tr
 pentest.er4pwn.com
 pentest.keyrastore.my
 pentest.thepain.dev
+pentest.thevimala.com
 pentex.stupids.me
 pg1111.u1s1.uk
 poseidonsphynx.online
+pt1.seliselocal.com
+pt2.seliselocal.com
+pt3.seliselocal.com
+pt4.seliselocal.com
+pt5.seliselocal.com
+pt6.seliselocal.com
+pt7.seliselocal.com
 pulseledger1.com
 qwer.abrdns.com
 red.veyoidea.com
@@ -677,6 +693,7 @@ skinjins.chickenkiller.com
 slotrb.cfd
 sm.b0000.mx
 snapemarble.click
+soclabs.my.id
 speederdumbledore.site
 st.dollars.icu
 st.gunzi.me
@@ -723,6 +740,7 @@ www.551kefu1.com
 www.80aj.com
 www.agent.louisphilippe.ca
 www.alexflux.com
+www.apitk.cn
 www.baon-telegram.com.cn
 www.changqiqi.online
 www.chen9377.top
@@ -767,5 +785,6 @@ yd.ugyuym.com
 ydbfla.my
 ylzztsub.win
 zhubo.shaoqinglabs.com
+zk.iaijz.top
 zuei.dywo.top
 zuha.kazuha.cyou
