@@ -374,6 +374,7 @@ artex.94-198-190-22.sslip.io
 artex.ai369.tech
 artex.airora.cz
 artex.ansy-dev.my.id
+artex.aqwl.top
 artex.astraheberg.fr
 artex.audit.evmlib.com
 artex.baiyuanyun.cn
@@ -426,6 +427,7 @@ artex.lol
 artex.longcuto.com
 artex.luminousthicket.com
 artex.maared-eg.com
+artex.maogesuibi.com
 artex.matadepera.eu
 artex.maycon.cloud
 artex.meeswindhouwer.nl
@@ -483,6 +485,7 @@ artex.zhuzihan.com
 artex2.tokukago.jp
 artexcloud.cc
 artexjp.766544.xyz
+artexjp.hanashi.online
 artexsec.it
 artx.noteduco342.ir
 artx.veli.ai
@@ -498,6 +501,7 @@ av.run
 aws.astrounder.com
 ax.tianshux.com
 becooll.org
+bingo.hongcherry.top
 bjh3.wechatzp.com
 black-stage.int.finetiks.com
 black.venlacy.com
@@ -563,6 +567,7 @@ geng-telegram.com.cn
 getdropscope.com
 gimlicedar.site
 girtasf.top
+gostodebuceta.icu
 gravitylotus.site
 gw.homesweetlab.com.br
 h5.aq-fi.com
@@ -575,6 +580,7 @@ heiwa.vip
 hermes-api.crm-ia.org
 hermes.aiduosoft.com
 hermes.alkhwarizmi.pro
+hermes.andikakun.web.id
 hermes.bawol13.cloud
 hermes.blockframe.cloud
 hermes.botmind.tech
@@ -587,6 +593,7 @@ hermes.lumidyn.com
 hermes.melihkarasu.com
 hermes.memly.site
 hermes.sherui.cn
+hermes.tonedad.com
 hermes.v-decent.org
 hermes11.996878.xyz
 hh9088.com
@@ -596,6 +603,7 @@ hku.geteway1-guangjintech.com
 hms.wa.lixuebo.cn
 huangyinxun.147.124.211.252.nip.io
 hunter.privatehash.online
+iigor-ai.online
 inference.cyberdefforge.com
 info.oudnetwork.cloud
 ios.gossamergrae.shop
@@ -604,6 +612,7 @@ itqpxykl.f9golabkaugb3u7x.icu
 jarvis.collegeconnect4u.in
 jd.xinge168.net
 jedidiagon.online
+jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
 juggedbyching.xyz
@@ -705,6 +714,7 @@ shouwangzhe.anshouxinxi.com.cn
 si-telegram.com.cn
 sinasalimipourssp.fun
 skinjins.chickenkiller.com
+skyrew.com
 slotrb.cfd
 sm.b0000.mx
 snapemarble.click
@@ -745,6 +755,7 @@ vps4-test.allanuxweb.com
 vsem.network
 waf.301.it.com
 wangfengai.xyz
+wdcgev.cc
 wolfdensharp.online
 woshiwudidaheike.cc
 wppostai.com
@@ -770,6 +781,7 @@ www.demonrate.com
 www.feacvbyu.com
 www.fisheye-webdesign.co.uk
 www.fun88-trangchu.com
+www.gostodebuceta.icu
 www.guanlansec.com
 www.hamburger22.top
 www.hasdhsaf2233.shop
@@ -788,9 +800,11 @@ www.riku88.cfd
 www.rina66.icu
 www.savaidkhan.com
 www.sinasalimipourssp.fun
+www.skyrew.com
 www.std999.my
 www.strike316.ai
 www.umb.ch
+www.wdcgev.cc
 www.ydbfla.my
 x.rataria.cc
 x8k2q9v.pedrich.pro
