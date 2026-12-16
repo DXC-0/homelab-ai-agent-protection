@@ -326,6 +326,7 @@
 6vir.lol
 8.222.176.8.sslip.io
 9.69bm.top
+a.gopay.im
 a2.cyberstrikeai.cn
 a3.cyberstrikeai.cn
 a3.dashsen.com
@@ -337,6 +338,7 @@ aiduanju.click
 aipig.world
 aiqxxdycrpochnn.top
 ajonsondo.mongoliapoker.com
+anakpan.tech
 anti-judol-artex.huzstudio.site
 api.xueshufeng.top
 app.horda.si
@@ -371,6 +373,7 @@ artex.45.9.17.42.sslip.io
 artex.94-198-190-22.sslip.io
 artex.ai369.tech
 artex.airora.cz
+artex.ansy-dev.my.id
 artex.astraheberg.fr
 artex.audit.evmlib.com
 artex.baiyuanyun.cn
@@ -379,6 +382,7 @@ artex.belajarlinux.id
 artex.bojemoi.me
 artex.bol-online.com
 artex.bolaxax.cloud
+artex.brainfc.uk
 artex.budgetpick.online
 artex.byllbyll.com
 artex.bymn.cn
@@ -391,7 +395,9 @@ artex.cwbackoffice.xyz
 artex.daqg.top
 artex.darklens.report
 artex.demo.lamisecportal.co.kr
+artex.dev-one.live
 artex.dev.scinops.ae
+artex.devopsec.online
 artex.dideban.click
 artex.djkang.dev
 artex.dku.digital
@@ -400,6 +406,7 @@ artex.dpdns.org
 artex.eaya.top
 artex.exora-group.com
 artex.flippi.co
+artex.forwardai.dev
 artex.fukoai.xyz
 artex.fuxinggz.xyz
 artex.gdocea.xyz
@@ -423,6 +430,7 @@ artex.matadepera.eu
 artex.maycon.cloud
 artex.meeswindhouwer.nl
 artex.modole.date
+artex.muhammadali.space
 artex.murtazau.xyz
 artex.myddls.com
 artex.mylinuxbsd.com
@@ -480,6 +488,7 @@ artx.noteduco342.ir
 artx.veli.ai
 arx.feiyangapi.com
 at.bwzz.de
+at.wispai.info
 athena.dikapersonal.my.id
 atrex.xbxb.eu
 atx.cpost-ko.com
@@ -494,6 +503,7 @@ black-stage.int.finetiks.com
 black.venlacy.com
 blastercomet.online
 bot.afun.edu.bi
+boxcar-zexhibits.com
 bugtraceai.zero-x.cloud
 bus.veyrix-ai.com
 byoicm.localtest7.yeastardigital.com
@@ -614,6 +624,7 @@ lw.huoiaia.com
 lyrawolf.online
 matatuhan.myinvite.my.id
 max.ccmax.sh
+maxhaha.cloud
 mbzgttksk01.hgtd.top
 menglusec.com
 monitoring-artexpentesting-mjxsbm-0268ce-103-158-28-202.sslip.io
@@ -627,6 +638,7 @@ oao.monster
 one.kcxmc00.com
 openclaw.idrandom.icu
 orion.xxpisalvps.online
+ospcx.info
 oudnetwork.cloud
 overhang-dracarays.com
 p-agi.virtko.com
@@ -634,6 +646,7 @@ p5.m0d9.me
 pent.pdgit.fr
 pentagi-pentest.additiv.dev
 pentagi.apps.cyberhunter.fr
+pentagi.binary3.eu
 pentagi.devops.acasia.com
 pentagi.krino.uk
 pentagi.migophotos.com
@@ -642,6 +655,7 @@ pentagi.oaiopen.cn
 pentagi.ovncr.vn
 pentagi.played.ir
 pentagi.taylanekin.com.tr
+pentagi.voidlinemc.de
 pentest.er4pwn.com
 pentest.keyrastore.my
 pentest.thepain.dev
@@ -680,6 +694,7 @@ sec.091016.icu
 secops.dhabara.com
 secure.mysalahmat.store
 secure.taslbom.com
+security.internal.pallakatechno.co.id
 security.primefoundry.com.br
 sentinel.uwxnaeh.kdns.fr
 sharpsobek.click
@@ -696,7 +711,9 @@ snapemarble.click
 soclabs.my.id
 speederdumbledore.site
 st.dollars.icu
+st.gaozhibo.shop
 st.gunzi.me
+staging.artex.sbs
 staging.hackerbob.ai
 static.56.222.78.5.clients.your-server.de
 strike316.ai
