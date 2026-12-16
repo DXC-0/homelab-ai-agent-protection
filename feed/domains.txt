@@ -406,6 +406,7 @@ artex.dpdns.org
 artex.eaya.top
 artex.exora-group.com
 artex.flippi.co
+artex.forwardai.dev
 artex.fukoai.xyz
 artex.fuxinggz.xyz
 artex.gdocea.xyz
