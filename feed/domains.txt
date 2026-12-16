@@ -694,6 +694,7 @@ sec.091016.icu
 secops.dhabara.com
 secure.mysalahmat.store
 secure.taslbom.com
+security.internal.pallakatechno.co.id
 security.primefoundry.com.br
 sentinel.uwxnaeh.kdns.fr
 sharpsobek.click
