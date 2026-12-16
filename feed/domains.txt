@@ -560,6 +560,7 @@ hermes-api.crm-ia.org
 hermes.aiduosoft.com
 hermes.alkhwarizmi.pro
 hermes.bawol13.cloud
+hermes.blockframe.cloud
 hermes.botmind.tech
 hermes.byaway.cc.cd
 hermes.crm-ia.org
