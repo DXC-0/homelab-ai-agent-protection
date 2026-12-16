@@ -449,6 +449,7 @@ artex.softskills.ci
 artex.st2l.tech
 artex.talkuza.pro
 artex.tcgpackers.com
+artex.testee.vip
 artex.truel1.com
 artex.tusker.net.au
 artex.tutugame.asia
