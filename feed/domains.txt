@@ -700,6 +700,7 @@ pentagi.taylanekin.com.tr
 pentagi.voidlinemc.de
 pentest.er4pwn.com
 pentest.keyrastore.my
+pentest.telecloud.co.za
 pentest.thepain.dev
 pentest.thevimala.com
 pentex.stupids.me
