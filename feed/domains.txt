@@ -493,6 +493,7 @@ artex.ydbfla.my
 artex.yeojs.dev
 artex.yrlk.io
 artex.zhuzihan.com
+artex.zollo.net
 artex2.tokukago.jp
 artexcloud.cc
 artexjp.766544.xyz
