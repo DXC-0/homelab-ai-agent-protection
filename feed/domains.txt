@@ -385,6 +385,7 @@ artex.audit.evmlib.com
 artex.backend.top1frost.pl
 artex.baiyuanyun.cn
 artex.baldrailers.com
+artex.bbhunter.ru
 artex.belajarlinux.id
 artex.bojemoi.me
 artex.bol-online.com
