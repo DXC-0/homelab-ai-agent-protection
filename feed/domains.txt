@@ -465,6 +465,7 @@ artex.sitefox.eu.org
 artex.softlabs-dev.cloud
 artex.softskills.ci
 artex.st2l.tech
+artex.syniqsolutions.co.za
 artex.talkuza.pro
 artex.tcgpackers.com
 artex.testee.vip
