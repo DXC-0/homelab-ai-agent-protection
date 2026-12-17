@@ -681,6 +681,7 @@ pentagi.agenciablack.pro
 pentagi.apps.cyberhunter.fr
 pentagi.binary3.eu
 pentagi.devops.acasia.com
+pentagi.foiumaideia.com
 pentagi.krino.uk
 pentagi.migophotos.com
 pentagi.myhosted.site
