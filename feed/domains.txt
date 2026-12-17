@@ -668,6 +668,7 @@ p-agi.virtko.com
 p5.m0d9.me
 pent.pdgit.fr
 pentagi-pentest.additiv.dev
+pentagi.agenciablack.pro
 pentagi.apps.cyberhunter.fr
 pentagi.binary3.eu
 pentagi.devops.acasia.com
