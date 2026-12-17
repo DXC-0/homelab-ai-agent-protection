@@ -327,6 +327,7 @@
 8.222.176.8.sslip.io
 9.69bm.top
 a.gopay.im
+a.phr33k.net
 a2.cyberstrikeai.cn
 a3.cyberstrikeai.cn
 a3.dashsen.com
@@ -355,6 +356,7 @@ armur.ai
 art.361.vc
 art.apps.salestechsupport.cloudferro.com
 art.clarity-fms.click
+art.eternitytek.com
 art.eternolab.com.br
 art.ibicyber.au
 art.wzyyc.com
@@ -417,6 +419,8 @@ artex.hash-agent.cn
 artex.heikeji.me
 artex.hk4w.lat
 artex.hongpengai.cloud
+artex.infogmail.top
+artex.jmx.world
 artex.kaikaixinxinhahaha.xyz
 artex.kuningmeng.xyz
 artex.labs.ts.ai.shipgl.in
@@ -440,6 +444,7 @@ artex.naryalabs.tech
 artex.navexor.top
 artex.nocode-automatisation.com
 artex.noraneko.cc
+artex.norfld.tech
 artex.nossobonde.com.br
 artex.noteduco342.ir
 artex.nu11.me
@@ -449,6 +454,7 @@ artex.oracle-arm.ballenkk.com
 artex.otagate.io
 artex.plentyy.top
 artex.razure.ink
+artex.rbtagent.cc
 artex.redshield24.com
 artex.sbs
 artex.sbs.me.uk
@@ -459,6 +465,7 @@ artex.sitefox.eu.org
 artex.softlabs-dev.cloud
 artex.softskills.ci
 artex.st2l.tech
+artex.syniqsolutions.co.za
 artex.talkuza.pro
 artex.tcgpackers.com
 artex.testee.vip
@@ -468,6 +475,7 @@ artex.tutugame.asia
 artex.veedoo.dev
 artex.velkaro.app.br
 artex.viently.co.uk
+artex.voicesocket.com
 artex.vsem.work
 artex.webshell.top
 artex.wpshop.top
@@ -508,6 +516,7 @@ black.venlacy.com
 blastercomet.online
 bot.afun.edu.bi
 boxcar-zexhibits.com
+btai.skyred007.site
 bugtraceai.zero-x.cloud
 bus.veyrix-ai.com
 byoicm.localtest7.yeastardigital.com
@@ -531,6 +540,7 @@ coruscantmordor.click
 cryptoarb.pro
 cs.ats808.top
 csai.zhangchangxin.cn
+ct.ai08.net
 cyber-rootca001.as4837.cc
 cyber.fak.rest
 cyber1.f.artlive.space
@@ -540,6 +550,7 @@ dachui.info
 dash.chzai.top
 dashwebsecur.my.id
 deciber.servehttp.com
+deepaudit.kys.best
 dev.vipporns1.xyz
 dian-telegram.com.cn
 dnsiege.fun
@@ -576,6 +587,7 @@ hack2.open-traffic.com
 hallowluke.com
 hamburger22.top
 hasdhsaf2233.shop
+hdhsjjh02.hgtd.top
 heiwa.vip
 hermes-api.crm-ia.org
 hermes.aiduosoft.com
@@ -600,6 +612,7 @@ hh9088.com
 hk.91kiss.com
 hk.winsms.cc
 hku.geteway1-guangjintech.com
+hmedash.peditx.ir
 hms.wa.lixuebo.cn
 huangyinxun.147.124.211.252.nip.io
 hunter.privatehash.online
@@ -610,6 +623,7 @@ ios.gossamergrae.shop
 irautism.org
 itqpxykl.f9golabkaugb3u7x.icu
 jarvis.collegeconnect4u.in
+jd.ai08.net
 jd.xinge168.net
 jedidiagon.online
 jp-sec.kitten443.dev
@@ -654,6 +668,7 @@ p-agi.virtko.com
 p5.m0d9.me
 pent.pdgit.fr
 pentagi-pentest.additiv.dev
+pentagi.agenciablack.pro
 pentagi.apps.cyberhunter.fr
 pentagi.binary3.eu
 pentagi.devops.acasia.com
@@ -703,6 +718,7 @@ sec.091016.icu
 secops.dhabara.com
 secure.mysalahmat.store
 secure.taslbom.com
+securewebaccess.it
 security.internal.pallakatechno.co.id
 security.primefoundry.com.br
 sentinel.uwxnaeh.kdns.fr
@@ -720,6 +736,7 @@ sm.b0000.mx
 snapemarble.click
 soclabs.my.id
 speederdumbledore.site
+spotlight-oxndrew.com
 st.dollars.icu
 st.gaozhibo.shop
 st.gunzi.me
