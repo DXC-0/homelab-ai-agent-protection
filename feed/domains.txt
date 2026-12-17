@@ -382,6 +382,7 @@ artex.antoinelaborderie.com
 artex.aqwl.top
 artex.astraheberg.fr
 artex.audit.evmlib.com
+artex.backend.top1frost.pl
 artex.baiyuanyun.cn
 artex.baldrailers.com
 artex.belajarlinux.id
