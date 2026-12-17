@@ -419,6 +419,7 @@ artex.hash-agent.cn
 artex.heikeji.me
 artex.hk4w.lat
 artex.hongpengai.cloud
+artex.infogmail.top
 artex.kaikaixinxinhahaha.xyz
 artex.kuningmeng.xyz
 artex.labs.ts.ai.shipgl.in
