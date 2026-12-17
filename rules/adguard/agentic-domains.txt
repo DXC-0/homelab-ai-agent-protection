@@ -352,6 +352,7 @@
 ||ar.huoiaia.com^
 ||ar.mohackz.cloud^
 ||ar.qo8.cn^
+||argus.nge.pet^
 ||argus.vexxx.org^
 ||armur.ai^
 ||art.361.vc^
@@ -377,6 +378,7 @@
 ||artex.ai369.tech^
 ||artex.airora.cz^
 ||artex.ansy-dev.my.id^
+||artex.antoinelaborderie.com^
 ||artex.aqwl.top^
 ||artex.astraheberg.fr^
 ||artex.audit.evmlib.com^
@@ -422,6 +424,7 @@
 ||artex.heikeji.me^
 ||artex.hk4w.lat^
 ||artex.hongpengai.cloud^
+||artex.htole.top^
 ||artex.infogmail.top^
 ||artex.jmx.world^
 ||artex.kaikaixinxinhahaha.xyz^
@@ -468,6 +471,7 @@
 ||artex.softlabs-dev.cloud^
 ||artex.softskills.ci^
 ||artex.st2l.tech^
+||artex.startai.cv^
 ||artex.syniqsolutions.co.za^
 ||artex.talkuza.pro^
 ||artex.tcgpackers.com^
@@ -525,6 +529,7 @@
 ||bugtraceai.zero-x.cloud^
 ||bus.veyrix-ai.com^
 ||byoicm.localtest7.yeastardigital.com^
+||callmekoko.cv^
 ||cancanstzhuanjia.ydbfla.my^
 ||cang-telegram.com.cn^
 ||cc.hackrss.net^
@@ -535,6 +540,7 @@
 ||charox.my.id^
 ||chen9377.top^
 ||chfin.icu^
+||chidun.cc^
 ||chun-telegram.com.cn^
 ||cloud.3-26-177-226.sslip.io^
 ||cloud.sinytra.de^
@@ -657,6 +663,7 @@
 ||matatuhan.myinvite.my.id^
 ||max.ccmax.sh^
 ||maxhaha.cloud^
+||mbg.alphastock.cfd^
 ||mbzgttksk01.hgtd.top^
 ||menglusec.com^
 ||monitoring-artexpentesting-mjxsbm-0268ce-103-158-28-202.sslip.io^
@@ -688,10 +695,12 @@
 ||pentagi.oaiopen.cn^
 ||pentagi.ovncr.vn^
 ||pentagi.played.ir^
+||pentagi.preview.casus.co^
 ||pentagi.taylanekin.com.tr^
 ||pentagi.voidlinemc.de^
 ||pentest.er4pwn.com^
 ||pentest.keyrastore.my^
+||pentest.telecloud.co.za^
 ||pentest.thepain.dev^
 ||pentest.thevimala.com^
 ||pentex.stupids.me^
@@ -768,6 +777,7 @@
 ||test.longbeauty.cn^
 ||test.tigerpark.top^
 ||thronedothraki.online^
+||tian911.xyz^
 ||townhouseagent.org^
 ||tunnhsskd.site^
 ||two.kcxmc00.com^
@@ -800,6 +810,7 @@
 ||www.baon-telegram.com.cn^
 ||www.changqiqi.online^
 ||www.chen9377.top^
+||www.chidun.cc^
 ||www.chimer.top^
 ||www.cremyin.com^
 ||www.cyberstrikeai.cn^
@@ -834,6 +845,7 @@
 ||www.umb.ch^
 ||www.wdcgev.cc^
 ||www.ydbfla.my^
+||www.zhanqun.me^
 ||x.rataria.cc^
 ||x8k2q9v.pedrich.pro^
 ||xalgorix-pentest.additiv.dev^
@@ -843,6 +855,7 @@
 ||yd.ugyuym.com^
 ||ydbfla.my^
 ||ylzztsub.win^
+||zhanqun.me^
 ||zhubo.shaoqinglabs.com^
 ||zk.iaijz.top^
 ||zuei.dywo.top^
