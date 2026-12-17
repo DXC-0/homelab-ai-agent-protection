@@ -382,8 +382,10 @@
 ||artex.aqwl.top^
 ||artex.astraheberg.fr^
 ||artex.audit.evmlib.com^
+||artex.backend.top1frost.pl^
 ||artex.baiyuanyun.cn^
 ||artex.baldrailers.com^
+||artex.bbhunter.ru^
 ||artex.belajarlinux.id^
 ||artex.bojemoi.me^
 ||artex.bol-online.com^
@@ -432,6 +434,7 @@
 ||artex.labs.ts.ai.shipgl.in^
 ||artex.ledge.best^
 ||artex.leonc.asia^
+||artex.llwebsite.fr^
 ||artex.lm3114.com^
 ||artex.lol^
 ||artex.longcuto.com^
@@ -504,6 +507,7 @@
 ||artexjp.766544.xyz^
 ||artexjp.hanashi.online^
 ||artexsec.it^
+||artwork.soldec.xyz^
 ||artx.noteduco342.ir^
 ||artx.veli.ai^
 ||arx.feiyangapi.com^
@@ -512,6 +516,7 @@
 ||athena.dikapersonal.my.id^
 ||atrex.xbxb.eu^
 ||atx.cpost-ko.com^
+||atx.ctnbcls.top^
 ||audit.evmlib.com^
 ||aupen.speerity.net^
 ||av.run^
@@ -674,6 +679,7 @@
 ||nvidia.la^
 ||nycbigwholesale.com^
 ||oao.monster^
+||olympusslate.com^
 ||one.kcxmc00.com^
 ||openclaw.idrandom.icu^
 ||orion.xxpisalvps.online^
@@ -772,6 +778,7 @@
 ||suncrow.ave-point.com^
 ||support.fisheye-webdesign.co.uk^
 ||swap-defixstock.com^
+||telkomm.id^
 ||test.fbaudet.fr^
 ||test.linyu1995.cn^
 ||test.longbeauty.cn^
@@ -794,6 +801,7 @@
 ||waf.301.it.com^
 ||wangfengai.xyz^
 ||wdcgev.cc^
+||wengwengguaishou.tech^
 ||wolfdensharp.online^
 ||woshiwudidaheike.cc^
 ||wppostai.com^
@@ -807,6 +815,7 @@
 ||www.agent.louisphilippe.ca^
 ||www.alexflux.com^
 ||www.apitk.cn^
+||www.artwork.soldec.xyz^
 ||www.baon-telegram.com.cn^
 ||www.changqiqi.online^
 ||www.chen9377.top^
