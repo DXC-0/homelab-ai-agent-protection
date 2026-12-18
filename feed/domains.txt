@@ -894,6 +894,7 @@ chongzhou.jvzmqr.cn
 chongzuo.hmytlw.cn
 chun-telegram.com.cn
 chuxiong.bmzryw.cn
+chuxiong.hmytlw.cn
 cloud.3-26-177-226.sslip.io
 cloud.sinytra.de
 cockatricepinnacle.com
