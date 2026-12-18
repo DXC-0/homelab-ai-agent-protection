@@ -1465,6 +1465,7 @@ jimo.powpcgx.cn
 jin.gbybsc.cn
 jin.powpcgx.cn
 jinan.enbgul.cn
+jinan.silversoul.cn
 jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
