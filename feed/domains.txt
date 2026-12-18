@@ -1194,6 +1194,7 @@ guixi.jvzmqr.cn
 guiyang.jvzmqr.cn
 guiyang.powpcgx.cn
 guiyang.silversoul.cn
+guizhou.gbybsc.cn
 gw.homesweetlab.com.br
 h5.aq-fi.com
 hack.open-traffic.com
