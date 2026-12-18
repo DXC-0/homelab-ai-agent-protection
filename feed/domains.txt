@@ -1415,6 +1415,7 @@ jedidiagon.online
 jiading.hmxtfk.cn
 jiajiang.enbgul.cn
 jiamusi.enbgul.cn
+jiamusi.jvzmqr.cn
 jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
