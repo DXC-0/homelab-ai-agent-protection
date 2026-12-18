@@ -679,6 +679,7 @@ artex.shenlin.black
 artex.sitefox.eu.org
 artex.softlabs-dev.cloud
 artex.softskills.ci
+artex.softwaresekolah.io
 artex.st2l.tech
 artex.startai.cv
 artex.syniqsolutions.co.za
