@@ -1463,6 +1463,7 @@ jieyang.hmytlw.cn
 jimo.bmzryw.cn
 jimo.powpcgx.cn
 jin.gbybsc.cn
+jin.powpcgx.cn
 jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
