@@ -1477,6 +1477,7 @@ jinghong.enbgul.cn
 jinghong.hmytlw.cn
 jinghong.jvzmqr.cn
 jingmen.hmytlw.cn
+jingmen.powpcgx.cn
 jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
