@@ -1176,6 +1176,7 @@ guangping.powpcgx.cn
 guangshan.silversoul.cn
 guangshui.gbybsc.cn
 guangshui.hmxtfk.cn
+guangshui.powpcgx.cn
 gw.homesweetlab.com.br
 h5.aq-fi.com
 hack.open-traffic.com
