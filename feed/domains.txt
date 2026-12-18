@@ -2742,6 +2742,7 @@ yongkang.powpcgx.cn
 yongqing.bmzryw.cn
 yongqing.hmytlw.cn
 yongqing.nhhrrz.cn
+yongqing.powpcgx.cn
 zhanqun.me
 zhubo.shaoqinglabs.com
 zk.iaijz.top
