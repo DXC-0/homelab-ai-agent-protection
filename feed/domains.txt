@@ -701,6 +701,7 @@ artex.velkaro.app.br
 artex.viently.co.uk
 artex.voicesocket.com
 artex.vsem.work
+artex.wangjk.icu
 artex.webshell.top
 artex.wpshop.top
 artex.wwwmint.com
