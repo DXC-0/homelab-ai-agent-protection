@@ -67,6 +67,7 @@
 ||170-106-10-101.sslip.io^
 ||170-106-35-217.sslip.io^
 ||170-106-36-52.sslip.io^
+||18003.9143.cc^
 ||188-227-196-64.sslip.io^
 ||195-3-222-251.sslip.io^
 ||39.107.71.238.sslip.io^
@@ -336,6 +337,7 @@
 ||ai.pistar.com.tr^
 ||aiadminlab.co.uk^
 ||aiduanju.click^
+||aikalao.com^
 ||aipig.world^
 ||aiqxxdycrpochnn.top^
 ||ajonsondo.mongoliapoker.com^
@@ -375,6 +377,7 @@
 ||artex.39.107.71.238.sslip.io^
 ||artex.45.9.17.42.sslip.io^
 ||artex.94-198-190-22.sslip.io^
+||artex.aeofarm.com^
 ||artex.ai369.tech^
 ||artex.airora.cz^
 ||artex.ansy-dev.my.id^
@@ -390,6 +393,7 @@
 ||artex.bojemoi.me^
 ||artex.bol-online.com^
 ||artex.bolaxax.cloud^
+||artex.bolens.dev^
 ||artex.brainfc.uk^
 ||artex.break-room.ai^
 ||artex.budgetpick.online^
@@ -415,6 +419,7 @@
 ||artex.dpdns.org^
 ||artex.eaya.top^
 ||artex.exora-group.com^
+||artex.ferferstore.com^
 ||artex.flippi.co^
 ||artex.forwardai.dev^
 ||artex.fukoai.xyz^
@@ -530,6 +535,7 @@
 ||blastercomet.online^
 ||bot.afun.edu.bi^
 ||boxcar-zexhibits.com^
+||brl.kristian.ee^
 ||btai.skyred007.site^
 ||bugtraceai.zero-x.cloud^
 ||bus.veyrix-ai.com^
@@ -569,6 +575,7 @@
 ||dashwebsecur.my.id^
 ||deciber.servehttp.com^
 ||deepaudit.kys.best^
+||default.agents.rove-ai.ru^
 ||dev.vipporns1.xyz^
 ||dian-telegram.com.cn^
 ||dnsiege.fun^
@@ -577,6 +584,7 @@
 ||dsh.xueshufeng.top^
 ||dsvxczesf.eu.cc^
 ||duan-telegram.com.cn^
+||dwijelek.my.id^
 ||els.cam^
 ||engen.qpon^
 ||fangxiangsec.com^
@@ -623,10 +631,12 @@
 ||hermes.lumidyn.com^
 ||hermes.melihkarasu.com^
 ||hermes.memly.site^
+||hermes.omniforge.fun^
 ||hermes.sherui.cn^
 ||hermes.tonedad.com^
 ||hermes.v-decent.org^
 ||hermes11.996878.xyz^
+||hexblade.deadcowlab.tech^
 ||hh9088.com^
 ||hk.91kiss.com^
 ||hk.winsms.cc^
@@ -659,6 +669,7 @@
 ||laowang.help^
 ||lcfff.com^
 ||legendaryguard.online^
+||lina.victormellado.cl^
 ||livetvip.com^
 ||liwufurniture.com^
 ||log.xmxcode.com^
@@ -671,6 +682,7 @@
 ||mbg.alphastock.cfd^
 ||mbzgttksk01.hgtd.top^
 ||menglusec.com^
+||mon.id.lv^
 ||monitoring-artexpentesting-mjxsbm-0268ce-103-158-28-202.sslip.io^
 ||ncbz.cn^
 ||neurosploitai.github.io^
@@ -722,6 +734,8 @@
 ||pulseledger1.com^
 ||qwer.abrdns.com^
 ||red.veyoidea.com^
+||red.vpt.one^
+||redai.icompaas.com^
 ||redteam.boxverse.ai^
 ||redvideo.ai^
 ||referati.ai^
@@ -746,6 +760,7 @@
 ||securewebaccess.it^
 ||security.internal.pallakatechno.co.id^
 ||security.primefoundry.com.br^
+||seila.zapto.org^
 ||sentinel.uwxnaeh.kdns.fr^
 ||sharpsobek.click^
 ||shentou.giize.com^
@@ -783,6 +798,7 @@
 ||test.linyu1995.cn^
 ||test.longbeauty.cn^
 ||test.tigerpark.top^
+||tex.kaizen-intelligence.tn^
 ||thronedothraki.online^
 ||tian911.xyz^
 ||townhouseagent.org^
@@ -813,6 +829,7 @@
 ||www.551kefu1.com^
 ||www.80aj.com^
 ||www.agent.louisphilippe.ca^
+||www.aikalao.com^
 ||www.alexflux.com^
 ||www.apitk.cn^
 ||www.artwork.soldec.xyz^
