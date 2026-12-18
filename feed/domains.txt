@@ -2123,6 +2123,7 @@ sanmenxia.enbgul.cn
 sanming.gbybsc.cn
 sanming.jvzmqr.cn
 sanming.nhhrrz.cn
+sanming.powpcgx.cn
 scan.abrha.org
 scoutapi.ip99.com
 sec.091016.icu
