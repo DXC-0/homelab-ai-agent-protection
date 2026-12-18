@@ -393,6 +393,7 @@ artex.belajarlinux.id
 artex.bojemoi.me
 artex.bol-online.com
 artex.bolaxax.cloud
+artex.bolens.dev
 artex.brainfc.uk
 artex.break-room.ai
 artex.budgetpick.online
