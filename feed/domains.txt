@@ -1440,6 +1440,7 @@ jiangyan.hmytlw.cn
 jiangyan.jvzmqr.cn
 jiangyin.gbybsc.cn
 jiangyou.bmzryw.cn
+jianou.gbybsc.cn
 jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
