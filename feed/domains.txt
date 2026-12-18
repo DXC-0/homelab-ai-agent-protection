@@ -2384,6 +2384,7 @@ waf.301.it.com
 wafangdian.hmytlw.cn
 wafangdian.jvzmqr.cn
 wangcang.jvzmqr.cn
+wangcang.powpcgx.cn
 wangfengai.xyz
 wdcgev.cc
 wengwengguaishou.tech
