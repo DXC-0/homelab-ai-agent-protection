@@ -1468,6 +1468,7 @@ jinan.enbgul.cn
 jinan.silversoul.cn
 jinchang.powpcgx.cn
 jincheng.hmxtfk.cn
+jincheng.powpcgx.cn
 jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
