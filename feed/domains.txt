@@ -1445,6 +1445,7 @@ jianou.hmytlw.cn
 jianou.powpcgx.cn
 jianwei.enbgul.cn
 jianwei.gbybsc.cn
+jianwei.powpcgx.cn
 jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
