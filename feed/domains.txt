@@ -1457,6 +1457,7 @@ jiaozhou.jvzmqr.cn
 jiaozhou.powpcgx.cn
 jiayi.hmytlw.cn
 jiayuguan.enbgul.cn
+jiexiu.powpcgx.cn
 jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
