@@ -698,6 +698,7 @@ artex.webshell.top
 artex.wpshop.top
 artex.wwwmint.com
 artex.xazz.top
+artex.xktool.top
 artex.xlith.net
 artex.xstyle-2lan.xyz
 artex.xstyle-2world.online
