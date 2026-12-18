@@ -1568,6 +1568,7 @@ laishui.jvzmqr.cn
 laishui.powpcgx.cn
 laiwu.bmzryw.cn
 laixi.bmzryw.cn
+laixi.gbybsc.cn
 laowang.help
 lcfff.com
 legendaryguard.online
