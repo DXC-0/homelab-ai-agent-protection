@@ -2721,6 +2721,7 @@ yingshan.enbgul.cn
 yingshan.gbybsc.cn
 yingshan.hmxtfk.cn
 yingtan.hmxtfk.cn
+yining.hmxtfk.cn
 ylzztsub.win
 zhanqun.me
 zhubo.shaoqinglabs.com
