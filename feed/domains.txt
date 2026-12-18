@@ -883,6 +883,7 @@ chifeng.enbgul.cn
 chifeng.jvzmqr.cn
 chishui.enbgul.cn
 chizhou.jvzmqr.cn
+chizhou.powpcgx.cn
 chun-telegram.com.cn
 cloud.3-26-177-226.sslip.io
 cloud.sinytra.de
