@@ -419,6 +419,7 @@ artex.donc.top
 artex.dpdns.org
 artex.eaya.top
 artex.exora-group.com
+artex.ferferstore.com
 artex.flippi.co
 artex.forwardai.dev
 artex.fukoai.xyz
