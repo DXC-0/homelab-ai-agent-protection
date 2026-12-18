@@ -1429,6 +1429,7 @@ jiangjin.gbybsc.cn
 jiangjin.hmxtfk.cn
 jiangjin.hmytlw.cn
 jiangmen.hmxtfk.cn
+jiangmen.jvzmqr.cn
 jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
