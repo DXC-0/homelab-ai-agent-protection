@@ -2190,6 +2190,7 @@ shengchi.gbybsc.cn
 shengchi.powpcgx.cn
 shenqiu.jvzmqr.cn
 shenqiu.nhhrrz.cn
+shenqiu.powpcgx.cn
 shentou.giize.com
 shentou.hongpengai.cloud
 shine.open-traffic.com
