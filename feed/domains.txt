@@ -2138,6 +2138,7 @@ security.internal.pallakatechno.co.id
 security.primefoundry.com.br
 seda.enbgul.cn
 seda.gbybsc.cn
+seda.hmxtfk.cn
 seila.zapto.org
 sentinel.uwxnaeh.kdns.fr
 sharpsobek.click
