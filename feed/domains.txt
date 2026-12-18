@@ -962,6 +962,7 @@ datong.powpcgx.cn
 daxing.powpcgx.cn
 daye.hmxtfk.cn
 daye.powpcgx.cn
+dayi.enbgul.cn
 deciber.servehttp.com
 deepaudit.kys.best
 default.agents.rove-ai.ru
