@@ -1461,6 +1461,7 @@ jiexiu.powpcgx.cn
 jiexiu.silversoul.cn
 jieyang.hmytlw.cn
 jimo.bmzryw.cn
+jimo.powpcgx.cn
 jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
