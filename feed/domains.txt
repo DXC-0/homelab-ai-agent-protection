@@ -1437,6 +1437,7 @@ jiangsu.silversoul.cn
 jiangxi.hmytlw.cn
 jiangxi.nhhrrz.cn
 jiangyan.hmytlw.cn
+jiangyan.jvzmqr.cn
 jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
