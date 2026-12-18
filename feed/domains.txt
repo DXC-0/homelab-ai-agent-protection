@@ -1511,6 +1511,7 @@ jiuquan.jvzmqr.cn
 jiuquan.nhhrrz.cn
 jiuquan.silversoul.cn
 jiutai.gbybsc.cn
+jiutai.hmytlw.cn
 jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
