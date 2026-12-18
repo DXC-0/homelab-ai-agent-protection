@@ -1481,6 +1481,7 @@ jingmen.powpcgx.cn
 jingxing.nhhrrz.cn
 jingxing.silversoul.cn
 jingyan.powpcgx.cn
+jingyan.silversoul.cn
 jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
