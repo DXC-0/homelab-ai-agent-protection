@@ -1513,6 +1513,7 @@ jiuquan.silversoul.cn
 jiutai.gbybsc.cn
 jiutai.hmytlw.cn
 jiutai.silversoul.cn
+jiuzhaigou.silversoul.cn
 jp-sec.kitten443.dev
 jpentest.biz.id
 jpentest.cv
