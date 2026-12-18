@@ -1285,6 +1285,7 @@ henan.hmxtfk.cn
 henan.silversoul.cn
 hengshui.hmytlw.cn
 hengshui.nhhrrz.cn
+hengshui.powpcgx.cn
 hermes-api.crm-ia.org
 hermes.aiduosoft.com
 hermes.alkhwarizmi.pro
