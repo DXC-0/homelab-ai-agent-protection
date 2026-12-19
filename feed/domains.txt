@@ -733,6 +733,7 @@ artexjp.766544.xyz
 artexjp.hanashi.online
 artexsec.it
 artwork.soldec.xyz
+artx.atos.ikomorowski.pl
 artx.noteduco342.ir
 artx.veli.ai
 arx.feiyangapi.com
