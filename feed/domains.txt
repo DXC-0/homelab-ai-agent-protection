@@ -669,6 +669,7 @@ artex.mylinuxbsd.com
 artex.naryalabs.tech
 artex.navexor.top
 artex.nocode-automatisation.com
+artex.nomadlouie.com
 artex.noraneko.cc
 artex.norfld.tech
 artex.nossobonde.com.br
