@@ -636,6 +636,7 @@ artex.gdocea.xyz
 artex.gossamergrae.shop
 artex.gregoriushastya.my.id
 artex.gunzi.me
+artex.hack.fish
 artex.hash-agent.cn
 artex.heikeji.me
 artex.hk4w.lat
