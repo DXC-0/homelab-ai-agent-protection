@@ -621,6 +621,7 @@ artex.devopsec.online
 artex.dideban.click
 artex.djkang.dev
 artex.dku.digital
+artex.dlogok.my.id
 artex.donc.top
 artex.dpdns.org
 artex.eaya.top
