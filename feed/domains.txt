@@ -629,6 +629,7 @@ artex.exora-group.com
 artex.ferferstore.com
 artex.flippi.co
 artex.forwardai.dev
+artex.fsk-tech.ru
 artex.fukoai.xyz
 artex.fuxinggz.xyz
 artex.gdocea.xyz
