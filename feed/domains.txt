@@ -689,6 +689,7 @@ artex.cronusagent.biz.id
 artex.cwbackoffice.xyz
 artex.daqg.top
 artex.darklens.report
+artex.daydream.click
 artex.demo.lamisecportal.co.kr
 artex.dev-one.live
 artex.dev.scinops.ae
