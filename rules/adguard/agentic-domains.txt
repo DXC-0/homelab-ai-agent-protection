@@ -695,6 +695,7 @@
 ||artex.297408.xyz^
 ||artex.39.107.71.238.sslip.io^
 ||artex.45.9.17.42.sslip.io^
+||artex.52hz.fyi^
 ||artex.68.64.179.48.nip.io^
 ||artex.94-198-190-22.sslip.io^
 ||artex.aeofarm.com^
@@ -798,6 +799,7 @@
 ||artex.novapowerhub.com.br^
 ||artex.nu11.me^
 ||artex.oa1.trudax.tech^
+||artex.octopy.dev^
 ||artex.oinkie.top^
 ||artex.oracle-arm.ballenkk.com^
 ||artex.otagate.io^
@@ -810,6 +812,7 @@
 ||artex.sbs^
 ||artex.sbs.me.uk^
 ||artex.scalesystemsai.co.za^
+||artex.secure.baseella.com^
 ||artex.securi.web.id^
 ||artex.shenlin.black^
 ||artex.sitefox.eu.org^
@@ -2142,6 +2145,7 @@
 ||pentagi.preview.casus.co^
 ||pentagi.taylanekin.com.tr^
 ||pentagi.voidlinemc.de^
+||pentagi.willycode.tech^
 ||pentest.er4pwn.com^
 ||pentest.keyrastore.my^
 ||pentest.telecloud.co.za^
@@ -2459,6 +2463,7 @@
 ||songzi.bmzryw.cn^
 ||speederdumbledore.site^
 ||spotlight-oxndrew.com^
+||src.godday.top^
 ||st.dollars.icu^
 ||st.gaozhibo.shop^
 ||st.gunzi.me^
@@ -2579,6 +2584,7 @@
 ||u491.silversoul.cn^
 ||uhhncsb63r-correo.cfd^
 ||useblessy.uzapi.com.br^
+||uu.hruxu.top^
 ||v2202612477554576327.hotsrv.de^
 ||v479494.silversoul.cn^
 ||va.amir.cam^
@@ -2698,6 +2704,7 @@
 ||www.blog.jvzmqr.cn^
 ||www.blog.nhhrrz.cn^
 ||www.bmzryw.cn^
+||www.cancanst.cfd^
 ||www.changfenai.cn^
 ||www.changqiqi.online^
 ||www.chen9377.top^
