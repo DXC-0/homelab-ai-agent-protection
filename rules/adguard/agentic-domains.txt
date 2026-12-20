@@ -760,6 +760,7 @@
 ||artex.hk4w.lat^
 ||artex.hongpengai.cloud^
 ||artex.htole.top^
+||artex.infinet.com.to^
 ||artex.infogmail.top^
 ||artex.iszy.cloud^
 ||artex.jixinggaozhao.co^
@@ -767,6 +768,7 @@
 ||artex.kaikaixinxinhahaha.xyz^
 ||artex.kuningmeng.xyz^
 ||artex.labs.ts.ai.shipgl.in^
+||artex.leaf.as^
 ||artex.ledge.best^
 ||artex.legin.io^
 ||artex.leonc.asia^
@@ -799,6 +801,7 @@
 ||artex.oinkie.top^
 ||artex.oracle-arm.ballenkk.com^
 ||artex.otagate.io^
+||artex.pdfviewer.cfd^
 ||artex.plentyy.top^
 ||artex.pz1ks9gv6rqy2xc4m7.icu^
 ||artex.razure.ink^
@@ -863,6 +866,7 @@
 ||at.hongcherry.top^
 ||at.wispai.info^
 ||athena.dikapersonal.my.id^
+||atrex.preview.micetribe.com^
 ||atrex.xbxb.eu^
 ||atushi.hmytlw.cn^
 ||atushi.jvzmqr.cn^
@@ -1454,6 +1458,7 @@
 ||hengshui.powpcgx.cn^
 ||hengshui.silversoul.cn^
 ||hengyang.silversoul.cn^
+||herboard.awei.homes^
 ||hermes-api.crm-ia.org^
 ||hermes.aiduosoft.com^
 ||hermes.alkhwarizmi.pro^
@@ -1476,6 +1481,7 @@
 ||hermes.tonedad.com^
 ||hermes.v-decent.org^
 ||hermes11.996878.xyz^
+||hermesai.couperai.com^
 ||hermesdash.webfullvps.com.br^
 ||hetian.jvzmqr.cn^
 ||hetian.nhhrrz.cn^
@@ -1572,6 +1578,7 @@
 ||imakeit.cn^
 ||imkjjchangde.bmzryw.cn^
 ||inference.cyberdefforge.com^
+||infinet.com.to^
 ||info.oudnetwork.cloud^
 ||info1.node-cloudfront.net^
 ||ios.gossamergrae.shop^
@@ -1726,6 +1733,7 @@
 ||kezi.global-tix.co^
 ||kkopqqqqc.top^
 ||kosrtb.shop^
+||kpay.top^
 ||kris.baby^
 ||ksdzkweixin.hmxtfk.cn^
 ||kuerle.hmytlw.cn^
@@ -2093,6 +2101,7 @@
 ||olympusslate.com^
 ||one.kcxmc00.com^
 ||openclaw.idrandom.icu^
+||openhack.0xfix.xyz^
 ||orion.xxpisalvps.online^
 ||ospcx.info^
 ||oudnetwork.cloud^
@@ -2138,6 +2147,7 @@
 ||pentest.telecloud.co.za^
 ||pentest.thepain.dev^
 ||pentest.thevimala.com^
+||pentest.vilx.io^
 ||pentex.stupids.me^
 ||pg1111.u1s1.uk^
 ||phl85.cn^
@@ -2577,6 +2587,7 @@
 ||viperbot.deadcowlab.tech^
 ||vm786887376.vipsite.in^
 ||vpnai.io^
+||vps-73dd503d.vps.rcld.dev^
 ||vps-7ee57543.vps.ovh.ca^
 ||vps-8b177eed.vps.ovh.ca^
 ||vps-a63871ab.my-advin.com^
@@ -2619,6 +2630,7 @@
 ||wenzhou.powpcgx.cn^
 ||winlogservice.com^
 ||wirasec.devopsec.online^
+||wiwi.orvane.wiki^
 ||wolfdensharp.online^
 ||woshiwudidaheike.cc^
 ||woyaofacai666.shop^
@@ -2743,6 +2755,7 @@
 ||www.share.powpcgx.cn^
 ||www.sinasalimipourssp.fun^
 ||www.skyrew.com^
+||www.slaughterculture.cn^
 ||www.std999.my^
 ||www.strike316.ai^
 ||www.tayran.site^
@@ -2869,6 +2882,7 @@
 ||xixia.hmxtfk.cn^
 ||xixia.jvzmqr.cn^
 ||xixia.nhhrrz.cn^
+||xo.fifa.xin^
 ||xpvairuichang.nhhrrz.cn^
 ||xuancheng.gbybsc.cn^
 ||xuancheng.hmxtfk.cn^
@@ -2884,6 +2898,7 @@
 ||xuyong.powpcgx.cn^
 ||xuzhou.enbgul.cn^
 ||xuzhou.powpcgx.cn^
+||xxoo.fifa.xin^
 ||y34185.silversoul.cn^
 ||y8686979.silversoul.cn^
 ||yaan.hmytlw.cn^
@@ -3002,6 +3017,7 @@
 ||yuzhong.enbgul.cn^
 ||yuzhong.jvzmqr.cn^
 ||yuzhou.jvzmqr.cn^
+||yw999.co^
 ||yyhcvzanhuang.enbgul.cn^
 ||z1224851.silversoul.cn^
 ||zahsiyongji.hmxtfk.cn^
