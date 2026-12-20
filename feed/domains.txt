@@ -780,6 +780,7 @@ artex.softskills.ci
 artex.softwaresekolah.io
 artex.st2l.tech
 artex.startai.cv
+artex.stopatk.com
 artex.symetri.tech
 artex.syniqsolutions.co.za
 artex.talkuza.pro
