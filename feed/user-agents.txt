@@ -50,6 +50,7 @@ norma
 numasec-appsec-probe
 nyxstrike
 ocellus-node
+ocellus-survey
 open-kritt-executor-view
 origin-probe-80
 pentest-ai
