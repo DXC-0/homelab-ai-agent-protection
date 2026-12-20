@@ -49,6 +49,7 @@ neurosploit-webshell
 norma
 numasec-appsec-probe
 nyxstrike
+ocellus-node
 open-kritt-executor-view
 origin-probe-80
 pentest-ai
