@@ -6,6 +6,7 @@ artex
 artex-assessment
 artex-enrich
 artex-sni-scan
+autoredteam
 bifrostbaseline
 blitzstrike
 bugbountyplatform
