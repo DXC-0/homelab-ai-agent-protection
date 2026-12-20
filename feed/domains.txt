@@ -695,6 +695,7 @@ artex.262688.xyz
 artex.297408.xyz
 artex.39.107.71.238.sslip.io
 artex.45.9.17.42.sslip.io
+artex.52hz.fyi
 artex.68.64.179.48.nip.io
 artex.94-198-190-22.sslip.io
 artex.aeofarm.com
