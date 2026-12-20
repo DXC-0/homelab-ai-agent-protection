@@ -631,6 +631,7 @@ app2.niramar.com.au
 appollon.nadan.io
 aq-fi.com
 ar.56845856.xyz
+ar.gxv.wang
 ar.huoiaia.com
 ar.mohackz.cloud
 ar.qo8.cn
@@ -695,6 +696,7 @@ artex.cwbackoffice.xyz
 artex.daqg.top
 artex.darklens.report
 artex.daydream.click
+artex.deloskiyt.pl
 artex.demo.lamisecportal.co.kr
 artex.dev-one.live
 artex.dev.scinops.ae
@@ -778,6 +780,7 @@ artex.softskills.ci
 artex.softwaresekolah.io
 artex.st2l.tech
 artex.startai.cv
+artex.stopatk.com
 artex.symetri.tech
 artex.syniqsolutions.co.za
 artex.talkuza.pro
@@ -797,6 +800,7 @@ artex.wenjiang.dpdns.org
 artex.wpshop.top
 artex.wwwmint.com
 artex.xazz.top
+artex.xixi.best
 artex.xktool.top
 artex.xlith.net
 artex.xmxcode.com
@@ -1154,6 +1158,7 @@ ego-flnance.com
 els.cam
 emeishan.hmytlw.cn
 emeishan.nhhrrz.cn
+empireanubis.com
 enbgul.cn
 engen.qpon
 enping.bmzryw.cn
@@ -1528,6 +1533,7 @@ imakeit.cn
 imkjjchangde.bmzryw.cn
 inference.cyberdefforge.com
 info.oudnetwork.cloud
+info1.node-cloudfront.net
 ios.gossamergrae.shop
 iouqjbole.hmytlw.cn
 iproute.cn
@@ -2208,6 +2214,7 @@ r9229.silversoul.cn
 rangtang.enbgul.cn
 rangtang.nhhrrz.cn
 raoyang.powpcgx.cn
+red.lalitpandit.online
 red.veyoidea.com
 red.vpt.one
 redai.icompaas.com
@@ -2384,6 +2391,7 @@ skinjins.chickenkiller.com
 skyrew.com
 slotrb.cfd
 sm.b0000.mx
+snapeholocron.com
 snapemarble.click
 soclabs.my.id
 song.hmytlw.cn
@@ -2520,6 +2528,7 @@ viperbot.deadcowlab.tech
 vm786887376.vipsite.in
 vps-7ee57543.vps.ovh.ca
 vps-8b177eed.vps.ovh.ca
+vps-a63871ab.my-advin.com
 vps-ece7a950.vps.rcld.dev
 vps4-test.allanuxweb.com
 vsem.network
