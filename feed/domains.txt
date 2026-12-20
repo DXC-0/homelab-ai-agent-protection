@@ -799,6 +799,7 @@ artex.noteduco342.ir
 artex.novapowerhub.com.br
 artex.nu11.me
 artex.oa1.trudax.tech
+artex.octopy.dev
 artex.oinkie.top
 artex.oracle-arm.ballenkk.com
 artex.otagate.io
