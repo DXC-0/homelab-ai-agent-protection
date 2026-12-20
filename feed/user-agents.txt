@@ -56,6 +56,7 @@ open-kritt-executor-view
 origin-probe-80
 pentest-ai
 pentestcopilot
+plumb
 pterodactylscan
 raptor
 redamon
