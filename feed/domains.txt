@@ -812,6 +812,7 @@ artex.redshield24.com
 artex.sbs
 artex.sbs.me.uk
 artex.scalesystemsai.co.za
+artex.secure.baseella.com
 artex.securi.web.id
 artex.shenlin.black
 artex.sitefox.eu.org
