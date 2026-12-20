@@ -51,6 +51,7 @@ numasec-appsec-probe
 nyxstrike
 ocellus-node
 ocellus-survey
+ocellus-web-fetch
 open-kritt-executor-view
 origin-probe-80
 pentest-ai
