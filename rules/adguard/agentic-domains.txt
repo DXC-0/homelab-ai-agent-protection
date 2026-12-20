@@ -28,6 +28,7 @@
 ||129-226-142-4.sslip.io^
 ||129-226-181-178.sslip.io^
 ||13-140-39-150.sslip.io^
+||130-12-171-248.nip.io^
 ||140-233-190-73.cprapid.com^
 ||142-86-108-119.sslip.io^
 ||142-86-118-10.sslip.io^
@@ -42,6 +43,7 @@
 ||147-139-143-76.sslip.io^
 ||147-139-163-108.sslip.io^
 ||147-139-180-61.sslip.io^
+||147-139-188-124.sslip.io^
 ||147-139-188-143.sslip.io^
 ||147-139-201-185.sslip.io^
 ||147-139-205-195.sslip.io^
@@ -52,6 +54,7 @@
 ||147.124.211.252.nip.io^
 ||149-129-192-249.sslip.io^
 ||149-129-193-73.sslip.io^
+||149-129-220-166.sslip.io^
 ||149-129-238-216.sslip.io^
 ||149-129-243-218.sslip.io^
 ||149-129-244-186.sslip.io^
@@ -84,6 +87,7 @@
 ||161-120-221-70.sslip.io^
 ||161-120-222-197.sslip.io^
 ||161-120-223-100.sslip.io^
+||162-251-94-66.sslip.io^
 ||162-62-117-155.sslip.io^
 ||162-62-124-195.sslip.io^
 ||162-62-126-215.sslip.io^
@@ -99,6 +103,7 @@
 ||173-231-20-2.sslip.io^
 ||18001.9143.cc^
 ||18003.9143.cc^
+||185.158.251.151.sslip.io^
 ||188-227-196-64.sslip.io^
 ||195-3-222-251.sslip.io^
 ||195.silversoul.cn^
@@ -108,6 +113,7 @@
 ||4273x.leetserver.net^
 ||427vip.top^
 ||43-106-49-71.sslip.io^
+||43-106-66-209.sslip.io^
 ||43-106-71-180.sslip.io^
 ||43-106-74-20.sslip.io^
 ||43-108-10-46.sslip.io^
@@ -135,10 +141,12 @@
 ||43-110-65-84.sslip.io^
 ||43-110-67-11.sslip.io^
 ||43-110-67-174.sslip.io^
+||43-111-224-84.sslip.io^
 ||43-111-231-219.sslip.io^
 ||43-111-233-5.sslip.io^
 ||43-111-235-233.sslip.io^
 ||43-111-236-181.sslip.io^
+||43-112-120-43.sslip.io^
 ||43-112-122-159.sslip.io^
 ||43-114-180-203.sslip.io^
 ||43-114-181-223.sslip.io^
@@ -388,8 +396,12 @@
 ||43-173-9-161.sslip.io^
 ||43-92-80-227.sslip.io^
 ||43-92-80-46.sslip.io^
+||43-92-80-5.sslip.io^
+||43-92-81-20.sslip.io^
+||43-92-81-77.sslip.io^
 ||43-92-82-18.sslip.io^
 ||43-92-82-229.sslip.io^
+||43-92-82-97.sslip.io^
 ||45-152-202-209.nip.io^
 ||45-221-118-136.sslip.io^
 ||45.207.231.104.nip.io^
@@ -404,6 +416,7 @@
 ||47-236-202-18.sslip.io^
 ||47-236-21-42.sslip.io^
 ||47-236-254-181.sslip.io^
+||47-236-7-112.sslip.io^
 ||47-237-86-7.sslip.io^
 ||47-245-118-137.sslip.io^
 ||47-245-168-18.sslip.io^
@@ -412,6 +425,7 @@
 ||47-250-117-106.sslip.io^
 ||47-250-118-12.sslip.io^
 ||47-250-118-20.sslip.io^
+||47-250-13-77.sslip.io^
 ||47-250-130-16.sslip.io^
 ||47-250-138-156.sslip.io^
 ||47-250-143-9.sslip.io^
@@ -441,6 +455,7 @@
 ||47-254-216-242.sslip.io^
 ||47-254-230-250.sslip.io^
 ||47-254-232-138.sslip.io^
+||47-254-235-3.sslip.io^
 ||47-254-245-37.sslip.io^
 ||47-74-47-141.sslip.io^
 ||47-77-190-15.sslip.io^
@@ -448,6 +463,7 @@
 ||47-79-232-19.sslip.io^
 ||47-80-19-214.sslip.io^
 ||47-80-59-70.sslip.io^
+||47-80-60-174.sslip.io^
 ||47-80-61-59.sslip.io^
 ||47-81-33-254.sslip.io^
 ||47-81-38-226.sslip.io^
@@ -467,6 +483,7 @@
 ||47-87-71-14.sslip.io^
 ||47-87-80-221.sslip.io^
 ||47-87-81-124.sslip.io^
+||47-87-81-138.sslip.io^
 ||47-87-81-40.sslip.io^
 ||47-87-82-222.sslip.io^
 ||47-87-83-129.sslip.io^
@@ -477,6 +494,7 @@
 ||47-87-93-142.sslip.io^
 ||47-87-93-15.sslip.io^
 ||47-87-93-246.sslip.io^
+||47-87-93-41.sslip.io^
 ||47-89-240-35.sslip.io^
 ||47-90-209-194.sslip.io^
 ||47-90-248-143.sslip.io^
@@ -496,8 +514,10 @@
 ||8-208-11-129.sslip.io^
 ||8-208-110-105.sslip.io^
 ||8-208-194-209.sslip.io^
+||8-208-24-199.sslip.io^
 ||8-208-45-238.sslip.io^
 ||8-208-76-239.sslip.io^
+||8-208-77-142.sslip.io^
 ||8-208-86-135.sslip.io^
 ||8-208-88-122.sslip.io^
 ||8-208-93-4.sslip.io^
@@ -507,6 +527,7 @@
 ||8-209-64-179.sslip.io^
 ||8-211-120-16.sslip.io^
 ||8-211-121-170.sslip.io^
+||8-211-125-7.sslip.io^
 ||8-211-145-109.sslip.io^
 ||8-211-186-130.sslip.io^
 ||8-211-187-94.sslip.io^
@@ -520,6 +541,7 @@
 ||8-213-158-114.sslip.io^
 ||8-213-207-26.sslip.io^
 ||8-213-209-100.sslip.io^
+||8-213-209-166.sslip.io^
 ||8-213-211-15.sslip.io^
 ||8-213-216-106.sslip.io^
 ||8-213-219-170.sslip.io^
@@ -529,6 +551,7 @@
 ||8-215-18-164.sslip.io^
 ||8-215-19-162.sslip.io^
 ||8-215-19-173.sslip.io^
+||8-215-20-250.sslip.io^
 ||8-215-38-132.sslip.io^
 ||8-215-47-94.sslip.io^
 ||8-216-65-159.sslip.io^
@@ -537,13 +560,18 @@
 ||8-219-106-67.sslip.io^
 ||8-219-147-161.sslip.io^
 ||8-219-56-196.sslip.io^
+||8-219-79-93.sslip.io^
 ||8-220-194-57.sslip.io^
+||8-220-195-252.sslip.io^
 ||8-220-206-158.sslip.io^
 ||8-220-208-255.sslip.io^
 ||8-220-208-84.sslip.io^
 ||8-220-213-64.sslip.io^
 ||8-220-215-190.sslip.io^
 ||8-220-222-115.sslip.io^
+||8-220-74-117.sslip.io^
+||8-220-89-160.sslip.io^
+||8-220-90-231.sslip.io^
 ||8-222-134-34.sslip.io^
 ||8-222-218-243.sslip.io^
 ||8-222-224-228.sslip.io^
@@ -563,6 +591,7 @@
 ||a3.cyberstrikeai.cn^
 ||a3.dashsen.com^
 ||aba.gbybsc.cn^
+||admin-test.zhilingshop.com^
 ||admin.1to2.net^
 ||admin.huolihuoban.cn^
 ||admins99.ybjka.top^
@@ -579,6 +608,7 @@
 ||aidog.lol^
 ||aiduanju.click^
 ||aikalao.com^
+||aineyrox.ru^
 ||aipig.world^
 ||aiqxxdycrpochnn.top^
 ||ajonsondo.mongoliapoker.com^
@@ -617,13 +647,16 @@
 ||anshun.hmxtfk.cn^
 ||anshun.hmytlw.cn^
 ||anti-judol-artex.huzstudio.site^
+||antifox.orangesoft.vn^
 ||anxin.hmytlw.cn^
 ||anyue.bmzryw.cn^
 ||anyue.hmxtfk.cn^
 ||anyue.jvzmqr.cn^
 ||apagent.148.135.97.10.nip.io^
+||api-test.zhilingshop.com^
 ||api.silversoul.cn^
 ||api.xueshufeng.top^
+||app.aimusic.ge^
 ||app.horda.si^
 ||app.lunacloud.digital^
 ||app.pwnbeast.com^
@@ -654,6 +687,8 @@
 ||artex-lab.itsmillan.com^
 ||artex.113-20-0-137.sslip.io^
 ||artex.154.36.172.236.nip.io^
+||artex.164-92-126-56.sslip.io^
+||artex.185.158.251.151.sslip.io^
 ||artex.20191031.xyz^
 ||artex.23.165.200.221.sslip.io^
 ||artex.262688.xyz^
@@ -876,6 +911,7 @@
 ||bazhou.nhhrrz.cn^
 ||bb.ccc.dddd.lerso.cn^
 ||bb.ccc.dddd.www.lerso.cn^
+||bb.o4.rs^
 ||becooll.org^
 ||beian.bmzryw.cn^
 ||beian.jvzmqr.cn^
@@ -894,6 +930,7 @@
 ||benxi.nhhrrz.cn^
 ||bijie.gbybsc.cn^
 ||bijie.powpcgx.cn^
+||bikabikaai.com^
 ||bingo.hongcherry.top^
 ||binzhou.silversoul.cn^
 ||bishan.enbgul.cn^
@@ -1012,6 +1049,7 @@
 ||chuzhou.bmzryw.cn^
 ||cixi.enbgul.cn^
 ||cixi.hmytlw.cn^
+||claude-gate.codiz.dev^
 ||claudiobambi.de^
 ||cloud.3-26-177-226.sslip.io^
 ||cloud.sinytra.de^
@@ -1282,6 +1320,7 @@
 ||getdropscope.com^
 ||gimlicedar.site^
 ||girtasf.top^
+||git-homed.org^
 ||gongyi.jvzmqr.cn^
 ||gongzhuling.nhhrrz.cn^
 ||googleapk.duckdns.org^
@@ -1451,6 +1490,7 @@
 ||hh9088.com^
 ||hk.91kiss.com^
 ||hk.winsms.cc^
+||hkjhjughfytci.cn^
 ||hku.geteway1-guangjintech.com^
 ||hlpfihuairou.nhhrrz.cn^
 ||hmedash.peditx.ir^
@@ -1542,6 +1582,7 @@
 ||itqpxykl.f9golabkaugb3u7x.icu^
 ||j76376486.silversoul.cn^
 ||jarvis.collegeconnect4u.in^
+||jcislkc2.cloud^
 ||jd.ai08.net^
 ||jd.xinge168.net^
 ||jedidiagon.online^
@@ -1723,6 +1764,7 @@
 ||laowang.help^
 ||lasa.enbgul.cn^
 ||lcfff.com^
+||leee.xin^
 ||legendaryguard.online^
 ||leibo.nhhrrz.cn^
 ||leibo.powpcgx.cn^
@@ -1904,6 +1946,7 @@
 ||magong.silversoul.cn^
 ||maguan.hmxtfk.cn^
 ||maguan.nhhrrz.cn^
+||make-52-128-246-42-rr.1u.ms^
 ||malipo.bmzryw.cn^
 ||mancheng.bmzryw.cn^
 ||mancheng.nhhrrz.cn^
@@ -2014,6 +2057,7 @@
 ||neimenggu.hmytlw.cn^
 ||neixiang.hmytlw.cn^
 ||neurosploitai.github.io^
+||newscrawler.org^
 ||nexus.secme.me^
 ||nhhrrz.cn^
 ||ningan.gbybsc.cn^
@@ -2042,6 +2086,7 @@
 ||ningxia.silversoul.cn^
 ||niubi.hamburger22.top^
 ||nomissrain.eu.org^
+||nujabesneverstop.com^
 ||nvidia.la^
 ||nycbigwholesale.com^
 ||oao.monster^
@@ -2154,6 +2199,7 @@
 ||q558.silversoul.cn^
 ||q567146.silversoul.cn^
 ||q9.silversoul.cn^
+||qaksh-test-h5.weihengag.com^
 ||qianjiang.bmzryw.cn^
 ||qianjiang.enbgul.cn^
 ||qianjiang.gbybsc.cn^
@@ -2214,6 +2260,7 @@
 ||rangtang.enbgul.cn^
 ||rangtang.nhhrrz.cn^
 ||raoyang.powpcgx.cn^
+||red.gardeops.com^
 ||red.lalitpandit.online^
 ||red.veyoidea.com^
 ||red.vpt.one^
@@ -2230,6 +2277,7 @@
 ||rikaze.enbgul.cn^
 ||riku88.cfd^
 ||rina66.icu^
+||rivendeldroid.com^
 ||rivendelllynx.online^
 ||riverhobbit.com^
 ||rizhao.bmzryw.cn^
@@ -2241,6 +2289,7 @@
 ||rongcheng.hmytlw.cn^
 ||ronproxy.online^
 ||rootshelf.xyz^
+||rpay.id^
 ||rpgfsky.com^
 ||rs6.silent.la^
 ||rugao.enbgul.cn^
@@ -2519,6 +2568,7 @@
 ||twtyiluancheng.bmzryw.cn^
 ||u491.silversoul.cn^
 ||uhhncsb63r-correo.cfd^
+||useblessy.uzapi.com.br^
 ||v2202612477554576327.hotsrv.de^
 ||v479494.silversoul.cn^
 ||va.amir.cam^
@@ -2526,10 +2576,12 @@
 ||veyrix-ai.com^
 ||viperbot.deadcowlab.tech^
 ||vm786887376.vipsite.in^
+||vpnai.io^
 ||vps-7ee57543.vps.ovh.ca^
 ||vps-8b177eed.vps.ovh.ca^
 ||vps-a63871ab.my-advin.com^
 ||vps-ece7a950.vps.rcld.dev^
+||vps37170.maxko-hosting.net^
 ||vps4-test.allanuxweb.com^
 ||vsem.network^
 ||w8.silversoul.cn^
@@ -2652,12 +2704,14 @@
 ||www.gbybsc.cn^
 ||www.gostodebuceta.icu^
 ||www.guanlansec.com^
+||www.hackcat.ai^
 ||www.hamburger22.top^
 ||www.hasdhsaf2233.shop^
 ||www.heqi000.com^
 ||www.hh9088.com^
 ||www.hmytlw.cn^
 ||www.hyluz.cn^
+||www.igloopedia.com^
 ||www.imakeit.cn^
 ||www.jdhua.cn^
 ||www.juezhou.cc^
@@ -2698,6 +2752,7 @@
 ||www.xiaoxiaocby.com^
 ||www.ydbfla.my^
 ||www.zhanqun.me^
+||wz-sprh.weihengag.com^
 ||x.rataria.cc^
 ||x2angel.ru^
 ||x4.silversoul.cn^
@@ -2705,6 +2760,7 @@
 ||x92854.silversoul.cn^
 ||xalgorix-pentest.additiv.dev^
 ||xalgorix.gdelgado.freemyip.com^
+||xauditor.tower369.com^
 ||xiamen.bmzryw.cn^
 ||xiamen.jvzmqr.cn^
 ||xian.hmytlw.cn^
@@ -2895,6 +2951,7 @@
 ||yixing.bmzryw.cn^
 ||yixing.hmxtfk.cn^
 ||yixing.jvzmqr.cn^
+||yixiu-sc-test.weihengag.com^
 ||yiyang.gbybsc.cn^
 ||yiyang.silversoul.cn^
 ||yizheng.powpcgx.cn^
@@ -2934,6 +2991,7 @@
 ||yuncheng.hmytlw.cn^
 ||yuncheng.jvzmqr.cn^
 ||yunfu.bmzryw.cn^
+||yuoqcmakshahjgb.cyou^
 ||yushu.hmytlw.cn^
 ||yutian.nhhrrz.cn^
 ||yutian.powpcgx.cn^
@@ -3046,3 +3104,5 @@
 ||zunhua.enbgul.cn^
 ||zunhua.hmytlw.cn^
 ||zunyi.gbybsc.cn^
+||zvxgzxfdasa.cn^
+||zwtly.top^
