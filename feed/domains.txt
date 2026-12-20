@@ -463,6 +463,7 @@
 47-79-232-19.sslip.io
 47-80-19-214.sslip.io
 47-80-59-70.sslip.io
+47-80-60-174.sslip.io
 47-80-61-59.sslip.io
 47-81-33-254.sslip.io
 47-81-38-226.sslip.io
