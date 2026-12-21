@@ -2166,6 +2166,7 @@ pentagi-pentest.additiv.dev
 pentagi.agenciablack.pro
 pentagi.apps.cyberhunter.fr
 pentagi.binary3.eu
+pentagi.davidamasceno.com.br
 pentagi.devops.acasia.com
 pentagi.foiumaideia.com
 pentagi.krino.uk
