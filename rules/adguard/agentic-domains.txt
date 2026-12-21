@@ -688,6 +688,7 @@
 ||artex-cn.zhangxuemin.work^
 ||artex-demo.kurs-ai.chlebicki.art^
 ||artex-global.audit.evmlib.com^
+||artex-global.rojo.tessalora.uk^
 ||artex-home.103.236.63.120.sslip.io^
 ||artex-lab.itsmillan.com^
 ||artex-ultra.rojo.tessalora.uk^
@@ -707,6 +708,7 @@
 ||artex.aeofarm.com^
 ||artex.ai369.tech^
 ||artex.airora.cz^
+||artex.allmas-it.be^
 ||artex.ansy-dev.my.id^
 ||artex.antoinelaborderie.com^
 ||artex.aqwl.top^
@@ -724,6 +726,7 @@
 ||artex.boostili.online^
 ||artex.brainfc.uk^
 ||artex.break-room.ai^
+||artex.broxus.com^
 ||artex.budgetpick.online^
 ||artex.byllbyll.com^
 ||artex.bymn.cn^
@@ -738,6 +741,7 @@
 ||artex.daqg.top^
 ||artex.darklens.report^
 ||artex.daydream.click^
+||artex.deepbule.com.cn^
 ||artex.deloskiyt.pl^
 ||artex.demo.lamisecportal.co.kr^
 ||artex.dev-one.live^
@@ -773,6 +777,7 @@
 ||artex.it-sefako.com^
 ||artex.jixinggaozhao.co^
 ||artex.jmx.world^
+||artex.jtdev.my.id^
 ||artex.kaikaixinxinhahaha.xyz^
 ||artex.kuningmeng.xyz^
 ||artex.labs.ts.ai.shipgl.in^
@@ -818,6 +823,7 @@
 ||artex.rbtagent.cc^
 ||artex.redshield24.com^
 ||artex.rojo.tessalora.uk^
+||artex.rsa1.dev^
 ||artex.sbs^
 ||artex.sbs.me.uk^
 ||artex.scalesystemsai.co.za^
@@ -1173,6 +1179,9 @@
 ||dengta.jvzmqr.cn^
 ||derong.enbgul.cn^
 ||derong.gbybsc.cn^
+||dev-a.glxcore.com^
+||dev-b.glxcore.com^
+||dev-c.glxcore.com^
 ||dev.vipporns1.xyz^
 ||dexing.bmzryw.cn^
 ||dexing.hmytlw.cn^
@@ -1201,6 +1210,7 @@
 ||dongxing.silversoul.cn^
 ||dongying.powpcgx.cn^
 ||douliu.bmzryw.cn^
+||dravu.vibration.ae^
 ||dsh.xueshufeng.top^
 ||dsvxczesf.eu.cc^
 ||duan-telegram.com.cn^
@@ -1527,6 +1537,7 @@
 ||honeyloop.ai^
 ||honghu.nhhrrz.cn^
 ||hongjiang.gbybsc.cn^
+||honglan.jishu.my^
 ||hongya.enbgul.cn^
 ||hongyuan.bmzryw.cn^
 ||hongyuan.gbybsc.cn^
@@ -2035,6 +2046,7 @@
 ||miyi.powpcgx.cn^
 ||mon.id.lv^
 ||monitoring-artexpentesting-mjxsbm-0268ce-103-158-28-202.sslip.io^
+||mtcloud.ai4sec.ru^
 ||muchuan.nhhrrz.cn^
 ||muchuan.silversoul.cn^
 ||mudanjiang.bmzryw.cn^
@@ -2154,6 +2166,7 @@
 ||pentagi.agenciablack.pro^
 ||pentagi.apps.cyberhunter.fr^
 ||pentagi.binary3.eu^
+||pentagi.davidamasceno.com.br^
 ||pentagi.devops.acasia.com^
 ||pentagi.foiumaideia.com^
 ||pentagi.krino.uk^
@@ -2484,6 +2497,7 @@
 ||snapemarble.click^
 ||soasixs.top^
 ||soclabs.my.id^
+||solver.nyanfox.com^
 ||song.hmytlw.cn^
 ||songpan.enbgul.cn^
 ||songyuan.enbgul.cn^
