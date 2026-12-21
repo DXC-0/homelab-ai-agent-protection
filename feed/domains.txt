@@ -690,6 +690,7 @@ artex-demo.kurs-ai.chlebicki.art
 artex-global.audit.evmlib.com
 artex-home.103.236.63.120.sslip.io
 artex-lab.itsmillan.com
+artex-ultra.rojo.tessalora.uk
 artex.113-20-0-137.sslip.io
 artex.154.36.172.236.nip.io
 artex.164-92-126-56.sslip.io
