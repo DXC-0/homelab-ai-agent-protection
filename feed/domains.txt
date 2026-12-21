@@ -1185,6 +1185,7 @@ derong.gbybsc.cn
 dev-a.glxcore.com
 dev-b.glxcore.com
 dev-c.glxcore.com
+dev-d.glxcore.com
 dev.vipporns1.xyz
 dexing.bmzryw.cn
 dexing.hmytlw.cn
