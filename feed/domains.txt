@@ -726,6 +726,7 @@ artex.bolens.dev
 artex.boostili.online
 artex.brainfc.uk
 artex.break-room.ai
+artex.broxus.com
 artex.budgetpick.online
 artex.byllbyll.com
 artex.bymn.cn
