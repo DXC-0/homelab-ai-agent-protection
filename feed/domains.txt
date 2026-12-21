@@ -823,6 +823,7 @@ artex.razure.ink
 artex.rbtagent.cc
 artex.redshield24.com
 artex.rojo.tessalora.uk
+artex.rsa1.dev
 artex.sbs
 artex.sbs.me.uk
 artex.scalesystemsai.co.za
