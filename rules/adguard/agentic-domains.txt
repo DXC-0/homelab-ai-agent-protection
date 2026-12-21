@@ -511,6 +511,7 @@
 ||64-81-113-87.sslip.io^
 ||6vir.lol^
 ||723886.xyz^
+||72wvrv.bond^
 ||8-208-11-129.sslip.io^
 ||8-208-110-105.sslip.io^
 ||8-208-194-209.sslip.io^
@@ -579,6 +580,7 @@
 ||83-136-252-96.sslip.io^
 ||89596784.silversoul.cn^
 ||9.69bm.top^
+||900000000.cc^
 ||93215.silversoul.cn^
 ||956.silversoul.cn^
 ||a.066223.xyz^
@@ -764,6 +766,7 @@
 ||artex.infinet.com.to^
 ||artex.infogmail.top^
 ||artex.iszy.cloud^
+||artex.it-sefako.com^
 ||artex.jixinggaozhao.co^
 ||artex.jmx.world^
 ||artex.kaikaixinxinhahaha.xyz^
@@ -1065,6 +1068,7 @@
 ||cockatricepinnacle.com^
 ||conghua.gbybsc.cn^
 ||conghua.powpcgx.cn^
+||console.caibersec.nl^
 ||console.internaldirective.org^
 ||console.pwnbeast.com^
 ||coralsunspire.com^
@@ -1119,6 +1123,7 @@
 ||daonan.powpcgx.cn^
 ||daqing.bmzryw.cn^
 ||dash.chzai.top^
+||dash.trillionverselabs.com^
 ||dashboard.sosocas.com^
 ||dashiqiao.hmytlw.cn^
 ||dashwebsecur.my.id^
@@ -1420,6 +1425,7 @@
 ||hanyuan.silversoul.cn^
 ||hanzhong.silversoul.cn^
 ||hasdhsaf2233.shop^
+||hd.allowai.vip^
 ||hdhsjjh02.hgtd.top^
 ||headflash.news^
 ||hebei.hmytlw.cn^
@@ -1438,6 +1444,7 @@
 ||hegang.gbybsc.cn^
 ||hegang.hmytlw.cn^
 ||hegang.silversoul.cn^
+||hehuacc.vip^
 ||heihe.enbgul.cn^
 ||heihe.jvzmqr.cn^
 ||heihe.nhhrrz.cn^
@@ -1728,6 +1735,7 @@
 ||kaiping.silversoul.cn^
 ||kaiyuan.hmxtfk.cn^
 ||kaiyuan.jvzmqr.cn^
+||kanban.dimasap.online^
 ||kanban.fmercadovela.tech^
 ||kangbao.enbgul.cn^
 ||kangbao.gbybsc.cn^
@@ -2184,6 +2192,7 @@
 ||pingyu.powpcgx.cn^
 ||pizhou.enbgul.cn^
 ||pizhou.hmytlw.cn^
+||poete-reprise.com^
 ||pojun1717.fuds.shop^
 ||poseidonsphynx.online^
 ||proxy-stg.klikcair.com^
