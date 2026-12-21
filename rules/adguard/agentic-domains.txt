@@ -39,6 +39,7 @@
 ||142-86-96-132.sslip.io^
 ||142-86-97-192.sslip.io^
 ||144.31.237.60.nip.io^
+||147-124-213-167.sslip.io^
 ||147-139-134-168.sslip.io^
 ||147-139-143-76.sslip.io^
 ||147-139-163-108.sslip.io^
@@ -52,6 +53,7 @@
 ||147-139-244-126.sslip.io^
 ||147-90-205-185.sslip.io^
 ||147.124.211.252.nip.io^
+||147.124.213.167.sslip.io^
 ||149-129-192-249.sslip.io^
 ||149-129-193-73.sslip.io^
 ||149-129-220-166.sslip.io^
@@ -402,6 +404,7 @@
 ||43-92-82-18.sslip.io^
 ||43-92-82-229.sslip.io^
 ||43-92-82-97.sslip.io^
+||45-141-235-212.sslip.io^
 ||45-152-202-209.nip.io^
 ||45-221-118-136.sslip.io^
 ||45.207.231.104.nip.io^
@@ -687,6 +690,7 @@
 ||artex-global.audit.evmlib.com^
 ||artex-home.103.236.63.120.sslip.io^
 ||artex-lab.itsmillan.com^
+||artex-ultra.rojo.tessalora.uk^
 ||artex.113-20-0-137.sslip.io^
 ||artex.154.36.172.236.nip.io^
 ||artex.164-92-126-56.sslip.io^
@@ -808,10 +812,12 @@
 ||artex.otagate.io^
 ||artex.pdfviewer.cfd^
 ||artex.plentyy.top^
+||artex.production.backnix.com^
 ||artex.pz1ks9gv6rqy2xc4m7.icu^
 ||artex.razure.ink^
 ||artex.rbtagent.cc^
 ||artex.redshield24.com^
+||artex.rojo.tessalora.uk^
 ||artex.sbs^
 ||artex.sbs.me.uk^
 ||artex.scalesystemsai.co.za^
@@ -858,6 +864,7 @@
 ||artex.zhuzihan.com^
 ||artex.zollo.net^
 ||artex.zzzrz.cc^
+||artex1.testee.vip^
 ||artex2.tokukago.jp^
 ||artexcloud.cc^
 ||artexjp.766544.xyz^
@@ -945,6 +952,7 @@
 ||binzhou.silversoul.cn^
 ||bishan.enbgul.cn^
 ||bjh3.wechatzp.com^
+||bl1.cri.cn^
 ||black-stage.int.finetiks.com^
 ||black.venlacy.com^
 ||blastercomet.online^
@@ -1249,6 +1257,7 @@
 ||fengyuan.silversoul.cn^
 ||fengzhen.hmxtfk.cn^
 ||fenyang.nhhrrz.cn^
+||fervorai.dev^
 ||finauth-stg.klikcair.com^
 ||findrisk.wpmta.com^
 ||fisheye-webdesign.co.uk^
@@ -1333,6 +1342,7 @@
 ||gimlicedar.site^
 ||girtasf.top^
 ||git-homed.org^
+||gitcn.org^
 ||gongyi.jvzmqr.cn^
 ||gongzhuling.nhhrrz.cn^
 ||googleapk.duckdns.org^
@@ -1487,6 +1497,7 @@
 ||hermes.memly.site^
 ||hermes.omniforge.fun^
 ||hermes.protect-online.ru^
+||hermes.shanhejiazheng.cn^
 ||hermes.sherui.cn^
 ||hermes.tonedad.com^
 ||hermes.v-decent.org^
@@ -1513,6 +1524,7 @@
 ||hms.wa.lixuebo.cn^
 ||hmxtfk.cn^
 ||hmytlw.cn^
+||honeyloop.ai^
 ||honghu.nhhrrz.cn^
 ||hongjiang.gbybsc.cn^
 ||hongya.enbgul.cn^
@@ -1599,6 +1611,7 @@
 ||itqpxykl.f9golabkaugb3u7x.icu^
 ||j76376486.silversoul.cn^
 ||jarvis.collegeconnect4u.in^
+||java.pet^
 ||jcislkc2.cloud^
 ||jd.ai08.net^
 ||jd.xinge168.net^
@@ -2274,6 +2287,9 @@
 ||qixia.jvzmqr.cn^
 ||qonucdanzhou.hmytlw.cn^
 ||qu.hmxtfk.cn^
+||quantro.security^
+||quantrosecurity.ai^
+||quintessentials.co^
 ||quzhou.silversoul.cn^
 ||qwer.abrdns.com^
 ||r362.silversoul.cn^
@@ -2356,6 +2372,7 @@
 ||securewebaccess.it^
 ||security.internal.pallakatechno.co.id^
 ||security.primefoundry.com.br^
+||securityaffairs.com^
 ||seda.enbgul.cn^
 ||seda.gbybsc.cn^
 ||seda.hmxtfk.cn^
@@ -2465,6 +2482,7 @@
 ||sm.b0000.mx^
 ||snapeholocron.com^
 ||snapemarble.click^
+||soasixs.top^
 ||soclabs.my.id^
 ||song.hmytlw.cn^
 ||songpan.enbgul.cn^
@@ -2519,6 +2537,7 @@
 ||taidong.silversoul.cn^
 ||taikang.hmxtfk.cn^
 ||taikang.powpcgx.cn^
+||taikozhong.me^
 ||tainan.bmzryw.cn^
 ||tainan.nhhrrz.cn^
 ||taiqian.nhhrrz.cn^
@@ -2547,6 +2566,7 @@
 ||tayran.site^
 ||telkomm.id^
 ||tengzhou.nhhrrz.cn^
+||termus.xyz^
 ||test.fbaudet.fr^
 ||test.linyu1995.cn^
 ||test.longbeauty.cn^
@@ -2583,6 +2603,7 @@
 ||tongxiang.silversoul.cn^
 ||tongzhou.nhhrrz.cn^
 ||townhouseagent.org^
+||trendshift.io^
 ||try-ax.abdulahwahdi.tech^
 ||tulufan.hmxtfk.cn^
 ||tulufan.hmytlw.cn^
@@ -2713,6 +2734,7 @@
 ||www.blog.jvzmqr.cn^
 ||www.blog.nhhrrz.cn^
 ||www.bmzryw.cn^
+||www.brisk.hidns.vip^
 ||www.cancanst.cfd^
 ||www.changfenai.cn^
 ||www.changqiqi.online^
@@ -2741,6 +2763,7 @@
 ||www.hyluz.cn^
 ||www.igloopedia.com^
 ||www.imakeit.cn^
+||www.java.pet^
 ||www.jdhua.cn^
 ||www.juezhou.cc^
 ||www.laineverstop.com^
@@ -2757,6 +2780,7 @@
 ||www.phl85.cn^
 ||www.powpcgx.cn^
 ||www.pyty66.com^
+||www.quantrosecurity.ai^
 ||www.redamon.org^
 ||www.riku88.cfd^
 ||www.rina66.icu^
@@ -2772,6 +2796,7 @@
 ||www.sinasalimipourssp.fun^
 ||www.skyrew.com^
 ||www.slaughterculture.cn^
+||www.soasixs.top^
 ||www.std999.my^
 ||www.strike316.ai^
 ||www.tayran.site^
@@ -2781,6 +2806,7 @@
 ||www.xiaoxiaocby.com^
 ||www.ydbfla.my^
 ||www.zhanqun.me^
+||www.zwtly.top^
 ||wz-sprh.weihengag.com^
 ||x.rataria.cc^
 ||x2angel.ru^
