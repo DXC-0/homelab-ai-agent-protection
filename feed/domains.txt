@@ -688,6 +688,7 @@ artex-147-90-205-185.sslip.io
 artex-cn.zhangxuemin.work
 artex-demo.kurs-ai.chlebicki.art
 artex-global.audit.evmlib.com
+artex-global.rojo.tessalora.uk
 artex-home.103.236.63.120.sslip.io
 artex-lab.itsmillan.com
 artex-ultra.rojo.tessalora.uk
