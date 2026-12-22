@@ -2468,6 +2468,7 @@ scan.abrha.org
 scopeweaver.169-58-251-123.sslip.io
 scoutapi.ip99.com
 sec.091016.icu
+sec.bootsman.pro
 sec.jmjc.com.au
 seclab365.com
 secops.dhabara.com
