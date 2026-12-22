@@ -840,6 +840,7 @@ artex.sectools.asia
 artex.secure.baseella.com
 artex.securi.web.id
 artex.shenlin.black
+artex.sistemasqis.com.br
 artex.sitefox.eu.org
 artex.softlabs-dev.cloud
 artex.softskills.ci
