@@ -881,6 +881,7 @@ artex.softwaresekolah.io
 artex.st2l.tech
 artex.startai.cv
 artex.stopatk.com
+artex.suprageir.no
 artex.symetri.tech
 artex.syniqsolutions.co.za
 artex.talkuza.pro
