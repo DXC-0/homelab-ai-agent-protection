@@ -2463,6 +2463,7 @@ sanming.powpcgx.cn
 sanya.bmzryw.cn
 sanya.enbgul.cn
 sanya.hmytlw.cn
+sberbank.wtf
 scan.abrha.org
 scopeweaver.169-58-251-123.sslip.io
 scoutapi.ip99.com
