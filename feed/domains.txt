@@ -741,6 +741,7 @@ artex.94-198-190-22.sslip.io
 artex.aeofarm.com
 artex.ai369.tech
 artex.airora.cz
+artex.akasia.dev
 artex.allmas-it.be
 artex.altcyber.com.br
 artex.ansy-dev.my.id
