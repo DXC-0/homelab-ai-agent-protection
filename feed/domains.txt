@@ -822,6 +822,7 @@ artex.octopy.dev
 artex.oinkie.top
 artex.oracle-arm.ballenkk.com
 artex.otagate.io
+artex.paycentral.com.br
 artex.pdfviewer.cfd
 artex.plentyy.top
 artex.production.backnix.com
