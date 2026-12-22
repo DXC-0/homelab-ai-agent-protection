@@ -710,8 +710,10 @@
 ||artex.ai369.tech^
 ||artex.airora.cz^
 ||artex.allmas-it.be^
+||artex.altcyber.com.br^
 ||artex.ansy-dev.my.id^
 ||artex.antoinelaborderie.com^
+||artex.apps.bildungsbau.hamburg^
 ||artex.aqwl.top^
 ||artex.astraheberg.fr^
 ||artex.audit.evmlib.com^
@@ -720,6 +722,7 @@
 ||artex.baldrailers.com^
 ||artex.bbhunter.ru^
 ||artex.belajarlinux.id^
+||artex.bilginikoru.com.tr^
 ||artex.bojemoi.me^
 ||artex.bol-online.com^
 ||artex.bolaxax.cloud^
@@ -757,6 +760,7 @@
 ||artex.eaya.top^
 ||artex.exora-group.com^
 ||artex.ferferstore.com^
+||artex.fkwn.cc^
 ||artex.flippi.co^
 ||artex.forwardai.dev^
 ||artex.fsk-tech.ru^
@@ -774,12 +778,14 @@
 ||artex.htole.top^
 ||artex.infinet.com.to^
 ||artex.infogmail.top^
+||artex.internals.escolahq.ch^
 ||artex.iszy.cloud^
 ||artex.it-sefako.com^
 ||artex.jixinggaozhao.co^
 ||artex.jmx.world^
 ||artex.jtdev.my.id^
 ||artex.kaikaixinxinhahaha.xyz^
+||artex.koerichconsult.com.br^
 ||artex.kuningmeng.xyz^
 ||artex.labs.ts.ai.shipgl.in^
 ||artex.leaf.as^
@@ -816,7 +822,9 @@
 ||artex.oinkie.top^
 ||artex.oracle-arm.ballenkk.com^
 ||artex.otagate.io^
+||artex.paycentral.com.br^
 ||artex.pdfviewer.cfd^
+||artex.pickgit.com^
 ||artex.plentyy.top^
 ||artex.production.backnix.com^
 ||artex.pz1ks9gv6rqy2xc4m7.icu^
@@ -828,9 +836,11 @@
 ||artex.sbs^
 ||artex.sbs.me.uk^
 ||artex.scalesystemsai.co.za^
+||artex.sectools.asia^
 ||artex.secure.baseella.com^
 ||artex.securi.web.id^
 ||artex.shenlin.black^
+||artex.sistemasqis.com.br^
 ||artex.sitefox.eu.org^
 ||artex.softlabs-dev.cloud^
 ||artex.softskills.ci^
@@ -878,6 +888,7 @@
 ||artexjp.766544.xyz^
 ||artexjp.hanashi.online^
 ||artexsec.it^
+||artila.crickdevs.com^
 ||artwork.soldec.xyz^
 ||artx.atos.ikomorowski.pl^
 ||artx.noteduco342.ir^
@@ -895,6 +906,7 @@
 ||atx.cpost-ko.com^
 ||atx.ctnbcls.top^
 ||audit.evmlib.com^
+||aupen.fyib.net^
 ||aupen.speerity.net^
 ||av.run^
 ||aws.astrounder.com^
@@ -986,6 +998,7 @@
 ||breamzc6.cc^
 ||brl.kristian.ee^
 ||btai.skyred007.site^
+||bug.0xnull.site^
 ||bugtraceai.zero-x.cloud^
 ||burelepepi.digital^
 ||burntout.top^
@@ -2590,6 +2603,7 @@
 ||telkomm.id^
 ||tengzhou.nhhrrz.cn^
 ||termus.xyz^
+||test-demo.icu^
 ||test.fbaudet.fr^
 ||test.linyu1995.cn^
 ||test.longbeauty.cn^
