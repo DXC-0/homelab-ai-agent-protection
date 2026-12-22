@@ -617,6 +617,7 @@
 a.066223.xyz
 a.bb.ccc.dddd.lerso.cn
 a.bb.ccc.dddd.www.lerso.cn
+a.googlle.win
 a.gopay.im
 a.mebufda.shop
 a.phr33k.net
@@ -629,6 +630,7 @@ admin-test.zhilingshop.com
 admin.1to2.net
 admin.huolihuoban.cn
 admins99.ybjka.top
+ads.a1cd1c0c2c43.top
 aegis.uniplexitybusiness.com
 aershan.enbgul.cn
 aershan.hmytlw.cn
@@ -706,6 +708,7 @@ ar.56845856.xyz
 ar.gxv.wang
 ar.huoiaia.com
 ar.mohackz.cloud
+ar.qnkj.cc
 ar.qo8.cn
 argus.nge.pet
 argus.vexxx.org
@@ -751,6 +754,7 @@ artex.apps.bildungsbau.hamburg
 artex.aqwl.top
 artex.astraheberg.fr
 artex.audit.evmlib.com
+artex.babioffice.asia
 artex.backend.top1frost.pl
 artex.baiyuanyun.cn
 artex.baldrailers.com
@@ -939,6 +943,7 @@ atrex.xbxb.eu
 atushi.hmytlw.cn
 atushi.jvzmqr.cn
 atushi.powpcgx.cn
+atx.babioffice.asia
 atx.cpost-ko.com
 atx.ctnbcls.top
 audit.evmlib.com
@@ -1044,6 +1049,7 @@ bus.veyrix-ai.com
 butotiah.digital
 butuo.nhhrrz.cn
 byoicm.localtest7.yeastardigital.com
+byrchzxspoffices.com
 cache-stg.klikcair.com
 cairn.mooo.com
 callmekoko.cv
@@ -1195,6 +1201,7 @@ daonan.powpcgx.cn
 daqing.bmzryw.cn
 dash.chzai.top
 dash.trillionverselabs.com
+dashboard.drattia.com
 dashboard.sosocas.com
 dashiqiao.hmytlw.cn
 dashwebsecur.my.id
@@ -1593,6 +1600,7 @@ hezuo.bmzryw.cn
 hezuo.jvzmqr.cn
 hezuo.nhhrrz.cn
 hh9088.com
+hiveai.live
 hk.91kiss.com
 hk.winsms.cc
 hkjhjughfytci.cn
@@ -2215,6 +2223,7 @@ ospcx.info
 oudnetwork.cloud
 overhang-dracarays.com
 p-agi.virtko.com
+p.facebookes.com
 p1.134.122.130.166.nip.io
 p11496124.silversoul.cn
 p237.silversoul.cn
@@ -2243,6 +2252,7 @@ pentagi.dev.litchi.co.kr
 pentagi.devops.acasia.com
 pentagi.foiumaideia.com
 pentagi.krino.uk
+pentagi.melo.ca
 pentagi.migophotos.com
 pentagi.myhosted.site
 pentagi.nischalmandal.com
@@ -2402,6 +2412,7 @@ renhuai.jvzmqr.cn
 renqiu.nhhrrz.cn
 renshou.hmxtfk.cn
 research.naaf.tech
+rhaegalixsprover.com
 rikaze.enbgul.cn
 riku88.cfd
 rina66.icu
@@ -2452,10 +2463,12 @@ sanming.powpcgx.cn
 sanya.bmzryw.cn
 sanya.enbgul.cn
 sanya.hmytlw.cn
+sberbank.wtf
 scan.abrha.org
 scopeweaver.169-58-251-123.sslip.io
 scoutapi.ip99.com
 sec.091016.icu
+sec.bootsman.pro
 sec.jmjc.com.au
 seclab365.com
 secops.dhabara.com
@@ -2659,6 +2672,7 @@ taoyuan.hmytlw.cn
 taoyuan.jvzmqr.cn
 tarantulpaxpyogurt.com
 tayran.site
+tayranone.com
 telkomm.id
 tengzhou.nhhrrz.cn
 termus.xyz
@@ -2666,6 +2680,7 @@ test-demo.icu
 test.fbaudet.fr
 test.linyu1995.cn
 test.longbeauty.cn
+test.sddylg.com
 test.tigerpark.top
 tex.kaizen-intelligence.tn
 thronedothraki.online
@@ -2719,6 +2734,7 @@ vbbmxlw24g7h.cqxianyu.cn
 veyrix-ai.com
 viperbot.deadcowlab.tech
 vm786887376.vipsite.in
+voice.marfried.com
 vpnai.io
 vps-73dd503d.vps.rcld.dev
 vps-7ee57543.vps.ovh.ca
@@ -2860,6 +2876,7 @@ www.hamburger22.top
 www.hasdhsaf2233.shop
 www.heqi000.com
 www.hh9088.com
+www.hiveai.live
 www.hmytlw.cn
 www.hyluz.cn
 www.igloopedia.com
