@@ -636,6 +636,7 @@ ag.1038999999.com
 agent.louisphilippe.ca
 agent.tjrw.net
 agi.agentsystems.co.uk
+ai.335.live
 ai.codenice.cn
 ai.guanchenkeji.xyz
 ai.jilicun.com
@@ -856,6 +857,7 @@ artex.oinkie.top
 artex.oracle-arm.ballenkk.com
 artex.otagate.io
 artex.paycentral.com.br
+artex.pcnaid.com
 artex.pdfviewer.cfd
 artex.pickgit.com
 artex.plentyy.top
@@ -1000,6 +1002,7 @@ beipiao.nhhrrz.cn
 beizhen.bmzryw.cn
 benxi.jvzmqr.cn
 benxi.nhhrrz.cn
+beta.autopatch.sypha.ai
 bijie.gbybsc.cn
 bijie.powpcgx.cn
 bikabikaai.com
@@ -1417,6 +1420,7 @@ goku.adarshmishra.cloud
 gongyi.jvzmqr.cn
 gongzhuling.nhhrrz.cn
 googleapk.duckdns.org
+gooprtal.site
 gostodebuceta.icu
 gravitylotus.site
 guan.powpcgx.cn
@@ -2235,6 +2239,7 @@ pentagi.agenciablack.pro
 pentagi.apps.cyberhunter.fr
 pentagi.binary3.eu
 pentagi.davidamasceno.com.br
+pentagi.dev.litchi.co.kr
 pentagi.devops.acasia.com
 pentagi.foiumaideia.com
 pentagi.krino.uk
@@ -2579,6 +2584,7 @@ songzi.bmzryw.cn
 speederdumbledore.site
 spotlight-oxndrew.com
 src.godday.top
+st.dolamax.com
 st.dollars.icu
 st.gaozhibo.shop
 st.gunzi.me
@@ -2708,6 +2714,7 @@ uu.hruxu.top
 v2202612477554576327.hotsrv.de
 v479494.silversoul.cn
 va.amir.cam
+vaptx2.sayim0x.com
 vbbmxlw24g7h.cqxianyu.cn
 veyrix-ai.com
 viperbot.deadcowlab.tech
@@ -2905,6 +2912,7 @@ www.zwtly.top
 wz-sprh.weihengag.com
 x.guanchenai.xyz
 x.rataria.cc
+x.srun.run
 x2angel.ru
 x4.silversoul.cn
 x8k2q9v.pedrich.pro
@@ -3036,6 +3044,7 @@ xuyong.gbybsc.cn
 xuyong.powpcgx.cn
 xuzhou.enbgul.cn
 xuzhou.powpcgx.cn
+xx.xiaoxiaocby.com
 xxoo.fifa.xin
 y34185.silversoul.cn
 y8686979.silversoul.cn
