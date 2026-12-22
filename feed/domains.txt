@@ -2239,6 +2239,7 @@ pentagi.agenciablack.pro
 pentagi.apps.cyberhunter.fr
 pentagi.binary3.eu
 pentagi.davidamasceno.com.br
+pentagi.dev.litchi.co.kr
 pentagi.devops.acasia.com
 pentagi.foiumaideia.com
 pentagi.krino.uk
