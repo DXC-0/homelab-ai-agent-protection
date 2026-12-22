@@ -824,6 +824,7 @@ artex.oracle-arm.ballenkk.com
 artex.otagate.io
 artex.paycentral.com.br
 artex.pdfviewer.cfd
+artex.pickgit.com
 artex.plentyy.top
 artex.production.backnix.com
 artex.pz1ks9gv6rqy2xc4m7.icu
