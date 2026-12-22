@@ -836,6 +836,7 @@ artex.rsa1.dev
 artex.sbs
 artex.sbs.me.uk
 artex.scalesystemsai.co.za
+artex.sectools.asia
 artex.secure.baseella.com
 artex.securi.web.id
 artex.shenlin.black
