@@ -760,6 +760,7 @@ artex.dpdns.org
 artex.eaya.top
 artex.exora-group.com
 artex.ferferstore.com
+artex.fkwn.cc
 artex.flippi.co
 artex.forwardai.dev
 artex.fsk-tech.ru
