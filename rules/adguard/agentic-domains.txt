@@ -626,6 +626,7 @@
 ||a3.dashsen.com^
 ||aba.gbybsc.cn^
 ||acewsx.top^
+||adi-artex.adityaai.dev^
 ||admin-test.zhilingshop.com^
 ||admin.1to2.net^
 ||admin.huolihuoban.cn^
@@ -754,6 +755,7 @@
 ||artex.aqwl.top^
 ||artex.astraheberg.fr^
 ||artex.audit.evmlib.com^
+||artex.axyro-macro.com^
 ||artex.babioffice.asia^
 ||artex.backend.top1frost.pl^
 ||artex.baiyuanyun.cn^
@@ -824,6 +826,7 @@
 ||artex.jtdev.my.id^
 ||artex.kaikaixinxinhahaha.xyz^
 ||artex.koerichconsult.com.br^
+||artex.kokot.wtf^
 ||artex.kuningmeng.xyz^
 ||artex.labs.ts.ai.shipgl.in^
 ||artex.leaf.as^
@@ -924,6 +927,7 @@
 ||artex.zzzrz.cc^
 ||artex1.testee.vip^
 ||artex2.tokukago.jp^
+||artex999.9143.cc^
 ||artexcloud.cc^
 ||artexjp.766544.xyz^
 ||artexjp.hanashi.online^
@@ -1563,6 +1567,7 @@
 ||hengyang.silversoul.cn^
 ||herboard.awei.homes^
 ||hermes-api.crm-ia.org^
+||hermes-staging.mpi-edx.com^
 ||hermes-victoria.home.yogurtthehor.se^
 ||hermes.aiduosoft.com^
 ||hermes.alkhwarizmi.pro^
@@ -1580,6 +1585,7 @@
 ||hermes.melihkarasu.com^
 ||hermes.memly.site^
 ||hermes.omniforge.fun^
+||hermes.oraclevpsbase.cloud^
 ||hermes.protect-online.ru^
 ||hermes.shanhejiazheng.cn^
 ||hermes.sherui.cn^
@@ -1684,6 +1690,7 @@
 ||i8186118.silversoul.cn^
 ||i832976.silversoul.cn^
 ||iigor-ai.online^
+||ikenai-bdrush.online^
 ||imakeit.cn^
 ||imkjjchangde.bmzryw.cn^
 ||inference.cyberdefforge.com^
@@ -1879,6 +1886,7 @@
 ||lanjing.45.207.231.104.nip.io^
 ||lankao.bmzryw.cn^
 ||lanzhou.hmytlw.cn^
+||laobiao.sbs^
 ||laohekou.hmxtfk.cn^
 ||laohekou.hmytlw.cn^
 ||laowang.help^
@@ -2209,6 +2217,7 @@
 ||ningxia.jvzmqr.cn^
 ||ningxia.silversoul.cn^
 ||niubi.hamburger22.top^
+||noe-scans.com^
 ||nomissrain.eu.org^
 ||nujabesneverstop.com^
 ||nvidia.la^
@@ -2232,6 +2241,7 @@
 ||panzhihua.gbybsc.cn^
 ||panzhihua.jvzmqr.cn^
 ||panzhihua.nhhrrz.cn^
+||paykavo.com^
 ||pengan.jvzmqr.cn^
 ||penglai.enbgul.cn^
 ||penglai.nhhrrz.cn^
@@ -2724,6 +2734,7 @@
 ||twtyiluancheng.bmzryw.cn^
 ||u491.silversoul.cn^
 ||uhhncsb63r-correo.cfd^
+||ui.overlysecuredomain.com^
 ||useblessy.uzapi.com.br^
 ||uu.hruxu.top^
 ||v2202612477554576327.hotsrv.de^
@@ -2740,6 +2751,7 @@
 ||vps-7ee57543.vps.ovh.ca^
 ||vps-8b177eed.vps.ovh.ca^
 ||vps-a63871ab.my-advin.com^
+||vps-bb9174c6.vps.ovh.ca^
 ||vps-ece7a950.vps.rcld.dev^
 ||vps-f878cc76.vps.rcld.dev^
 ||vps37170.maxko-hosting.net^
@@ -2885,6 +2897,7 @@
 ||www.jdhua.cn^
 ||www.juezhou.cc^
 ||www.laineverstop.com^
+||www.laobiao.sbs^
 ||www.laowang.help^
 ||www.laoxudeyuancheng.vip^
 ||www.lcfff.com^
