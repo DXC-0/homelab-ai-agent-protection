@@ -818,8 +818,10 @@
 ||a.googlle.win^
 ||a.gopay.im^
 ||a.mebufda.shop^
+||a.openbi.us^
 ||a.phr33k.net^
 ||a1.cyberstrikeai.cn^
+||a11.zaqxsw.online^
 ||a2.cyberstrikeai.cn^
 ||a3.cyberstrikeai.cn^
 ||a3.dashsen.com^
@@ -849,6 +851,7 @@
 ||aiduanju.click^
 ||aikalao.com^
 ||aineyrox.ru^
+||aipex.cesilab.cn^
 ||aipig.world^
 ||aiqxxdycrpochnn.top^
 ||ajonsondo.mongoliapoker.com^
@@ -1060,7 +1063,9 @@
 ||artex.matadepera.eu^
 ||artex.maycon.cloud^
 ||artex.meeswindhouwer.nl^
+||artex.mingriboy.com^
 ||artex.modole.date^
+||artex.monirhasan.online^
 ||artex.muhammadali.space^
 ||artex.murtazau.xyz^
 ||artex.myddls.com^
@@ -1108,6 +1113,7 @@
 ||artex.srv.nya-nya.top^
 ||artex.st2l.tech^
 ||artex.startai.cv^
+||artex.startco.dev^
 ||artex.stopatk.com^
 ||artex.suprageir.no^
 ||artex.symetri.tech^
@@ -1142,6 +1148,7 @@
 ||artex.ydbfla.my^
 ||artex.yeojs.dev^
 ||artex.yifanmind.com^
+||artex.yosiproxy.my.id^
 ||artex.yrlk.io^
 ||artex.zhuzihan.com^
 ||artex.zollo.net^
@@ -1150,6 +1157,7 @@
 ||artex2.tokukago.jp^
 ||artex999.9143.cc^
 ||artexcloud.cc^
+||artexcode.di2ni31nio2.shop^
 ||artexjp.766544.xyz^
 ||artexjp.hanashi.online^
 ||artexsec.it^
@@ -1182,6 +1190,7 @@
 ||ay4.pgbetflix.icu^
 ||ayx.saspac.org^
 ||az.megaslot.online^
+||b22.zaqxsw.online^
 ||b98.saspac.org^
 ||baicheng.gbybsc.cn^
 ||baicheng.nhhrrz.cn^
@@ -1281,10 +1290,13 @@
 ||butuo.nhhrrz.cn^
 ||byoicm.localtest7.yeastardigital.com^
 ||byrchzxspoffices.com^
+||c33.zaqxsw.online^
 ||c76.saspac.org^
 ||cache-stg.klikcair.com^
 ||cairn.mooo.com^
 ||callmekoko.cv^
+||cancankb.cc^
+||cancanshentouniubi.cancankb.cc^
 ||cancanshentouniubi.cancanst.cfd^
 ||cancanst.cfd^
 ||cancanstzhuanjia.ydbfla.my^
@@ -2300,6 +2312,7 @@
 ||luhuo.jvzmqr.cn^
 ||luhuo.powpcgx.cn^
 ||lulong.hmytlw.cn^
+||lumeth.wiki^
 ||luoding.gbybsc.cn^
 ||luoding.jvzmqr.cn^
 ||luojiang.gbybsc.cn^
@@ -2510,6 +2523,7 @@
 ||orion.xxpisalvps.online^
 ||ospcx.info^
 ||oudnetwork.cloud^
+||outskirtsuxupstate.pro^
 ||overhang-dracarays.com^
 ||p-agi.virtko.com^
 ||p.facebookes.com^
@@ -2546,6 +2560,7 @@
 ||pentagi.krino.uk^
 ||pentagi.melo.ca^
 ||pentagi.migophotos.com^
+||pentagi.monirhasan.online^
 ||pentagi.myhosted.site^
 ||pentagi.nav.zzd1.com^
 ||pentagi.nischalmandal.com^
@@ -2952,6 +2967,7 @@
 ||taikang.hmxtfk.cn^
 ||taikang.powpcgx.cn^
 ||taikozhong.me^
+||taimaxspsabwyer.com^
 ||tainan.bmzryw.cn^
 ||tainan.nhhrrz.cn^
 ||taiqian.nhhrrz.cn^
