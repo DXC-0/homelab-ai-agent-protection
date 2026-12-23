@@ -905,6 +905,7 @@ app.pwnbeast.com
 app.tigerstrike.io
 app2.niramar.com.au
 appave.co
+appave.me
 appollon.nadan.io
 aq-fi.com
 ar.56845856.xyz
