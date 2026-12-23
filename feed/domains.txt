@@ -1735,6 +1735,7 @@ hack.open-traffic.com
 hack2.open-traffic.com
 hackbot.bugvsme.com
 hackerone.megagroup.ai
+hackingincidents.ai
 haerbin.bmzryw.cn
 haerbin.gbybsc.cn
 haerbin.hmxtfk.cn
