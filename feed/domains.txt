@@ -1113,6 +1113,7 @@ artex.softwaresekolah.io
 artex.srv.nya-nya.top
 artex.st2l.tech
 artex.startai.cv
+artex.startco.dev
 artex.stopatk.com
 artex.suprageir.no
 artex.symetri.tech
