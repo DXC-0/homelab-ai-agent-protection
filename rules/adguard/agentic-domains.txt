@@ -998,6 +998,7 @@
 ||artex.codecok.com^
 ||artex.consdns.com^
 ||artex.conves.io^
+||artex.cplus121.top^
 ||artex.cronusagent.biz.id^
 ||artex.cwbackoffice.xyz^
 ||artex.daqg.top^
@@ -1044,6 +1045,7 @@
 ||artex.jmx.world^
 ||artex.jtdev.my.id^
 ||artex.kaikaixinxinhahaha.xyz^
+||artex.kocean.io^
 ||artex.koerichconsult.com.br^
 ||artex.kokot.wtf^
 ||artex.kuningmeng.xyz^
@@ -1190,6 +1192,7 @@
 ||ay4.pgbetflix.icu^
 ||ayx.saspac.org^
 ||az.megaslot.online^
+||b11ss0s2saw.kd8j3j7sajk2.icu^
 ||b22.zaqxsw.online^
 ||b98.saspac.org^
 ||baicheng.gbybsc.cn^
@@ -1401,6 +1404,7 @@
 ||csai-11e7e03542.satuapp.id^
 ||csai.zhangchangxin.cn^
 ||csgoooooodz.online^
+||csnetworks.ai^
 ||ct.ai08.net^
 ||ct5vdlijf4.fgtsmdz0xjupspvpykai.app^
 ||cuc.saspac.org^
@@ -1682,6 +1686,7 @@
 ||girtasf.top^
 ||git-homed.org^
 ||gitcn.org^
+||gj8888888.icu^
 ||gm-ai.xyz^
 ||go.ethantw.net^
 ||goku.adarshmishra.cloud^
@@ -2135,6 +2140,7 @@
 ||kunming.jvzmqr.cn^
 ||kunshan.gbybsc.cn^
 ||kunshan.hmxtfk.cn^
+||kurrase.cv^
 ||kylenk.tech^
 ||laibin.gbybsc.cn^
 ||laineverstop.com^
@@ -2467,6 +2473,7 @@
 ||nanyang.bmzryw.cn^
 ||nanyang.silversoul.cn^
 ||nanzhao.jvzmqr.cn^
+||nar.kurrase.cv^
 ||naxiale.cfjiasu.ccwu.cc^
 ||ncbz.cn^
 ||nehe.enbgul.cn^
@@ -2537,6 +2544,7 @@
 ||panzhihua.jvzmqr.cn^
 ||panzhihua.nhhrrz.cn^
 ||paykavo.com^
+||penart.webserverjp.my.id^
 ||pengan.jvzmqr.cn^
 ||penglai.enbgul.cn^
 ||penglai.nhhrrz.cn^
@@ -2779,6 +2787,7 @@
 ||sb8mo.saspac.org^
 ||sberbank.wtf^
 ||scan.abrha.org^
+||scan.altcyber.com.br^
 ||scopeweaver.169-58-251-123.sslip.io^
 ||scoutapi.ip99.com^
 ||sec.091016.icu^
@@ -2926,6 +2935,7 @@
 ||staging.artex.sbs^
 ||staging.hackerbob.ai^
 ||static.56.222.78.5.clients.your-server.de^
+||stmg.man3i.com^
 ||storage-stg.klikcair.com^
 ||stp.mt5pip.com^
 ||strike316.ai^

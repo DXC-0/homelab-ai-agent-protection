@@ -2935,6 +2935,7 @@ st.wa7s.com
 staging.artex.sbs
 staging.hackerbob.ai
 static.56.222.78.5.clients.your-server.de
+stmg.man3i.com
 storage-stg.klikcair.com
 stp.mt5pip.com
 strike316.ai
