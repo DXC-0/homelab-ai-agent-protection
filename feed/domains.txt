@@ -1677,6 +1677,7 @@ gongyi.jvzmqr.cn
 gongzhuling.nhhrrz.cn
 google-promotion-admin.skysp.info
 google-promotion-show.skysp.info
+google-promotion.skysp.info
 googleapk.duckdns.org
 gooprtal.site
 gostodebuceta.icu
