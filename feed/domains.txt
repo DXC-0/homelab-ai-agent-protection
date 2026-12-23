@@ -1105,6 +1105,7 @@ artex.sitefox.eu.org
 artex.softlabs-dev.cloud
 artex.softskills.ci
 artex.softwaresekolah.io
+artex.srv.nya-nya.top
 artex.st2l.tech
 artex.startai.cv
 artex.stopatk.com
