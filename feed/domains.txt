@@ -1488,6 +1488,7 @@ dev-b.glxcore.com
 dev-c.glxcore.com
 dev-d.glxcore.com
 dev-e.glxcore.com
+dev.versent.top
 dev.vipporns1.xyz
 dexing.bmzryw.cn
 dexing.hmytlw.cn
