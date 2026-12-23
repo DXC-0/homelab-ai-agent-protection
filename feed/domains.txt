@@ -1012,6 +1012,7 @@ artex.dku.digital
 artex.dlogok.my.id
 artex.donc.top
 artex.dpdns.org
+artex.dvedev.ru
 artex.eaya.top
 artex.exora-group.com
 artex.ferferstore.com
