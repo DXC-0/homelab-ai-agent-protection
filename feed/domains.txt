@@ -2541,6 +2541,7 @@ pentagi.binary3.eu
 pentagi.davidamasceno.com.br
 pentagi.dev.litchi.co.kr
 pentagi.devops.acasia.com
+pentagi.feip.dev
 pentagi.foiumaideia.com
 pentagi.krino.uk
 pentagi.melo.ca
