@@ -755,6 +755,7 @@ artex.apps.bildungsbau.hamburg
 artex.aqwl.top
 artex.astraheberg.fr
 artex.audit.evmlib.com
+artex.axyro-macro.com
 artex.babioffice.asia
 artex.backend.top1frost.pl
 artex.baiyuanyun.cn
