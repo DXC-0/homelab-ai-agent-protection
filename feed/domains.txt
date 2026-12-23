@@ -976,6 +976,7 @@ artex.baldrailers.com
 artex.bbhunter.ru
 artex.belajarlinux.id
 artex.bilginikoru.com.tr
+artex.bingo-ai.run
 artex.bojemoi.me
 artex.bol-online.com
 artex.bolaxax.cloud
