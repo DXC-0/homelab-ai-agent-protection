@@ -5,6 +5,7 @@ aria-x
 artex
 artex-arsenal-kit
 artex-assessment
+artex-c2-adapter
 artex-enrich
 artex-sni-scan
 autoredteam
