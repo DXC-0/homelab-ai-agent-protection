@@ -20,6 +20,7 @@ bugtraceai-authprobe
 bugtraceai-authzprobe
 bugtraceai-webbrowsing
 c0mr4de-osint
+c0mr4de-writeups
 c211-gitprobe
 c211-readonly-fp
 c211-sweep
