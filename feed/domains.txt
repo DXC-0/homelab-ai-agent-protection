@@ -1129,6 +1129,7 @@ artex.tusker.net.au
 artex.tutugame.asia
 artex.veedoo.dev
 artex.velkaro.app.br
+artex.veltrix-soft.xyz
 artex.viently.co.uk
 artex.voicesocket.com
 artex.vsem.work
