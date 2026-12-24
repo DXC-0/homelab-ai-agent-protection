@@ -135,6 +135,7 @@
 ||23.106.44.190.sslip.io^
 ||23.225.36.122.sslip.io^
 ||39.107.71.238.sslip.io^
+||3bhkqiapxmj.x24.es^
 ||3sp8s.ethantw.net^
 ||4273x.leetserver.net^
 ||427vip.top^
@@ -1128,6 +1129,7 @@
 ||artex.tutugame.asia^
 ||artex.veedoo.dev^
 ||artex.velkaro.app.br^
+||artex.veltrix-soft.xyz^
 ||artex.viently.co.uk^
 ||artex.voicesocket.com^
 ||artex.vsem.work^
@@ -2519,6 +2521,7 @@
 ||nujabesneverstop.com^
 ||nuuwar.my.id^
 ||nvidia.la^
+||nx.egou.fun^
 ||nycbigwholesale.com^
 ||o9.ethantw.net^
 ||oao.monster^
@@ -2569,6 +2572,7 @@
 ||pentagi.melo.ca^
 ||pentagi.migophotos.com^
 ||pentagi.monirhasan.online^
+||pentagi.mtrxnode.info^
 ||pentagi.myhosted.site^
 ||pentagi.nav.zzd1.com^
 ||pentagi.nischalmandal.com^
@@ -2930,6 +2934,7 @@
 ||st.dollars.icu^
 ||st.gaozhibo.shop^
 ||st.gunzi.me^
+||st.mbnb.cc^
 ||st.telikkl.top^
 ||st.wa7s.com^
 ||staging.artex.sbs^
@@ -3087,6 +3092,7 @@
 ||vps4-test.allanuxweb.com^
 ||vs1.tech^
 ||vsem.network^
+||vul.globalrouter.shop^
 ||w1wh.saspac.org^
 ||w7s.saspac.org^
 ||w8.silversoul.cn^
@@ -3207,6 +3213,7 @@
 ||www.boblabs.be^
 ||www.bobresearchlabs.com^
 ||www.brisk.hidns.vip^
+||www.cancankb.cc^
 ||www.cancanst.cfd^
 ||www.changfenai.cn^
 ||www.changqiqi.online^
