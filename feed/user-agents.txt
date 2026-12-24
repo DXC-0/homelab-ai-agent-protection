@@ -3,6 +3,7 @@ agenticpentest
 ak47-http-probe
 aria-x
 artex
+artex-arsenal-kit
 artex-assessment
 artex-enrich
 artex-sni-scan
