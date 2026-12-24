@@ -8,6 +8,7 @@ artex-assessment
 artex-c2-adapter
 artex-enrich
 artex-redirector-agent
+artex-redirector-mcp
 artex-sni-scan
 autoredteam
 bifrostbaseline
