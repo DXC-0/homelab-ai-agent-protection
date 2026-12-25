@@ -50,6 +50,7 @@ jt-authz-roles
 jt-field-exposure
 luan1aoagent
 lyrie
+lyrie-agent
 mergen
 mergen-poc-replay
 nebula
