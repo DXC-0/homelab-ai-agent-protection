@@ -53,6 +53,7 @@ lyrie
 lyrie-agent
 lyrie-security-scanner
 lyrie-threatfeed
+mcp-vanguard
 mergen
 mergen-poc-replay
 nebula
