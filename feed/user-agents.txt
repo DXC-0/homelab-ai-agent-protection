@@ -31,6 +31,7 @@ cybermes
 cyberstrike
 cyberstrikeai
 cyberstrikeai-webshell
+darkmoon-ot-readonly
 decepticon
 decepticon-http-sandbox
 decepticon-roe
