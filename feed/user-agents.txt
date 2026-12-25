@@ -87,6 +87,7 @@ strikeagent-atkbrain-flash-identity
 t3mp3st
 t3mp3st-js
 t3mp3st-osint
+tokens-to-dollars-bounty-radar
 vigilo-preflight
 vulnclaw-http_probe_batch
 vulnclaw-replay
