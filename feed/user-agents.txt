@@ -79,6 +79,7 @@ redamon-cachepoison
 redamon-jsrecon
 redcell
 rhodawk-bounty-hunter
+rhodawk-credentials
 spa-api-recon
 strikeagent-atkbrain-flash-identity
 t3mp3st
