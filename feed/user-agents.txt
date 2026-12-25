@@ -52,6 +52,7 @@ luan1aoagent
 lyrie
 lyrie-agent
 lyrie-security-scanner
+lyrie-threatfeed
 mergen
 mergen-poc-replay
 nebula
