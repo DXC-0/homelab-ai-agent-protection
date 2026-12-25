@@ -90,6 +90,7 @@ t3mp3st-osint
 tokens-to-dollars-bounty-radar
 tokens-to-dollars-change-detect
 tokens-to-dollars-ingest
+tokens-to-dollars-patch-hunter
 vigilo-preflight
 vulnclaw-http_probe_batch
 vulnclaw-replay
