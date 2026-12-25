@@ -1,6 +1,7 @@
 agentic-bug-hunter
 agenticpentest
 ak47-http-probe
+anymous
 aria-x
 artex
 artex-arsenal-kit
