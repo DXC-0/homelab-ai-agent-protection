@@ -51,6 +51,7 @@ jt-field-exposure
 luan1aoagent
 lyrie
 lyrie-agent
+lyrie-security-scanner
 mergen
 mergen-poc-replay
 nebula
