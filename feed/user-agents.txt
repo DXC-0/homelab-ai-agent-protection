@@ -78,6 +78,7 @@ redamon-aisurfacerecon
 redamon-cachepoison
 redamon-jsrecon
 redcell
+rhodawk-bounty-hunter
 spa-api-recon
 strikeagent-atkbrain-flash-identity
 t3mp3st
