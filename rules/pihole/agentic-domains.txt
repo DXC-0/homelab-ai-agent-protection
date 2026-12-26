@@ -1022,6 +1022,7 @@ artex.donc.top
 artex.dpdns.org
 artex.dvedev.ru
 artex.eaya.top
+artex.euroticketsllc.com
 artex.exora-group.com
 artex.ferferstore.com
 artex.fkwn.cc
@@ -3085,6 +3086,7 @@ viperbot.deadcowlab.tech
 vm786887376.vipsite.in
 voice.marfried.com
 vpnai.io
+vps-674fb460.vps.rcld.dev
 vps-73dd503d.vps.rcld.dev
 vps-7ee57543.vps.ovh.ca
 vps-8b177eed.vps.ovh.ca
