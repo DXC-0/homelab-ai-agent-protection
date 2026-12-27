@@ -2589,6 +2589,7 @@
 ||pentagi.taylanekin.com.tr^
 ||pentagi.voidlinemc.de^
 ||pentagi.willycode.tech^
+||pentesjp.webserverjp.my.id^
 ||pentest.er4pwn.com^
 ||pentest.keyrastore.my^
 ||pentest.telecloud.co.za^
