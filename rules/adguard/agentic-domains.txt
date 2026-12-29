@@ -995,6 +995,7 @@
 ||artex.budgetpick.online^
 ||artex.byllbyll.com^
 ||artex.bymn.cn^
+||artex.caedus.st^
 ||artex.changqiqi.online^
 ||artex.ciellolabs.com^
 ||artex.citruslink.cn^
@@ -1572,6 +1573,7 @@
 ||enshi.jvzmqr.cn^
 ||etutai.com^
 ||euszldouliu.bmzryw.cn^
+||ewcgf.dfydgfdgd.eu.cc^
 ||ezhou.gbybsc.cn^
 ||f.saspac.org^
 ||f123187.silversoul.cn^
@@ -3061,6 +3063,7 @@
 ||tongren.powpcgx.cn^
 ||tongxiang.silversoul.cn^
 ||tongzhou.nhhrrz.cn^
+||tools.vaptc.com^
 ||townhouseagent.org^
 ||trendshift.io^
 ||try-ax.abdulahwahdi.tech^
@@ -3300,6 +3303,7 @@
 ||www.tayran.site^
 ||www.tt8989.app^
 ||www.umb.ch^
+||www.vaptc.com^
 ||www.wdcgev.cc^
 ||www.winlogservice.com^
 ||www.xiaoxiaocby.com^
