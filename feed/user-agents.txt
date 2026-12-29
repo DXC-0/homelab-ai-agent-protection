@@ -4,6 +4,7 @@ ak47-http-probe
 anymous
 aria-x
 artex
+artex-ars
 artex-arsenal-kit
 artex-assessment
 artex-c2-adapter
