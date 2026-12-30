@@ -134,4 +134,5 @@ vulneratorai
 webkiller
 zen-ai-pentest
 zerqon-intel
+zerqon-research
 zimzilla-scope-validator
