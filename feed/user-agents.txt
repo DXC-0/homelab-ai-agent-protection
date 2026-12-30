@@ -2,6 +2,7 @@ agentic-bug-hunter
 agenticpentest
 ak47-http-probe
 anymous
+ares-x
 aria-x
 artex
 artex-ars
