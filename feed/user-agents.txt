@@ -71,6 +71,7 @@ insomnia-mcp-bridge
 jt-authz-diff
 jt-authz-roles
 jt-field-exposure
+kaiken
 luan1aoagent
 lyrie
 lyrie-agent
