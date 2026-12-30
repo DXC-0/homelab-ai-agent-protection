@@ -51,6 +51,7 @@ decepticon-http-sandbox
 decepticon-roe
 deep-eye
 edgefinger
+evil-pinggy-probe
 hannibalbb-recon
 hermesagent
 hexstrike-browseragent
