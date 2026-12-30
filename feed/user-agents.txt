@@ -84,6 +84,7 @@ mergen-poc-replay
 nebula
 neuroartex-ida
 neuroartex-rea
+neuroartex-scanner
 neurosploit
 neurosploit-webshell
 norma
