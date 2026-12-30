@@ -108,6 +108,7 @@ redamon-aisurfacerecon
 redamon-cachepoison
 redamon-jsrecon
 redcell
+redclaw-dast
 rhodawk-bounty-hunter
 rhodawk-credentials
 rhodawk-js-crawl
