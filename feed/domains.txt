@@ -2596,6 +2596,7 @@ pentagi.voidlinemc.de
 pentagi.willycode.tech
 pentesjp.webserverjp.my.id
 pentest.er4pwn.com
+pentest.eshaltech.com
 pentest.keyrastore.my
 pentest.telecloud.co.za
 pentest.thepain.dev
