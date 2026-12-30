@@ -11,6 +11,7 @@ arikexploit-dast
 arikexploit-infra-scan
 arikexploit-scan
 arikexploit-tester
+arikexploit-waf-detect
 artex
 artex-ars
 artex-arsenal-kit
