@@ -7,6 +7,7 @@ aria-x
 arikexploit-ai
 arikexploit-ai-learner
 arikexploit-ai-researcher
+arikexploit-dast
 artex
 artex-ars
 artex-arsenal-kit
