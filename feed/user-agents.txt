@@ -60,6 +60,7 @@ https-evidence-collector
 hunterx-crawler
 hunterx-fingerprint
 huntmcp-bounty-scope
+huntmcp-cve-fetch
 insomnia-mcp-bridge
 jt-authz-diff
 jt-authz-roles
