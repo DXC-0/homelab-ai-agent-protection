@@ -4,6 +4,7 @@ ak47-http-probe
 anymous
 ares-x
 aria-x
+arikexploit-ai
 artex
 artex-ars
 artex-arsenal-kit
