@@ -133,4 +133,5 @@ vulnclaw-replay
 vulneratorai
 webkiller
 zen-ai-pentest
+zerqon-intel
 zimzilla-scope-validator
