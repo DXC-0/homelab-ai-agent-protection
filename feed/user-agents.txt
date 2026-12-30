@@ -65,6 +65,7 @@ huntmcp-disclosed-reports
 huntmcp-disclosure-lookup
 huntmcp-target-discovery
 huntmcp-timing
+huntmcp-writeup-h1
 insomnia-mcp-bridge
 jt-authz-diff
 jt-authz-roles
