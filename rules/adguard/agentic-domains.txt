@@ -1132,6 +1132,7 @@
 ||artex.talkuza.pro^
 ||artex.tcgpackers.com^
 ||artex.testee.vip^
+||artex.trendxai.io^
 ||artex.truel1.com^
 ||artex.tusker.net.au^
 ||artex.tutugame.asia^
