@@ -15,6 +15,7 @@ arikexploit-waf-detect
 ars0n-framework
 ars0n-framework-v2
 ars0n-framework-webhook-check
+ars0n-probe
 artex
 artex-ars
 artex-arsenal-kit
