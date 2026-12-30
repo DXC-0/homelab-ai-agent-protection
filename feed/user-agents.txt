@@ -5,6 +5,7 @@ anymous
 ares-x
 aria-x
 arikexploit-ai
+arikexploit-ai-learner
 artex
 artex-ars
 artex-arsenal-kit
