@@ -85,6 +85,7 @@ nebula
 neuroartex-ida
 neuroartex-rea
 neuroartex-scanner
+neuroartex-vphone
 neurosploit
 neurosploit-webshell
 norma
