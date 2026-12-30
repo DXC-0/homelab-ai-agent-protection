@@ -12,6 +12,7 @@ arikexploit-infra-scan
 arikexploit-scan
 arikexploit-tester
 arikexploit-waf-detect
+ars0n-framework
 artex
 artex-ars
 artex-arsenal-kit
