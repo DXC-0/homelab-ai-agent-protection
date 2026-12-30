@@ -126,6 +126,7 @@ tokens-to-dollars-research
 vigilo-preflight
 vigolium
 vigolium-recon
+vigolium-replay
 vulnclaw-http_probe_batch
 vulnclaw-replay
 vulneratorai
