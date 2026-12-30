@@ -10,6 +10,7 @@ arikexploit-ai-researcher
 arikexploit-dast
 arikexploit-infra-scan
 arikexploit-scan
+arikexploit-tester
 artex
 artex-ars
 artex-arsenal-kit
