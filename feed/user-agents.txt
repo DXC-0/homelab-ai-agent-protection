@@ -82,6 +82,7 @@ mcp-vanguard
 mergen
 mergen-poc-replay
 nebula
+neuroartex-ida
 neurosploit
 neurosploit-webshell
 norma
