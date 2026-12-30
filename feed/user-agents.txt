@@ -59,6 +59,7 @@ hexstrike-http-framework
 https-evidence-collector
 hunterx-crawler
 hunterx-fingerprint
+huntmcp-bounty-scope
 insomnia-mcp-bridge
 jt-authz-diff
 jt-authz-roles
