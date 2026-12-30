@@ -127,6 +127,7 @@ vigilo-preflight
 vigolium
 vigolium-recon
 vigolium-replay
+vigolium-scanner
 vulnclaw-http_probe_batch
 vulnclaw-replay
 vulneratorai
