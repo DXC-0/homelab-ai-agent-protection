@@ -63,6 +63,7 @@ huntmcp-bounty-scope
 huntmcp-cve-fetch
 huntmcp-disclosed-reports
 huntmcp-disclosure-lookup
+huntmcp-target-discovery
 insomnia-mcp-bridge
 jt-authz-diff
 jt-authz-roles
