@@ -1023,6 +1023,7 @@ artex.dlogok.my.id
 artex.donc.top
 artex.dpdns.org
 artex.dvedev.ru
+artex.dwjxq.com
 artex.eaya.top
 artex.euroticketsllc.com
 artex.exora-group.com
