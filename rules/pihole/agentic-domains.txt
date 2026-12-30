@@ -1023,6 +1023,7 @@ artex.dlogok.my.id
 artex.donc.top
 artex.dpdns.org
 artex.dvedev.ru
+artex.dwjxq.com
 artex.eaya.top
 artex.euroticketsllc.com
 artex.exora-group.com
@@ -1557,6 +1558,7 @@ dunhuang.bmzryw.cn
 duyun.hmxtfk.cn
 duyun.jvzmqr.cn
 dwijelek.my.id
+dwjxq.com
 e649672.silversoul.cn
 e6v.saspac.org
 e8by.pgbetflix.icu
@@ -2594,6 +2596,7 @@ pentagi.voidlinemc.de
 pentagi.willycode.tech
 pentesjp.webserverjp.my.id
 pentest.er4pwn.com
+pentest.eshaltech.com
 pentest.keyrastore.my
 pentest.telecloud.co.za
 pentest.thepain.dev
@@ -2803,6 +2806,7 @@ sb8mo.saspac.org
 sberbank.wtf
 scan.abrha.org
 scan.altcyber.com.br
+scanurl.kfnvbre35235fg.com
 scopeweaver.169-58-251-123.sslip.io
 scoutapi.ip99.com
 sec.091016.icu
@@ -3200,6 +3204,7 @@ wuzhong.gbybsc.cn
 wuzhong.hmxtfk.cn
 wuzhou.hmxtfk.cn
 wuzhou.jvzmqr.cn
+ww45557.com
 www.1news.co.nz
 www.551kefu1.com
 www.80aj.com
@@ -3210,6 +3215,7 @@ www.acewsx.top
 www.aegys.it
 www.agent.louisphilippe.ca
 www.aikalao.com
+www.akli.com.de
 www.alexflux.com
 www.apitk.cn
 www.appave.me
@@ -3313,6 +3319,7 @@ www.xiaoxiaocby.com
 www.ydbfla.my
 www.zhanqun.me
 www.zwtly.top
+www45557.com
 wz-sprh.weihengag.com
 x.guanchenai.xyz
 x.rataria.cc
