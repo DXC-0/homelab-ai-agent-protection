@@ -34,6 +34,7 @@ autoar-cspgadget
 autoar-cve-radar
 autoar-huntermonitor
 autoar-mcp-discovery
+autoar-monitorsuggest
 autoredteam
 bifrostbaseline
 blitzstrike
