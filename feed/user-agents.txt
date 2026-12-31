@@ -129,6 +129,7 @@ pwnterm-plugin
 pwnterm-proofreplay
 pwnterm-rawhttp
 pwnterm-recon
+pwnterm-tsecbench
 raptor
 redamon
 redamon-aisurfacerecon
