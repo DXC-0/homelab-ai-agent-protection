@@ -123,6 +123,7 @@ pterodactylscan
 pwnterm
 pwnterm-go
 pwnterm-h2race
+pwnterm-npm
 raptor
 redamon
 redamon-aisurfacerecon
