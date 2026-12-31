@@ -33,6 +33,7 @@ autoar-credentials
 autoar-cspgadget
 autoar-cve-radar
 autoar-huntermonitor
+autoar-mcp-discovery
 autoredteam
 bifrostbaseline
 blitzstrike
