@@ -31,6 +31,7 @@ autoar-apitest
 autoar-catalog
 autoar-credentials
 autoar-cspgadget
+autoar-cve-radar
 autoredteam
 bifrostbaseline
 blitzstrike
