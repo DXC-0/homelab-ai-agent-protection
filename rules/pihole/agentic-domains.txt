@@ -1122,6 +1122,7 @@ artex.softlabs-dev.cloud
 artex.softskills.ci
 artex.softwaresekolah.io
 artex.srv.nya-nya.top
+artex.srv8962747.stayx.cloud
 artex.st2l.tech
 artex.startai.cv
 artex.startco.dev
