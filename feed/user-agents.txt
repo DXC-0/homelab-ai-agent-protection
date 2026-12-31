@@ -39,6 +39,7 @@ autoar-poc-day
 autoar-retest
 autoar-scope
 autoar-waf-bypass
+autopt
 autoredteam
 bifrostbaseline
 blitzstrike
