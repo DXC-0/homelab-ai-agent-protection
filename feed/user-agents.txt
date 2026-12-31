@@ -127,6 +127,7 @@ pwnterm-npm
 pwnterm-oracle
 pwnterm-plugin
 pwnterm-proofreplay
+pwnterm-rawhttp
 raptor
 redamon
 redamon-aisurfacerecon
