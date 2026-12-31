@@ -29,6 +29,7 @@ artex-sni-scan
 autoar
 autoar-apitest
 autoar-catalog
+autoar-credentials
 autoredteam
 bifrostbaseline
 blitzstrike
