@@ -28,6 +28,7 @@ artex-redirector-mcp
 artex-sni-scan
 autoar
 autoar-apitest
+autoar-catalog
 autoredteam
 bifrostbaseline
 blitzstrike
