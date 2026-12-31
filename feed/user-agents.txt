@@ -126,6 +126,7 @@ pwnterm-h2race
 pwnterm-npm
 pwnterm-oracle
 pwnterm-plugin
+pwnterm-proofreplay
 raptor
 redamon
 redamon-aisurfacerecon
