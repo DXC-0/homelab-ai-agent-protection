@@ -152,6 +152,7 @@ tokens-to-dollars-ingest
 tokens-to-dollars-patch-hunter
 tokens-to-dollars-research
 toshell
+toshell-mcp
 vigilo-preflight
 vigolium
 vigolium-recon
