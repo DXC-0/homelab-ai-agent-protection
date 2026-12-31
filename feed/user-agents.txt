@@ -43,6 +43,7 @@ autopt
 autoredteam
 autosongshu
 autosongshu-agent
+autosongshu-dnsoob
 bifrostbaseline
 blitzstrike
 bugbountyplatform
