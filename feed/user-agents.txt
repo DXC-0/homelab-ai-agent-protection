@@ -121,6 +121,7 @@ pentestcopilot
 plumb
 pterodactylscan
 pwnterm
+pwnterm-go
 raptor
 redamon
 redamon-aisurfacerecon
