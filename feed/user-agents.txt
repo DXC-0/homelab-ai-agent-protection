@@ -36,6 +36,7 @@ autoar-huntermonitor
 autoar-mcp-discovery
 autoar-monitorsuggest
 autoar-poc-day
+autoar-retest
 autoredteam
 bifrostbaseline
 blitzstrike
