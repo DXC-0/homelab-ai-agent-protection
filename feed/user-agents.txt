@@ -125,6 +125,7 @@ pwnterm-go
 pwnterm-h2race
 pwnterm-npm
 pwnterm-oracle
+pwnterm-plugin
 raptor
 redamon
 redamon-aisurfacerecon
