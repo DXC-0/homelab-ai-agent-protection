@@ -120,6 +120,7 @@ pentest-ai
 pentestcopilot
 plumb
 pterodactylscan
+pwnterm
 raptor
 redamon
 redamon-aisurfacerecon
