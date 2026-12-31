@@ -42,6 +42,7 @@ autoar-waf-bypass
 autopt
 autoredteam
 autosongshu
+autosongshu-agent
 bifrostbaseline
 blitzstrike
 bugbountyplatform
