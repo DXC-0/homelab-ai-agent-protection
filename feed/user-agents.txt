@@ -41,6 +41,7 @@ autoar-scope
 autoar-waf-bypass
 autopt
 autoredteam
+autosongshu
 bifrostbaseline
 blitzstrike
 bugbountyplatform
