@@ -151,6 +151,7 @@ tokens-to-dollars-change-detect
 tokens-to-dollars-ingest
 tokens-to-dollars-patch-hunter
 tokens-to-dollars-research
+toshell
 vigilo-preflight
 vigolium
 vigolium-recon
