@@ -122,6 +122,7 @@ plumb
 pterodactylscan
 pwnterm
 pwnterm-go
+pwnterm-h2race
 raptor
 redamon
 redamon-aisurfacerecon
