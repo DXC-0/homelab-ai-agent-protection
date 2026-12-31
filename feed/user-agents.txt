@@ -35,6 +35,7 @@ autoar-cve-radar
 autoar-huntermonitor
 autoar-mcp-discovery
 autoar-monitorsuggest
+autoar-poc-day
 autoredteam
 bifrostbaseline
 blitzstrike
