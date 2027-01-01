@@ -1085,6 +1085,7 @@ artex.mylinuxbsd.com
 artex.naryalabs.tech
 artex.navexor.top
 artex.nerdino.ir
+artex.nochub.com.br
 artex.nocode-automatisation.com
 artex.nomadlouie.com
 artex.noraneko.cc
