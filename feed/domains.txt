@@ -1101,6 +1101,7 @@ artex.oracle-arm.ballenkk.com
 artex.otagate.io
 artex.paycentral.com.br
 artex.pcnaid.com
+artex.pcycoz.com
 artex.pdfviewer.cfd
 artex.pickgit.com
 artex.plentyy.top
