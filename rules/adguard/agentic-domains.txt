@@ -16,6 +16,7 @@
 ||103-149-93-114.sslip.io^
 ||103-217-252-25.cprapid.com^
 ||11.69bm.top^
+||11.fcmnje.top^
 ||111-90-145-115.cprapid.com^
 ||111-92-242-133.sslip.io^
 ||113-20-0-137.sslip.io^
@@ -1084,6 +1085,7 @@
 ||artex.naryalabs.tech^
 ||artex.navexor.top^
 ||artex.nerdino.ir^
+||artex.nochub.com.br^
 ||artex.nocode-automatisation.com^
 ||artex.nomadlouie.com^
 ||artex.noraneko.cc^
@@ -1099,6 +1101,7 @@
 ||artex.otagate.io^
 ||artex.paycentral.com.br^
 ||artex.pcnaid.com^
+||artex.pcycoz.com^
 ||artex.pdfviewer.cfd^
 ||artex.pickgit.com^
 ||artex.plentyy.top^
@@ -1156,6 +1159,7 @@
 ||artex.xmxcode.com^
 ||artex.xstyle-2lan.xyz^
 ||artex.xstyle-2world.online^
+||artex.xulai88.top^
 ||artex.xunyou.tg^
 ||artex.xwx.today^
 ||artex.xyt.lol^
@@ -1170,6 +1174,7 @@
 ||artex1.testee.vip^
 ||artex2.sivnsh7.in^
 ||artex2.tokukago.jp^
+||artex412-47-84-140-27.sslip.io^
 ||artex999.9143.cc^
 ||artexcloud.cc^
 ||artexcode.di2ni31nio2.shop^
@@ -1577,6 +1582,7 @@
 ||enshi.enbgul.cn^
 ||enshi.jvzmqr.cn^
 ||etutai.com^
+||eur-t3mp3st-artex.top^
 ||euszldouliu.bmzryw.cn^
 ||ewcgf.dfydgfdgd.eu.cc^
 ||ezhou.gbybsc.cn^
