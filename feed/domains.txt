@@ -1031,6 +1031,7 @@ art.eternitytek.com
 art.eternolab.com.br
 art.gruasmj.com
 art.ibicyber.au
+art.l2qr.com
 art.wzyyc.com
 arte.ridey.cc
 artex-147-90-205-185.sslip.io
