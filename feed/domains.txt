@@ -994,6 +994,7 @@ api.silversoul.cn
 api.xueshufeng.top
 app.agenteslab.com
 app.aimusic.ge
+app.argusthreat.com
 app.centinelaia.do
 app.horda.si
 app.lunacloud.digital
