@@ -1286,6 +1286,7 @@ artex.paycentral.com.br
 artex.pcnaid.com
 artex.pcycoz.com
 artex.pdfviewer.cfd
+artex.pdnx.fr
 artex.pickgit.com
 artex.plentyy.top
 artex.production.backnix.com
