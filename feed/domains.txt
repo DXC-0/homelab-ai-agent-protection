@@ -1029,6 +1029,7 @@ art.clarity-fms.click
 art.dev.pitrontech.et
 art.eternitytek.com
 art.eternolab.com.br
+art.gruasmj.com
 art.ibicyber.au
 art.wzyyc.com
 arte.ridey.cc
