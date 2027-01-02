@@ -3054,6 +3054,7 @@ pentagi.dev.litchi.co.kr
 pentagi.devops.acasia.com
 pentagi.feip.dev
 pentagi.foiumaideia.com
+pentagi.ishidadao.ltd
 pentagi.krino.uk
 pentagi.melo.ca
 pentagi.migophotos.com
