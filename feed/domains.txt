@@ -1438,6 +1438,7 @@ av.run
 awesomeosai.com
 aws.astrounder.com
 ax-72efd700.maran.app.br
+ax.edwyz.com
 ax.tianshux.com
 axrnvfs.eu.cc
 ay4.pgbetflix.icu
