@@ -1331,6 +1331,7 @@ artex.strike.raulbank.com
 artex.subsystem.uk
 artex.supernovalabs.cloud
 artex.suprageir.no
+artex.swift-streamnetwork.com
 artex.symetri.tech
 artex.syniqsolutions.co.za
 artex.talkuza.pro
