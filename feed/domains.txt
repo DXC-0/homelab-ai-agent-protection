@@ -3045,6 +3045,7 @@ pengxi.jvzmqr.cn
 pengzhou.gbybsc.cn
 pent.pdgit.fr
 pentagi-pentest.additiv.dev
+pentagi.1sedna.com
 pentagi.agenciablack.pro
 pentagi.apps.cyberhunter.fr
 pentagi.binary3.eu
