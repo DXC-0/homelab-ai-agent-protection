@@ -1043,6 +1043,7 @@ artex-demo.kurs-ai.chlebicki.art
 artex-demo.mhtsec.com
 artex-global.audit.evmlib.com
 artex-global.rojo.tessalora.uk
+artex-god.com
 artex-home.103.236.63.120.sslip.io
 artex-lab.itsmillan.com
 artex-ultra.rojo.tessalora.uk
