@@ -3344,6 +3344,7 @@ sentinel.uwxnaeh.kdns.fr
 server-103-217-252-25.da.direct
 service0.tech
 sev9.zh-live-lysport.com
+sg.fapi.cc
 shahe.jvzmqr.cn
 shalida.regashisha.org
 shan.powpcgx.cn
