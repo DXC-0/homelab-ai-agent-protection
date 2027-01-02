@@ -1046,6 +1046,7 @@ artex-global.rojo.tessalora.uk
 artex-god.com
 artex-home.103.236.63.120.sslip.io
 artex-lab.itsmillan.com
+artex-ugwpxb.qmdj.one
 artex-ultra.rojo.tessalora.uk
 artex.103-212-186-87.sslip.io
 artex.113-20-0-137.sslip.io
