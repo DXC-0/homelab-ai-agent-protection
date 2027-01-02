@@ -1303,6 +1303,7 @@ artex.samuel.cx
 artex.sbs
 artex.sbs.me.uk
 artex.scalesystemsai.co.za
+artex.secops.yandexcloud.net
 artex.sectools.asia
 artex.secure.baseella.com
 artex.securi.web.id
