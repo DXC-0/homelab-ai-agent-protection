@@ -3657,6 +3657,7 @@ viperbot.deadcowlab.tech
 vm136.tecsoftvn.pro
 vm786887376.vipsite.in
 voice.marfried.com
+vpn.pdnx.fr
 vpnai.io
 vps-674fb460.vps.rcld.dev
 vps-73dd503d.vps.rcld.dev
