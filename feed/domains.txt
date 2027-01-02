@@ -1707,6 +1707,7 @@ conghua.powpcgx.cn
 console.caibersec.nl
 console.cloud.2dome.cn
 console.internaldirective.org
+console.micriosoft.net
 console.pwnbeast.com
 coralsunspire.com
 coruscantmordor.click
