@@ -1281,6 +1281,7 @@ artex.oinkie.top
 artex.openwave.cloud
 artex.oracle-arm.ballenkk.com
 artex.otagate.io
+artex.otoken.pro
 artex.paycentral.com.br
 artex.pcnaid.com
 artex.pcycoz.com
