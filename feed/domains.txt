@@ -1077,6 +1077,7 @@ artex.4o3.fun
 artex.52hz.fyi
 artex.68.183.117.152.sslip.io
 artex.68.64.179.48.nip.io
+artex.69.6.226.223.sslip.io
 artex.94-198-190-22.sslip.io
 artex.95-111-247-22.sslip.io
 artex.aeofarm.com
