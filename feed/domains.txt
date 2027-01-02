@@ -1327,6 +1327,7 @@ artex.st2l.tech
 artex.startai.cv
 artex.startco.dev
 artex.stopatk.com
+artex.strike.raulbank.com
 artex.suprageir.no
 artex.symetri.tech
 artex.syniqsolutions.co.za
