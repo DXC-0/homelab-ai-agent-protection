@@ -2254,6 +2254,7 @@ hermes.lumidyn.com
 hermes.mbest.site
 hermes.melihkarasu.com
 hermes.memly.site
+hermes.obayc.com
 hermes.omniforge.fun
 hermes.oraclevpsbase.cloud
 hermes.protect-online.ru
