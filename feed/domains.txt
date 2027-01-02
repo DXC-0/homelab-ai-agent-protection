@@ -1190,6 +1190,7 @@ artex.hack.fish
 artex.hackertrix.name.ng
 artex.hash-agent.cn
 artex.heikeji.me
+artex.heland.ch
 artex.hk4w.lat
 artex.hongpengai.cloud
 artex.hpop.cn
