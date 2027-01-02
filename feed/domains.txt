@@ -2232,6 +2232,7 @@ hermes-api.crm-ia.org
 hermes-dashboard.home.meebey.net
 hermes-staging.mpi-edx.com
 hermes-victoria.home.yogurtthehor.se
+hermes.ahmeteker.com.tr
 hermes.aiduosoft.com
 hermes.alkhwarizmi.pro
 hermes.andikakun.web.id
