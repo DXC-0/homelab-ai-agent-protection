@@ -1101,6 +1101,7 @@ artex.astraheberg.fr
 artex.aturtom.ai.id
 artex.audit.evmlib.com
 artex.axyro-macro.com
+artex.b0f.ru
 artex.babioffice.asia
 artex.backend.top1frost.pl
 artex.baiyuanyun.cn
