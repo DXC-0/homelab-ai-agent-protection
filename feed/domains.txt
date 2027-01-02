@@ -996,6 +996,7 @@ app.agenteslab.com
 app.aimusic.ge
 app.argusthreat.com
 app.centinelaia.do
+app.cyberstrike.io
 app.horda.si
 app.lunacloud.digital
 app.pwnbeast.com
