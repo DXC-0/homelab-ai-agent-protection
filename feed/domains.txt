@@ -1175,6 +1175,7 @@ artex.ferferstore.com
 artex.fixitfelix.be
 artex.fkwn.cc
 artex.flippi.co
+artex.formatra.id
 artex.forwardai.dev
 artex.fsk-tech.ru
 artex.fukoai.xyz
