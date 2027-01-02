@@ -1127,6 +1127,7 @@ artex.budgetpick.online
 artex.byllbyll.com
 artex.bymn.cn
 artex.caedus.st
+artex.casa.pedrombb.me
 artex.changqiqi.online
 artex.ciellolabs.com
 artex.citruslink.cn
