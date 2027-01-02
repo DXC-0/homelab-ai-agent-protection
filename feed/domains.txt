@@ -1106,6 +1106,7 @@ artex.babioffice.asia
 artex.backend.top1frost.pl
 artex.baiyuanyun.cn
 artex.baldrailers.com
+artex.bappelitbang.tapinkab.go.id
 artex.bbhunter.ru
 artex.belajarlinux.id
 artex.bilginikoru.com.tr
