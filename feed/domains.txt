@@ -1026,6 +1026,7 @@ art.361.vc
 art.apps.salestechsupport.cloudferro.com
 art.arpheus.com.cfd
 art.clarity-fms.click
+art.dev.pitrontech.et
 art.eternitytek.com
 art.eternolab.com.br
 art.ibicyber.au
