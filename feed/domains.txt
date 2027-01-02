@@ -1070,6 +1070,7 @@ artex.297408.xyz
 artex.369x.fun
 artex.39.107.71.238.sslip.io
 artex.43.163.92.32.sslip.io
+artex.43.167.168.245.sslip.io
 artex.45.9.17.42.sslip.io
 artex.52hz.fyi
 artex.68.64.179.48.nip.io
