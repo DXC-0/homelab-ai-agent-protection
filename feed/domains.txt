@@ -1187,6 +1187,7 @@ artex.gossamergrae.shop
 artex.gregoriushastya.my.id
 artex.gunzi.me
 artex.hack.fish
+artex.hackertrix.name.ng
 artex.hash-agent.cn
 artex.heikeji.me
 artex.hk4w.lat
