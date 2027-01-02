@@ -1705,6 +1705,7 @@ com.ethantw.net
 conghua.gbybsc.cn
 conghua.powpcgx.cn
 console.caibersec.nl
+console.cloud.2dome.cn
 console.internaldirective.org
 console.pwnbeast.com
 coralsunspire.com
