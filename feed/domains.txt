@@ -3072,6 +3072,7 @@ pentagi.taylanekin.com.tr
 pentagi.voidlinemc.de
 pentagi.willycode.tech
 pentesjp.webserverjp.my.id
+pentest.abdulmanap.my.id
 pentest.er4pwn.com
 pentest.eshaltech.com
 pentest.keyrastore.my
