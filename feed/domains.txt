@@ -1158,6 +1158,7 @@ artex.dku.digital
 artex.dlogok.my.id
 artex.donc.top
 artex.dotlo.org
+artex.dougurasusec.com.br
 artex.dpdns.org
 artex.dvedev.ru
 artex.dwjxq.com
