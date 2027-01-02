@@ -3079,6 +3079,7 @@ pentest.foxlink.com.tw
 pentest.keyrastore.my
 pentest.ls-al.my.id
 pentest.masaresearch.ai
+pentest.mubcloud.my.id
 pentest.telecloud.co.za
 pentest.thepain.dev
 pentest.thevimala.com
