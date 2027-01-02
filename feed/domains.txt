@@ -3137,6 +3137,7 @@ probevane.roks.dev
 pronto.syber.sh
 proxy-stg.klikcair.com
 proxyvigor.online
+prtex.867696.xyz
 pt1.seliselocal.com
 pt2.seliselocal.com
 pt3.seliselocal.com
