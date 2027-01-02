@@ -1329,6 +1329,7 @@ artex.startco.dev
 artex.stopatk.com
 artex.strike.raulbank.com
 artex.subsystem.uk
+artex.supernovalabs.cloud
 artex.suprageir.no
 artex.symetri.tech
 artex.syniqsolutions.co.za
