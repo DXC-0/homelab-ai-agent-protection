@@ -1260,6 +1260,7 @@ artex.n1host.top
 artex.naryalabs.tech
 artex.navexor.top
 artex.nerdino.ir
+artex.netinfosecservices.co.tz
 artex.nochub.com.br
 artex.nocode-automatisation.com
 artex.nomadlouie.com
