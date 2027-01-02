@@ -1291,6 +1291,7 @@ artex.pickgit.com
 artex.platofglobe.com
 artex.plentyy.top
 artex.production.backnix.com
+artex.pwascension.web.id
 artex.pz1ks9gv6rqy2xc4m7.icu
 artex.razure.ink
 artex.rbtagent.cc
