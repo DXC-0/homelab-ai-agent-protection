@@ -1119,6 +1119,7 @@ artex.bolaxax.cloud
 artex.bolens.dev
 artex.boostili.online
 artex.boostup.cloud
+artex.bpavot.fr
 artex.brainfc.uk
 artex.break-room.ai
 artex.broxus.com
