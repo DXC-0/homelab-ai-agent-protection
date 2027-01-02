@@ -1098,6 +1098,7 @@ artex.apps.hanoocloud.com
 artex.aqwl.top
 artex.aranai.in
 artex.astraheberg.fr
+artex.aturtom.ai.id
 artex.audit.evmlib.com
 artex.axyro-macro.com
 artex.babioffice.asia
