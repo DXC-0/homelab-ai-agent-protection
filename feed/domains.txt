@@ -3080,6 +3080,7 @@ pentagi.ovncr.vn
 pentagi.pehlivancore.com
 pentagi.played.ir
 pentagi.preview.casus.co
+pentagi.safer-tool.it
 pentagi.taylanekin.com.tr
 pentagi.voidlinemc.de
 pentagi.willycode.tech
