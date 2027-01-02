@@ -1210,6 +1210,7 @@ artex.jinhui-agent.cn
 artex.jixinggaozhao.co
 artex.jmx.world
 artex.joshua-cloud.fr
+artex.jsdebug.cn
 artex.jtdev.my.id
 artex.kaikaixinxinhahaha.xyz
 artex.kocean.io
