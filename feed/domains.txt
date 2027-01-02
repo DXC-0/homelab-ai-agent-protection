@@ -1151,6 +1151,7 @@ artex.dev-one.live
 artex.dev.scinops.ae
 artex.devilishservices.com
 artex.devopsec.online
+artex.dfds2133.xyz
 artex.dideban.click
 artex.djkang.dev
 artex.dku.digital
