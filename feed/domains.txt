@@ -1083,6 +1083,7 @@ artex.94-198-190-22.sslip.io
 artex.95-111-247-22.sslip.io
 artex.a.1az.dev
 artex.aeofarm.com
+artex.agentmesh.vip
 artex.ai369.tech
 artex.airora.cz
 artex.akasia.dev
