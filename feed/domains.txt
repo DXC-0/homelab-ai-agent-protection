@@ -1313,6 +1313,7 @@ artex.shenlin.black
 artex.shentcs.xyz
 artex.sistemasqis.com.br
 artex.sitefox.eu.org
+artex.sivnsh7.in
 artex.softlabs-dev.cloud
 artex.softskills.ci
 artex.softwaresekolah.io
