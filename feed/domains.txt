@@ -1144,6 +1144,7 @@ artex.daqg.top
 artex.darklens.report
 artex.daydream.click
 artex.deepbule.com.cn
+artex.defectscan.io
 artex.deloskiyt.pl
 artex.demo.lamisecportal.co.kr
 artex.dev-one.live
