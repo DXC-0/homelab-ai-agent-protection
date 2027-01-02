@@ -1081,6 +1081,7 @@ artex.69.6.226.223.sslip.io
 artex.788999.top
 artex.94-198-190-22.sslip.io
 artex.95-111-247-22.sslip.io
+artex.a.1az.dev
 artex.aeofarm.com
 artex.ai369.tech
 artex.airora.cz
