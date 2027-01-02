@@ -1149,6 +1149,7 @@ artex.deloskiyt.pl
 artex.demo.lamisecportal.co.kr
 artex.dev-one.live
 artex.dev.scinops.ae
+artex.devilishservices.com
 artex.devopsec.online
 artex.dideban.click
 artex.djkang.dev
