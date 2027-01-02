@@ -1315,6 +1315,7 @@ artex.sistemasqis.com.br
 artex.sitefox.eu.org
 artex.sivnsh7.in
 artex.skyzee.site
+artex.sms.plan7.online
 artex.softlabs-dev.cloud
 artex.softskills.ci
 artex.softwaresekolah.io
