@@ -1215,6 +1215,7 @@ artex.jtdev.my.id
 artex.kaikaixinxinhahaha.xyz
 artex.kakait.id
 artex.kecex.my
+artex.kelche.co
 artex.kocean.io
 artex.koerichconsult.com.br
 artex.kokot.wtf
