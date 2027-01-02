@@ -1050,6 +1050,7 @@ artex-ugwpxb.qmdj.one
 artex-ultra.rojo.tessalora.uk
 artex.103-212-186-87.sslip.io
 artex.103.150.190.220.sslip.io
+artex.103.246.145.195.sslip.io
 artex.113-20-0-137.sslip.io
 artex.13.140.71.41.sslip.io
 artex.154.36.172.236.nip.io
