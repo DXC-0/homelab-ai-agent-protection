@@ -1310,6 +1310,7 @@ artex.securi.web.id
 artex.securitybugfocus.com
 artex.sexcaller.lol
 artex.shenlin.black
+artex.shentcs.xyz
 artex.sistemasqis.com.br
 artex.sitefox.eu.org
 artex.softlabs-dev.cloud
