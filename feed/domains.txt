@@ -1588,6 +1588,7 @@ canalhxenforcer.pro
 cancankb.cc
 cancanpj.top
 cancanshentouniubi.cancankb.cc
+cancanshentouniubi.cancanpj.top
 cancanshentouniubi.cancanst.cfd
 cancanst.cfd
 cancanstzhuanjia.ydbfla.my
