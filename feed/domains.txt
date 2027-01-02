@@ -928,6 +928,7 @@ ai.ai-group.lat
 ai.codenice.cn
 ai.cypherx.cn
 ai.guanchenkeji.xyz
+ai.hebaodan.me
 ai.jilicun.com
 ai.pistar.com.tr
 ai1.ceshipan55.com
