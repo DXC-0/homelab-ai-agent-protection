@@ -1256,6 +1256,7 @@ artex.murtazau.xyz
 artex.mxioc.com
 artex.myddls.com
 artex.mylinuxbsd.com
+artex.n1host.top
 artex.naryalabs.tech
 artex.navexor.top
 artex.nerdino.ir
