@@ -1065,6 +1065,7 @@ artex.217-60-29-67.sslip.io
 artex.23.153.36.247.sslip.io
 artex.23.165.200.221.sslip.io
 artex.262688.xyz
+artex.285.one
 artex.297408.xyz
 artex.39.107.71.238.sslip.io
 artex.45.9.17.42.sslip.io
