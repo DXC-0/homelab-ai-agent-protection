@@ -1299,6 +1299,7 @@ artex.redshield24.com
 artex.rojo.tessalora.uk
 artex.rpool.id
 artex.rsa1.dev
+artex.samuel.cx
 artex.sbs
 artex.sbs.me.uk
 artex.scalesystemsai.co.za
