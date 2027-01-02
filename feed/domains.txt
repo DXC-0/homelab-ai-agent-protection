@@ -1250,6 +1250,7 @@ artex.modole.date
 artex.monirhasan.online
 artex.motna.space
 artex.mowassirnoor.tech
+artex.mrbadasss.com
 artex.muhammadali.space
 artex.murtazau.xyz
 artex.myddls.com
