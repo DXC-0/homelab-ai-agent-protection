@@ -1397,6 +1397,7 @@ artexcode.di2ni31nio2.shop
 artexevo.online
 artexjp.766544.xyz
 artexjp.hanashi.online
+artexpot.homes
 artexsec.it
 artila.crickdevs.com
 artwork.soldec.xyz
