@@ -3323,6 +3323,7 @@ scoutapi.ip99.com
 sec.091016.icu
 sec.bootsman.pro
 sec.jmjc.com.au
+sec.regenops.dev
 seclab365.com
 secops.dhabara.com
 secure.mysalahmat.store
