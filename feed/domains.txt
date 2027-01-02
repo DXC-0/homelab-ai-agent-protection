@@ -908,6 +908,7 @@ admin.1to2.net
 admin.hebaodan.me
 admin.huolihuoban.cn
 admin.kurrase.cv
+admin.openhat.cc
 admins99.ybjka.top
 ads.a1cd1c0c2c43.top
 aegis.uniplexitybusiness.com
